@@ -77,7 +77,7 @@ En tant que garçon honnête, je me contenterais d'une belle fille fraîchement 
 「C'est vrai, mais dans son cas, le problème est qu'il en a plusieurs. [l]
 Et si jamais il travaillait dans un endroit qui ne rentre pas tout à fait dans le cadre de la loi sur les normes du travail, ça serait gênant, non ? Pour nous comme pour lui.」
 *page21|
-　Dans la salle des professeurs en pleine effervescence avant le repas du samedi, la Présidente Démoniaque du Conseil Étudiant et l'enseignant au service du gouvernement émettaient une aura menaçante.
+　Dans la salle des professeurs, en pleine effervescence à l'approche du repas du samedi, la Présidente Démoniaque du Conseil Étudiant et le complaisant professeur de japonais moderne émettaient une aura menaçante.
 　Le groupe des autres professeurs se déplaça en hâte vers la salle de conférence, l'air de dire “Dieu nous garde !”.
 　Lorsque le professeur Yamashiro le réalisa, il ne restait, dans la salle des professeurs, plus que lui-même et Aozaki Aoko, présidente du conseil étudiant.
 *page22|
@@ -538,7 +538,7 @@ C'est de toi qu'on parle, alors j'imagine que tu ne l'as pas remarqué, mais il 
 *page138|
 　Alors qu'il se plongeait dans la préparation des cours de l'école après s'être séparé d'Aozaki Aoko et être rentré à son appartement, l'heure du travail arriva en un clin d'œil.
 　Les différences entre la montagne et la ville étaient innombrables, mais le point le plus important était l'utilisation du temps.
-　Mis à part dans son appartement, le temps s'écoulait trop rapidement.
+　Où qu'il aille en ville, le temps s'écoulait trop rapidement.
 　Après avoir rangé ses aide-mémoire qu'il n'avait absolument pas mémorisés, comme pour dire que c'était fini pour la journée, Sōjūrō sortit dans la ville nocturne.
 *page139|
 　Alors que minuit venait de passer, la nuit s'enfonçait de plus en plus dans un profond sommeil.

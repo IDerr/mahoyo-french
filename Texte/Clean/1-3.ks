@@ -161,8 +161,8 @@
 　“Hop là”, fit Sōjūrō en retirant son pied du rebord avant de fermer la fenêtre.
 　Son uniforme avait été trempé de haut en bas par la pluie.
 *page34|
-「...... Je préfère ça.
-　Mais je me moque de savoir par où tu sors. Je préférerais juste que tu ne le fasses pas devant moi.
+「...... À vrai dire, ça m'est égal.
+　Savoir par où tu sors ne m'intéresse pas. Je préférerais juste que tu ne le fasses pas devant moi.
 　À part ça...... Tu vas vraiment venir à l'école à partir de demain ?」
 「Oui. Je suis anxieux, mais tu m'as fait visiter l'école, après tout.」
 *page35|

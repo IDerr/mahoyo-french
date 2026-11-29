@@ -148,7 +148,7 @@
 　Pourtant, la réaction des élèves qui auraient dû le craindre et le respecter fut :
 *page34|
 「Ça alors, si c'est pas le vice-président !」
-「Ta gueule nous dérange ! T'étais pas censé zoner du côté de la cafétéria ?」
+「T'avais dit que tu pouvais plus encadrer nos têtes d'idiots ! C'était pas pour ça que tu t'étais installé à la cafétéria ?」
 「Hé hé hé, comme tu peux le voir, ici, c'est le taudis où se réunissent les simples d'esprit, alors Prince, tu n'as qu'à retourner dans ta belle classe A pour prendre le café ou le thé !」
 *page35|
 「Tu es encore venu chercher Shizuki ?! Mlle Aoko puis Son Altesse Tobimaru... Shizuki, tu as fait quelque chose de grave......?」
@@ -158,7 +158,7 @@
 *page36|
 「..................」
 　C'étaient des injures remplies d'affection et d'amitié.
-　Face aux garçons qui disaient tout ce qui leur passait par la tête, Sōjūrō compatit inconsciemment.
+　Sōjūrō compatit inconsciemment pour le garçon à qui les élèves disaient tout ce qui leur passait par la tête.
 　Cela dit, le principal concerné ne montrait aucune réaction.
 　Il lança un regard ennuyé à ceux qui faisaient des histoires, et éleva la voix comme pour les disperser.
 *page37|

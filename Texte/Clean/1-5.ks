@@ -106,7 +106,7 @@
 　Aoko but d'une traite son thé froid.
 　Dans le manoir Kuonji, où le chauffage était limité, cette froideur était suffisante pour réveiller quelqu'un de somnolent.
 *page23|
-「Même dans cet état, le Fortnum & Mason n'a pas d'égal.
+「Dans cet état, Fortnum & Mason ou pas, ça ne change pas grand-chose.
 　Bonsoir, Alice. Je suppose qu'un luxe occasionnel ne rime à rien sans toi.
 　Aujourd'hui, c'était soit un jour maudit, soit une punition divine―――C'est sûrement prématuré, mais je devrais peut-être faire une petite visite au temple.」
 　Aoko haussa les épaules avec le moral de quelqu'un ayant subi une défaite honorable après avoir fait tout ce qui était en son pouvoir.

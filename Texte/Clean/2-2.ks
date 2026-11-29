@@ -40,9 +40,9 @@
 「...... Ce qui veut dire ?」
 「Je te fais un compliment, idiot.」
 *page9|
-　Avec Sōjūrō, une tournure de phrase pouvant être prise pour un compliment ou une insulte donnait ce résultat. C'était pour éviter que les subtilités telles que les insinuations ou les sarcasmes détournés restent sans effet.
+　Une tournure de phrase pouvant constituer un compliment ou une insulte laissait généralement Sōjūrō dans cet état. Il n'avait pas la finesse nécessaire pour saisir les expressions à double sens ou les sarcasmes voilés.
 　Mais il était rare qu'il demande le sens d'une phrase, comme à l'instant, qu'elle soit bonne ou mauvaise.
-　C'était une supposition de Tobimaru, mais ce garçon avait tendance à ne clarifier que les choses qu'il ne pouvait pas admettre.
+　C'était une supposition de Tobimaru, mais ce garçon avait tendance à ne clarifier que les choses qu'il ne pouvait pas tolérer.
 *page10|
 「À propos. Ce truc dur qui ressemble à de la farine de blé, c'est bon ?」
 　demanda Sōjūrō tout en regardant d'un air très intéressé la nourriture de Tobimaru.
@@ -183,7 +183,7 @@
 　En entendant ça, Sōjūrō pencha cette fois la tête de l'autre côté.
 *page42|
 「Hé ! Tu en pinces vraiment pour elle ?
-　Si c'est seulement ton cœur qui bat la chamade, alors ce n'est pas bizarre, c'est peut-être juste de la peur. Même si tu es toujours à l'ouest, tu dois bien avoir une raison, non ?」
+　Si c'est seulement ton cœur qui bat la chamade, alors peut-être que ce n'est pas de l'amour mais juste de la peur. Même si tu es toujours à l'ouest, tu dois bien avoir une raison, non ?」
 　Sōjūrō pencha encore plus sa tête.
 *page43|
 　Il y avait une erreur dans le raisonnement de Tobimaru, mais pour le moment, il la laissa de côté.
@@ -232,7 +232,7 @@
 　Néanmoins...
 　Ici, Tobimaru se méprenait grandement sur un point.
 　Shizuki Sōjūrō n'éprouvait que des sentiments bienveillants envers Aozaki Aoko, et ce n'était pas comme s'il l'aimait profondément ou voulait sortir avec elle, et d'ailleurs, il n'en ressentait même pas l'envie.
-　Même s'ils avaient été des dieux, ils ne se seraient jamais doutés que plus tard, cette méprise serait à l'origine d'une série d'incidents.
+　N'étant pas des dieux, ils ne pouvaient pas se douter que cette méprise deviendrait plus tard le point de départ d'une série d'incidents.
 *page54|
 「Mais je te préviens d'avance, Sōjūrō.
 　Ce n'est pas comme si Aozaki détestait le type qu'elle a battu. En retournant le problème, ça ne veut pas dire qu'elle aime quelqu'un avec qui elle est aimable. [chgfg textoff=0 storage=鳶丸01(近)|c zoom=70 time=300][wait canskip=0 time=300]J'en suis un bon exemple.」

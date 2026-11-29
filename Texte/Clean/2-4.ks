@@ -24,7 +24,7 @@
 *page5|
 「Je t'entendais depuis le début. C'est juste que c'était barbant, alors je t'ai ignoré. Et c'était aussi gonflant de te faire taire.」
 「Toi alors ! Je suis une sorte de moustique pour toi ? C'est ça ?!」
-「Sachant qu'on n'arrive jamais à avoir une discussion digne de ce nom, alors même celle des moustiques est plus intéressante.」
+「Tu sais, même en termes de communications impossibles, les moustiques sont plus distingués que toi.」
 *page6|
 「...... Oh, ce qui veut dire ?」
 「On n'arrive pas à se comprendre. Une conversation sans aucun sens, c'est comme un rendez-vous entre amoureux, non ?」

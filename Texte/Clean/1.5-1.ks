@@ -41,12 +41,12 @@
 　Du vieil homme le saluant,
 　au jeune homme, dans la vingtaine, qui marchait courbé,
 　en passant par la fille assise sur le banc, entourée d'oiseaux.
-　Mais pour quelqu'un comme Sōjūrō, c'était une scène difficile à comprendre.
+　Pour Sōjūrō, c'était un spectacle rare et inestimable.
 　Comme il n'était pas encore habitué à la ville, il devait s'efforcer d'en saisir les règles.
 *page10|
 　C'était soit simple soit compliqué,
 　et ça suivait une logique ou non.
-　Comparée à la montagne où il suffisait de vivre en harmonie avec la nature, la vie en ville était ponctuée par beaucoup trop de choix.
+　En comparaison avec la montagne où il suffisait de vivre en harmonie avec la nature, la vie en ville était ponctuée par beaucoup trop de choix.
 　On pouvait même aller jusqu'à dire que pour le Sōjūrō actuel, c'était nocif.
 *page11|
 　Pour le moment, tout ce qui lui était arrivé n'avait fait qu'aggraver son anxiété.

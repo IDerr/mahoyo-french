@@ -312,12 +312,12 @@ Et puis, Tobimaru convient mieux pour ce genre de rencontre éphémère.』
 　Selon l'opinion générale des élèves,
 　Aozaki Aoko était toujours de mauvaise humeur.
 *page75|
-　De l'avis de 90 % d'entre eux, même Aoko n'avait pas assez de temps libre pour être énervée 24 heures sur 24.
+　Dans 90 % des cas, ce n'était qu'une simple idée préconçue, car Aoko n'avait évidemment pas assez de temps libre pour être énervée 24 heures sur 24.
 　Son tempérament était simplement tel qu'elle ne cherchait jamais à se défiler,
-　et elle avait juste l'air énervée, en général subtilement et parfois franchement, par quelque chose d'invisible.
-　Et donc, 90 % des élèves pensaient que ce n'était qu'une des sept histoires de fantômes infondées de l'école montées en épingle par les rumeurs.
+　et elle avait juste l'air énervée, parfois imperceptiblement et parfois franchement, par quelque chose d'invisible.
+　Et donc, à cause de ce préjugé erroné 90 % du temps et exagéré par les rumeurs, on la considérait comme l'une des sept grandes menaces de l'école.
 *page76|
-　Mais les 10 % restants étaient dans le vrai.
+　Mais les 10 % restants étaient fondés.
 　Il arrivait à Aoko de montrer une telle animosité envers des choses inoffensives qu'elle se soupçonnait d'être victime de maux de tête chroniques.
 　Ce jour-là correspondait à ces 10 %.
 　C'était dans ces moments-là,[r]
@@ -329,10 +329,10 @@ Et puis, Tobimaru convient mieux pour ce genre de rencontre éphémère.』
 *page78|
 　La première impression qu'il donnait était celle de la tranquillité des fleurs sauvages.
 　Alors que son dos était bien droit, il n'était absolument pas tendu ; en clair, il était calme.
-　Toutefois, c'était ténu, mais il ne semblait pas tout à fait rassuré.
+　Sans aller jusqu'à dire qu'il paraissait chétif, il évoquait quelqu'un de passif et peu fiable.
 *page79|
 　On pouvait voir, même avec son uniforme, qu'il avait un physique plus fin que la moyenne.
-　Se trouvait ici le portrait d'un adolescent banal dont les cheveux noirs n'étaient pas très soignés et dont les paupières ne battaient pas souvent.
+　Se trouvait ici le portrait d'un adolescent banal aux cheveux noirs en bataille et qui n'avait rien de particulièrement remarquable.
 　Non. S'il fallait le présenter sous un jour favorable, il faisait plus jeune homme qu'adolescent.
 　Cette impression de calme démontrait sa maturité.
 *page80|
@@ -381,10 +381,10 @@ Et puis, Tobimaru convient mieux pour ce genre de rencontre éphémère.』
 　Comme par exemple, M. Yamashiro derrière Aoko.
 　Il avait pensé bien faire en choisissant comme guide une élève modèle, mais on ne savait trop pourquoi, celle-ci était de mauvaise humeur. Même maintenant, l'atmosphère était tendue.
 *page91|
-　Arrivé ici, Yamashiro reconnut son erreur.
-　C'était un peu tard,
-　mais cette lycéenne, qui résolvait tout problème avec efficacité, pouvait devenir un cataclysme à en faire trembler l'école si on commettait une erreur lorsqu'elle entrait en scène.
-　Ce plan multifonction constituait une sorte de dernier recours, et les professeurs présents par hasard à ce moment-là étaient en général tenus pour responsables de tout scandale.
+　À cet instant, Yamashiro reconnut son erreur.
+　C'était un peu tard pour le réaliser,
+　mais cette lycéenne, qui résolvait tout problème avec efficacité, pouvait devenir un cataclysme à en faire trembler l'école à la moindre erreur.
+　Dans ce cas de figure, elle faisait penser à un joker au visage de démon, et le professeur alors présent sur les lieux était en général tenu pour responsable de l'incident.
 *page92|
 「Ah---, oui. Vous devriez vous en sortir, on dirait que vous allez bien vous entendre !
 　...... Bon, eh bien, je peux vous laisser à présent ?」

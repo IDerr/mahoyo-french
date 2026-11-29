@@ -40,8 +40,8 @@
 　L'établissement était une figure dans le quartier, et plutôt que de régler ses machines de manière abusive, il se contentait de générer des revenus modestes mais réguliers auprès des habitants locaux.
 　Mais malgré les intentions de l'enseigne, la clientèle était particulièrement variée.
 *page10|
-　On y trouvait des gens venus simplement pour s'amuser, des pros dont c'était le gagne-pain, et enfin des individus qui en tiraient profit en fraudant.
-　Parmi eux, certains accédaient au système électrique en intervenant directement sur ces machines typiques des années 80. Puis ils rendaient le programme fou et pouvaient ainsi réaliser facilement le jackpot.
+　On y trouvait des gens venus simplement pour s'amuser, des pros dont c'était le gagne-pain, et enfin des individus qui trafiquaient les machines pour toucher le gros lot.
+　Parmi les méthodes utilisées, il y avait un dispositif en vogue depuis le milieu des années 80 : en accédant de l'extérieur au système électrique des bornes de jeu, il rendait le programme fou et permettait de réaliser facilement le jackpot, comme le fameux triple sept.
 *page11|
 　Évidemment, l'établissement aurait préféré refuser l'accès à ce genre de personnes, mais sans preuve irréfutable, il ne pouvait pas leur interdire d'entrer.[r]
 　À partir du moment où le client constituait le cœur du commerce, la règle était de les soupçonner sans les punir.
@@ -65,7 +65,7 @@
 　Elle portait un vêtement occidental vert soulignant clairement sa ligne. Sa veste et sa jupe formaient un ensemble assorti.
 　Ses jambes n'étaient pas nues : elle portait des collants.
 　Ses jambes fines étaient élégamment croisées, et sa grâce était telle qu'elle donnait l'impression de poser pour une peinture plutôt que de jouer au pachinko.
-　Elle avait de courts cheveux rouges, et les lunettes qu'elle portait avec indifférence, tout comme ses lèvres rouges, lui donnaient un air encore plus distingué.
+　Elle avait de courts cheveux roux foncés et les lunettes qu'elle portait avec prestance, ainsi que ses lèvres rouges, lui allaient à merveille.
 *page15|
 　À vrai dire, une telle beauté ne devrait pas se trouver là, à jouer avec autant de zèle.
 　À ses pieds, quatre grandes boîtes s'entassaient les unes sur les autres, et sa chance semblait ne jamais vouloir tarir.
@@ -132,7 +132,7 @@
 「C'est pour ça que je vois ce genre d'illusion.」
 　Sōjūrō murmura et secoua un peu la tête de côté.
 　Les faits sont les faits : ainsi allait le monde.
-　Tobimaru avait beau lui avoir dit le contraire, Sōjūrō savait que cet évènement était réel.
+　Même s'il avait dit le contraire à Tobimaru, Sōjūrō savait que cet évènement était réel.
 *page28|
 　Comparé à la montagne, cet endroit était un véritable pays de magie.
 　Alors, il ne serait pas bizarre si de véritables magiciens s'y cachaient discrètement.
