@@ -290,7 +290,7 @@ Toutes les couches à plein régime―――!」
 　Ce n'était pas quelque chose de méprisable.
 　Ce n'était pas non plus un tabou quelconque.
 *page59|
-“―――Toi.”
+“―――Tais-toi.”
 　Pourtant, sa voix tremblait de colère.
 　La mort rouge en fut légèrement déconcertée.
 *page60|
@@ -348,7 +348,7 @@ Toutes les couches à plein régime―――!」
 　Il était impossible qu'un “utilisateur de prana” supérieur à Flat Snark, le roi des réceptacles ayant vécu mille ans, apparaisse à cette époque―――!
 *page70|
 「Fu―――, uu......!」[r]
-　Son souffle s'accéléra.
+　Elle tâcha de calmer sa respiration.
 　Elle se prépara à la souffrance qui allait suivre.
 　Démolir cette glace.
 　Elle pouvait utiliser la même quantité de prana que son adversaire.

@@ -4,7 +4,7 @@
 *page1|
 「Dégage de mon chemin......!」
 　Et donc, s'échapper du sous-sol s'avérait extrêmement difficile.
-　Aoko avait déjà parcouru une petite distance dans le labyrinthe, mais à mi-chemin, elle faillit se faire écraser par le plafond qui s'effondrait. [l]C'était la deuxième, non, maintenant la troisième fois qu'elle s'arrêtait une seconde à cause des décombres.
+　Aoko avait traversé le labyrinthe par le trajet le plus court, mais à un moment en chemin, elle avait failli se faire écraser par le plafond en train de s'effondrer. [l]C'était à présent la deuxième, non, la troisième fois qu'elle s'arrêtait une seconde à cause des décombres.
 *page2|
 　Tout en courant, elle démolissait avec ses balles de prana les débris qui tombaient et s'entassaient dans l'escalier.
 　Le brouillage dû à l'Automate avait déjà cessé,

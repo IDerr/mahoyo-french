@@ -252,7 +252,7 @@
 「――――――」
 　Peut-être avait-il ressenti là quelque chose de choquant ou de repoussant.
 　Sōjūrō s'arrêta un instant de marcher,[r]
-　et son poursuivant suivit son regard.
+　et son poursuivant ignora son regard avec indifférence.
 *page59|
 「Aah, ça ? D'habitude, je le cache avec une pommade de revêtement, mais aujourd'hui, c'est spécial.
 　C'est ce qu'on appelle un Sceau Magique, c'est la preuve que l'on est Mage.

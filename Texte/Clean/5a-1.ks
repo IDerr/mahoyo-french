@@ -69,7 +69,7 @@
 *page17|
 　En 1986, cinq ans après l'ouverture du parc.
 　La mauvaise gestion de l'entreprise qui empirait,
-　combinée à la retraite de Yurihiko, qui faisait de son mieux pour la maintenir à flot, aggrava la situation et mena la gérance de Kitsy Land à la faillite.
+　combinée à la retraite de Yurihiko, qui avait misé ses vieux jours sur le succès de Kitsy Land, rendit son exploitation particulièrement difficile.
 　Ce fut ainsi que l'unique parc d'attractions de Misaki, bien que regretté par les habitants du quartier, termina sa courte vie.
 *page18|
 　...... Par ailleurs,[wait canskip=0 time=800][r]

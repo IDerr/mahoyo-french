@@ -145,7 +145,7 @@
 　Il était sur le point de ne plus savoir quoi faire devant cette situation plus incroyable encore que la parade du parc d'attractions.
 　Il se trouvait de toute évidence à l'intérieur de la fiole que Kuonji Alice avait sortie.
 *page34|
-「Tu aurais pu prévenir.」
+「Je ne m'y attendais pas.」
 　Blasée par le mauvais caractère d'Alice, Aoko jeta un coup d'œil au petit récipient posé sur la table.
 「Il est dans la même situation qu'il y a deux nuits.[r]
 　Sauf que cette fois, il est réveillé.」

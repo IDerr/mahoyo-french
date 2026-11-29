@@ -74,7 +74,7 @@
 　Cet ennemi se moquait complètement d'Aozaki Aoko.
 *page16|
 「...... Hmm. Même si c'est mon ennemi, son jugement est plutôt correct.」
-　Étouffant sa colère, elle tâchait d'endiguer ses émotions en pleine effervescence.
+　Même si elle ne décolérait pas, ses autres émotions en pleine effervescence étaient en train de se calmer.
 　Elle affichait le visage d'un prédateur implacable, ce qui semblait étrange chez une jeune fille de 17 ans.
 *page17|
 「Tu as l'air plus sérieuse qu'avec moi.」

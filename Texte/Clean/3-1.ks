@@ -29,7 +29,7 @@
 　Dans un recoin de mes lointains souvenirs d'enfance.
 　Des souvenirs vagues comme dans un journal illustré.
 　...... Lors des nuits noires, j'entendais toujours les mots de mon grand-père résonner dans ma tête.
-　Peu importait à quel point le vent soufflait fort, et même si ces mots funestes ressemblaient au chant d'une jeune fille toute proche auquel je me serais habituée, je ne pouvais pas les étouffer.
+　Même si le vent soufflait fort et la cloche de la jeune fille à mes côtés émettait un son si merveilleux qu'il en était envoûtant, ça ne suffisait pas à étouffer ces paroles funestes.
 *page8|
 「...... Nous sommes arrivées.」
 　dit Alice à côté de moi.

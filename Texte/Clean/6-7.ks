@@ -64,7 +64,7 @@
 　Même s'il disait ne pas savoir, Sōjūrō répondit avec sérieux. Aoko en resta perplexe.
 *page15|
 「Cependant, j'ai compris ce que tu voulais dire.
-　Tenir une promesse, ça implique d'en respecter les termes, mais également l'esprit.」
+　Tenir une promesse, ce n'est pas tant respecter le résultat que le processus lui-même, en fait.」
 　Sans aucune honte, Sōjūrō sourit ouvertement à Aoko.
 　Ce visage souriant exprimait une pure joie, à tel point qu'il donnait envie d'y répondre aussi par un sourire.
 *page16|
@@ -138,7 +138,7 @@ Pour faire simple, les seuls lieux sûrs sont ta chambre et cette pièce.」
 　“Cui cui cui.”
 　le rouge-gorge bleu apparut de nulle part, accompagné d'un léger bruit de battement d'ailes.
 *page31|
-　Le vaillant petit oiseau tourna ses yeux innocents vers Sōjūrō.
+　Le grassouillet petit oiseau tourna ses yeux innocents vers Sōjūrō.
 　L'oiseau bleu, signe de la prospérité selon les croyances populaires, battit des ailes comme pour l'encourager devant l'épreuve qui l'attendait,
 　et sans la moindre pitié, éteignit la lumière du salon.
 *page32|

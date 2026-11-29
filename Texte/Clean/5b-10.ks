@@ -146,7 +146,7 @@ Mais toi, non seulement tu es fatiguée, mais en plus tes blessures te font souf
 　Donc ça va.」
 *page32|
 　dit-elle en lui signifiant que,
-　même si elle le laissait fuir ainsi,
+　même s'il l'aidait autant,
 　si elle s'en sortait, elle devrait de toute façon le tuer à un moment ou à un autre.
 　En sous-entendant que cette issue ne la dérangerait pas.
 *page33|
@@ -175,7 +175,7 @@ Mais toi, non seulement tu es fatiguée, mais en plus tes blessures te font souf
 　Le futur d'Aoko n'existait plus.
 　Elle l'avait avoué et lui avait ordonné de s'enfuir, et pourtant, pourquoi ce garçon lui disait-il de coopérer―――
 *page39|
-「Je ne comprends pas. Pourquoi pousser le bouchon aussi loin ?
+「Je ne comprends vraiment pas. Pourquoi t'obstines-tu à ce point ?
 　Si tu restes avec moi, tu vas mourir. [l]
 Je te le répète une dernière fois, alors réfléchis bien...... Tu devrais t'enfuir maintenant.」
 *page40|
