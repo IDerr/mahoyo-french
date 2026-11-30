@@ -153,9 +153,9 @@ Mais bon, je tiens le pari. Je vais le noter dans l'historique du conseil étudi
 Par exemple, son côté stupide, ou quand il fait des classements de la meilleure fille sans se gêner, ou encore quand il prépare des rencontres de groupe. On ne peut pas rivaliser avec lui, vraiment !」
 　“Oui oui”, acquiescèrent avec force tous les garçons de la classe A.
 *page38|
-「Vous foutez pas de moi ! Vous autres, vous vous en tirez toujours avec la meilleure part du gâteau !
+「Vous foutez pas de moi ! Vous vous en tirez toujours avec la meilleure part du gâteau !
 　“Organise une soirée Karaoké”, “Je veux m'amuser avec des filles”,[r]
-　vous me faites tout le temps ce genre de caprices ! Pourquoi à chaque fois, c'est moi qui dois tout organiser tout seul ? On est allés tous ensemble espionner le club de tennis, alors pourquoi j'ai été le seul à être traité comme un scélérat ? Il serait peut-être temps que je me rende compte que vous vous servez de moi depuis toujours ?」
+　vous me faites tout le temps ce genre de caprices ! Et pourquoi je me retrouve toujours à payer l'addition tout seul ? Et quand on est tous allés espionner le club de tennis, pourquoi y a que moi qu'on a traité comme un voyou ? Faudrait peut-être me rendre à l'évidence : vous vous servez de moi depuis toujours ?」
 *page39|
 「Incroyable, il ne l'avait pas encore réalisé ! C'est un vrai de vrai !」
 「Désolé, mais grâce à toi, je me suis même trouvé une petite amie ! Elle a pour phrase fétiche : “C'est toujours mieux que Kinomi” !」
@@ -262,10 +262,10 @@ Ou plutôt qui se grattait la tête.[r]
 　Sōjūrō cligna des yeux, étonné.
 　Il ne voyait pas très bien où voulait en venir Kinomi.
 *page65|
-「Je voulais dire, il t'arrive bien d'être excité par des filles de notre âge malgré leurs airs de gamine quand elles semblent sans défense, non ?」
-「D'abord, laisse-moi vérifier par moi-même si elles sont vraiment sans défense ou pas.」
-　Sōjūrō fronça les sourcils d'un air sévère,
-　peut-être par considération envers une certaine personne sans défense, ou bien par dépit d'avoir été distrait par elle.
+「J'veux dire, quand les filles de notre âge prennent des airs de gamines sans défense, ça te fait un petit quelque chose, non ?」
+「Oui. Même si j'aimerais quand même qu'elles évitent de se mettre inutilement en danger.」
+　Était-ce par considération pour ces jeunes filles sans défense,
+　ou parce que c'était une source de préoccupation pour lui ? Sōjūrō prit un air sombre, comme s'il était mal à l'aise.
 *page66|
 「C'est bon comme ça, je te dis, c'est parfait ! Puisqu'un lycéen est composé à 60 % de désir sexuel !
 　Bon, maintenant que c'est décidé, allons donc draguer sans attendre ! La qualité de la prise dépend des visages présents !」
@@ -426,7 +426,7 @@ Ou plutôt qui se grattait la tête.[r]
 　Aozaki ne fait que détruire, et Alice fabrique toutes sortes de choses dont elle se sert ensuite pour détruire. Au moins, Alice est quelque peu productive.」
 *page104|
 「J'ai peur, Aoko. Je ne sais pas pourquoi, mais ma poitrine me fait mal. Je ne pensais pas qu'une telle chose pouvait arriver.
-　Je ressens la même chose que si une girafe de passage avait cassé ma tasse favorite et me réconfortait en disant qu'il valait mieux que ce soit elle qu'un troll.」
+　Je ressens la même chose que si j'avais cassé ma tasse favorite et une girafe qui passait par là essayait de me consoler en disant que c'était toujours mieux qu'un troll.」
 「Qu'est-ce que ça veut dire, ça ?」
 *page105|
 　Froissée, Aoko fixait sa partenaire assise face à elle.

@@ -102,7 +102,7 @@ Je l'ai réalisé après beaucoup de réflexion, mais apparemment, je n'ai pas a
 「Oui ben, c'est surtout le fait que tu pensais avoir de l'imagination tout court qui m'épate, mais...... bon, viens là.」
 *page25|
 　Malgré sa surprise, Kinomi prit Sōjūrō par l'épaule et l'attira dans un coin de la classe.
-　Lorsqu'il l'avait abordé, l'air sérieux, en lui disant que les filles étaient compliquées, Kinomi avait failli tourner de l'œil, mais à la réflexion, c'était la première fois que Sōjūrō venait lui demander conseil.
+　Lorsqu'il l'avait abordé, l'air sérieux, en lui disant que les filles étaient compliquées, Kinomi avait failli éclater de rire, mais à la réflexion, c'était la première fois que Sōjūrō venait lui demander conseil.
 *page26|
 　Cet homme, qui accomplissait sans broncher la plupart des tâches qu'on lui confiait au travail, était troublé.
 　Ça devait donc être vraiment quelque chose d'important.

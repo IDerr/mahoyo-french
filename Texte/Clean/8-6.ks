@@ -72,7 +72,7 @@ même si tel était son point de vue, chasser Sōjūrō sans raison serait aussi
 *page17|
 「........................」
 　Alice prit cela pour une provocation et avala le semblant de nourriture tout en fronçant les sourcils.
-　...... Elle avait un goût épicé, mais elle n'était pas répugnante au point d'être immangeable. Si elle se laissait aller à une certaine audace, ce goût pourrait très bien devenir une sorte de drogue à l'avenir.
+　...... Son goût était difficile à décrire, mais il n'était pas mauvais au point d'être immangeable. S'il fallait lui faire un reproche, ce serait son potentiel à devenir addictif.
 *page18|
 「Je voudrais te demander une chose.」
 　Sōjūrō interrompit sa dégustation et s'adressa à Alice.

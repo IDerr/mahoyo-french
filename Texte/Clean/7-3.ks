@@ -56,7 +56,7 @@
 *page14|
 「Le seul moment où je la vois, c'est lors des repas, et tu sais à quoi ils ressemblent. Comment veux-tu que nous sympathisions, Aozaki ?」
 「Vraiment ? Je pense qu'il y a de l'espoir, pourtant.
-　Tu n'es pas effrayé par Alice, et elle désespère de trouver une raison pour te mettre dehors.
+　Tu n'es pas effrayé par Alice, et elle se démène pour trouver une raison de te mettre dehors.
 　Ce sont de bonnes conditions.」
 *page15|
 「...... Je ne comprends absolument pas, Aozaki.

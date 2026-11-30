@@ -469,7 +469,7 @@ Heureusement, ce dernier se calma enfin.
 　Tobimaru ne voulait rien avoir à faire avec ces deux-là, mais il était déjà à portée de vue.
 　S'il poursuivait son chemin en les ignorant, la jeune fille ne ferait sûrement pas d'histoire, mais le vieil homme se plaindrait probablement à grands cris.
 *page115|
-「Bonjour. Vous vous morfondez déjà de si bon matin, vieux Tokitsu ? À force de ruminer, vous finirez par y rester. Vous feriez mieux d'accepter votre échec pour rassurer vos fils !」
+「Bonjour. Vous vous morfondez déjà de si bon matin, vieux Tokitsu ? À force de ruminer, vous allez rater votre sortie. Vous feriez mieux de partir en paix au plus vite pour que vos fils aient l'esprit tranquille !」
 「Tiens donc ? Mais qui vois-je là ? Si ce n'est pas le sale gamin de l'Engoulevent.
 　Bonjour Tobi. Je vois que tu es toujours aussi matinal.」
 *page116|
@@ -821,7 +821,7 @@ Et puis, il n'y a pas beaucoup de jeunes de notre âge qui pensent qu'aider son 
 　Le suspect numéro un confessa son ignorance après être arrivé là.
 　Kinomi Hōsuke, qu'elle supposait être un complice voire le principal contrevenant, n'était en fait qu'un passant A qui n'était bon qu'à leur mettre des bâtons dans les roues.
 *page205|
-「...... Je te jure. Je me sens bousculée dans mes habitudes quand je vois un irresponsable pareil.
+「...... Je te jure. Un manque de responsabilité pareil, ça en devient presque rafraîchissant.
 　Au fait Kinomi, tu as déjà vu des westerns ?[r]
 　Tu sais comment finit systématiquement l'informateur qui ne sert à rien ?」
 「N-Non, je n'aime pas trop les films.[r]

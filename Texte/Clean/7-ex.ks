@@ -205,7 +205,7 @@ Vous connaissez l'histoire : même dans une ville tranquille, il suffit que le m
 　La voix de Kumari contenait un brin de tendresse.
 　Comme si elle visualisait dans sa tête l'apparence de l'oiseau, alors qu'elle ne l'avait jamais vu que dans un livre d'illustrations.
 *page51|
-「Ils vivaient en Amérique du Nord. En été, ils se déplaçaient du sud vers le nord, puis migraient du nord vers le sud pour passer l'hiver.
+「Ils vivaient en Amérique du Nord. Au printemps, ils se déplaçaient du sud vers le nord, puis migraient du nord vers le sud pour passer l'hiver.
 　Cette histoire date de plus de cent ans.
 　Auparavant, ils étaient les animaux “supérieurs” les plus nombreux à la surface de la Terre.
 　Après tout, ils comptaient près de cinq milliards d'individus. On dit qu'ils étaient plus nombreux que la population humaine totale de l'époque, alors ça devait valoir le coup de voir ça.」
