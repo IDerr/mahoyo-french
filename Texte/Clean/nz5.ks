@@ -54,7 +54,7 @@
 　Le dernier est encore secret.[r]
 　Cette fois-ci, parlons de Thames.
 *page17|
-　Il tire son origine de la chanson issue de “le Pont de Londres”.[r]
+　Il tire son origine de la chanson “le Pont de Londres”.[r]
 『Le Pont de Londres est tombé, est tombé, est tombé,[r]
 　le Pont de Londres est tombé, My Fair Lady.』
 *page18|

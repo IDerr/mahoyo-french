@@ -15,7 +15,7 @@
 *page4|
 　Seule sa paire de chaussures produisait du bruit.
 　Peut-être souhaitait-il ménager le couloir vétuste, ou bien la joie avait-elle allégé son corps,
-　mais le garçon emmitonné avait totalement étouffé son poids de trente kilos qui aurait dû peser sur les planches de bois.
+　mais le garçon emmitouflé avait totalement étouffé son poids de trente kilos qui aurait dû peser sur les planches de bois.
 *page5|
 　Selon les légendes, les bêtes mystiques pouvaient fouler un champ sans même faire ployer les herbes qui y poussaient.
 　Le garçon semblait s'inscrire dans cette catégorie d'êtres vivants.
@@ -744,7 +744,7 @@ Je te vois bien transformer une usine ou des bureaux quelconques en base secrèt
 *page178|
 　Fumizuka Eiri avait toujours été ce genre d'homme.
 　Il n'avait besoin ni d'une raison de combattre, ni d'un adversaire,
-　ni de la fatalité et ni même de la haine.
+　ni du destin, ni même de la haine.
 　Il n'était qu'une machine à l'affût du moment propice.
 　C'était une incarnation du “meurtre” bien entraînée qui ne montrait aucune hésitation à tuer.
 *page179|
@@ -803,7 +803,7 @@ Je te vois bien transformer une usine ou des bureaux quelconques en base secrèt
 　La sœur laissa échapper quelques plaintes et souleva d'une seule main un escabeau.
 　Il s'agissait d'un outil bien solide utilisé pour le nettoyage des vitres de l'église ; il fallait normalement deux adultes pour le soulever, mais cela ne semblait pas être un problème pour la sœur.
 *page193|
-「La dépravation morale des gens me préoccupe, mais il faut aussi prendre en compte la baisse du pouvoir d'achat. On parle même de l'instauration d'une nouvelle taxe sur la consommation. Je dois absolument faire comprendre à père Eiri la merveille que sont les cérémonies de mariage qui donnent des résultats incroyables en une seule journée.
+「La dépravation morale des gens me préoccupe, mais il faut aussi prendre en compte la baisse du pouvoir d'achat. On parle même de l'instauration d'une nouvelle taxe sur la consommation. Je dois absolument faire comprendre au père Eiri la merveille que sont les cérémonies de mariage qui donnent des résultats incroyables en une seule journée.
 　Il s'occupe de n'importe qui au gré de son humeur sans penser aux conséquences. Qui va s'occuper des chats errants qui se réunissent dans l'arrière-cour ? Aaah, c'est pour moi, n'est-ce pas ? Ça aussi, c'est moi qui dois m'en charger ? Vous me donnez tous les travaux manuels, hein ?」
 *page194|
 　Cette sœur qui s'était transformée en machine à doléances se nommait Suse Yuika.
@@ -822,7 +822,7 @@ Je te vois bien transformer une usine ou des bureaux quelconques en base secrèt
 　La sœur aveugle décela la présence du petit chien apparu subitement devant l'église.
 *page198|
 「Pardonne-moi. Aujourd'hui, c'est réservé aux chats. Si tu te mêles à eux, ils risquent d'avoir peur.
-　Si tu veux à manger, je t'en apporterai ici. Tu pourras entrer à l'intérieur une autre fois. Si tu approches encore, je devrais t'expulser jusqu'au toit de la maison d'en face.」
+　Si tu veux à manger, je t'en apporterai ici. Tu pourras entrer à l'intérieur une autre fois. Si tu approches encore, je devrai t'expulser jusqu'au toit de la maison d'en face.」
 *page199|
 　La sœur arrêta du pied le petit chien brun qui tentait de passer la grille de l'église.
 　Yuika se montrait un peu brutale avec les êtres vivants qui n'étaient pas humains.

@@ -151,8 +151,8 @@ Ce soir, j'irai la rejoindre au portail, puis nous reviendrons ensemble au manoi
 「Ils se rapprocheraient vraiment d'une chose visiblement dangereuse par simple gourmandise ?」
 *page37|
 「C'est vrai, mais cela dépend des circonstances.
-　Même les animaux céderaient à la tentation s'ils meurent de faim.
-　Si jamais ils tombent dans ce piège, il n'y a que leurs pattes qui seraient blessées, et même s'ils savent que c'est dangereux, ils préfèrent peut-être manger en connaissant les risques plutôt que de mourir de faim.」
+　Même les animaux céderaient à la tentation s'ils mouraient de faim.
+　Si jamais ils tombaient dans ce piège, il n'y aurait que leurs pattes qui seraient blessées, et même s'ils savaient que c'est dangereux, ils préfèreraient peut-être manger en connaissant les risques plutôt que de mourir de faim.」
 *page38|
 　...... Oui.
 　Quand bien même un chasseur viendrait leur donner la mort, il leur était impossible de résister à la faim.

@@ -89,7 +89,7 @@
 　D'apparence toujours détachée, Alice disparut dans la salle de bains.
 *page23|
 　Quelques minutes plus tard,
-　juste avant de sortir pour effectuer ses prérogatives de Mage, Aoko, qui venait de reprendre ses esprits, questionna sa partenaire dans un éclair de lucidité.
+　juste avant de sortir en tant que Mage, Aoko, qui venait de reprendre ses esprits, questionna sa partenaire dans un éclair de lucidité.
 *page24|
 「Ah oui, au fait, Alice. Quand tu parlais de cicatrice, tu faisais référence à ça ?」
 「...... Ça, ce n'est pas une cicatrice.

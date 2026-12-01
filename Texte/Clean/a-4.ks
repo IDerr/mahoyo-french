@@ -83,7 +83,7 @@ Vois-tu, même au repos, ces Runes n'ont pas un état stable. À la minute où n
 　Ainsi, même la nuit la plus profonde ne suffirait pas pour que ce soleil se couche. Et comme tu le vois, le camouflage était lui aussi parfait grâce aux chutes de neige.」
 *page17|
 　Elle le disait avec légèreté, mais Alice n'arrivait pas à estimer la ténacité, la technique et le talent nécessaires pour réaliser cette tâche.
-　Alice doutait même que dix Mages experts en Runes seraient capables d'accomplir la même chose en une journée.
+　Alice doutait même que dix Mages experts en Runes soient capables d'accomplir la même chose en une journée.
 　De plus, la Rune utilisée était une technique inconnue non brevetée par l'Association.
 *page18|
 「...... Je me cherche peut-être des excuses,

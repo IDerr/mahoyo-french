@@ -1,6 +1,6 @@
 ﻿*page0|
 　Lorsque l'école se termina ce jour-là, Sōjūrō se rendit directement à son travail.
-　Les seuls emplois pour lesquels il avait reçu une autorisation de l'école étaient chez le restaurant chinois et le marchand de poissons de la rue marchande du vieux quartier. Il gardait les autres secrets.
+　Les seuls emplois pour lesquels il avait reçu une autorisation de l'école étaient au restaurant chinois et chez le marchand de poissons de la rue marchande du vieux quartier. Il gardait les autres secrets.
 　Et ce n'était pas seulement parce qu'il en avait trop, mais surtout parce que ces endroits semblaient être en infraction avec la loi.
 *page1|
 　Le travail d'aujourd'hui était le plus suspect d'entre tous : le pachinko devant la gare de Yashirogi.

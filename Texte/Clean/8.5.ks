@@ -262,7 +262,7 @@ Pour le dîner, c'est moi qui me mettrai aux fourneaux, alors―――[wait time
 　Cependant, se répéta Aoko.
 　La morale et la conscience sont deux notions importantes, mais honnêtement, étant elle-même une étudiante vivant grâce au soutien financier de ses parents, cet argent était difficile à jeter......!
 *page64|
-「...... C'est vrai. Même si je le ferai démissionner, jeter l'argent qu'il a économisé jusqu'à présent serait du pur gâchis...... [l]
+「...... C'est vrai. Même si je parviens à le faire démissionner, jeter l'argent qu'il a économisé jusqu'à présent serait du pur gâchis...... [l]
 Tant pis, je vais devoir agir dans l'ombre.」
 　murmura la Présidente Démoniaque du Conseil Étudiant, tout en préparant son plan, enfoncée dans le sofa.
 　Sa nature cupide, qui se manifestait sans même qu'elle en soit consciente, était à la fois sa plus grande qualité et son plus grand défaut.
@@ -766,7 +766,7 @@ pendant que moi, je te prête assistance tout en me préoccupant de lui en tant 
 　C'était le slogan du célèbre système véreux des ventes pyramidales.
 *page192|
 「Ben, en fait...
-　Shizuki voulait gagner plus d'argent, alors je l'ai présenté à un travail un peu louche.」
+　Shizuki voulait gagner plus d'argent, alors je lui ai proposé un travail un peu louche.」
 *page193|
 　Les faits remontaient à quelques jours avant les examens.
 　Son camarade de classe, sans le sou pour certaines raisons, était venu lui demander conseil. Kinomi l'avait donc recommandé pour un emploi dont une de ses connaissances lui avait parlé.
@@ -1255,7 +1255,7 @@ Que comme elle me faisait confiance, je pouvais agir comme si j'étais son petit
 　En fin de compte, elle ne fait qu'acheter un étranger. On ne peut pas dire que tu fasses office de petit-fils.」
 *page312|
 「Elle le sait mieux que quiconque.
-　Mais même si elle sait que ce n'est que la comédie, elle n'avait rien d'autre en quoi croire.
+　Mais même si elle sait que ce n'est que de la comédie, elle n'a rien d'autre en quoi croire.
 　Ce qu'elle désire le plus en ce moment, c'est son petit-fils qui s'est éloigné d'elle. En compensation, elle m'a remis la chose en laquelle elle croit le plus, gage de sa sincérité.」
 *page313|
 「――――――」

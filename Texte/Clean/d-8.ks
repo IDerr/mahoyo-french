@@ -122,7 +122,7 @@ Si tu as des regrets ou non.」
 *page27|
 　“...... Aah”, fit-il dans un souffle.
 　Il serra les mâchoires et refoula un flot d'émotions.
-　Il fit ses adieux à toutes les choses, formes et odeurs qu'ils seraient incapables de saisir à nouveau et qui s'estompaient déjà.
+　Il fit ses adieux à toutes les choses, formes et odeurs qu'il ne pourrait plus saisir et qui s'estompaient déjà.
 *page28|
 「―――Je vois. Les regrets disparaissent aussi avec le temps.」
 　Tandis qu'il murmurait, une infime douleur passa sur ses traits.

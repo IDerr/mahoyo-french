@@ -3,9 +3,9 @@
 　Une nostalgie bien plus profonde qu'un simple mal du pays,
 　car même lui était capable de sentir qu'elle remontait à des temps lointains.
 *page1|
-　Il ne se rappellerait plus très bien à quoi ressemblait ce personnage.
-　Peut-être avait-il son âge ? Pourtant, il lui semblait aussi avoir eu affaire à un vieillard.
-　Cet individu avait forme humaine, mais il n'avait pu discerner son visage.
+　Cette silhouette lui rappelait quelqu'un, mais il ne voyait pas qui.
+　Peut-être avait-il son âge ? Pourtant, il avait aussi l'air d'être un vieillard.
+　Cet individu avait forme humaine, mais il ne pouvait discerner son visage.
 　Et quand bien même, il n'aurait trouvé aucune expression adéquate pour le décrire.
 　Il n'était sûr que d'une chose : cet homme-fumée était le fameux “grand-père” dont avait parlé Aoko.
 *page2|

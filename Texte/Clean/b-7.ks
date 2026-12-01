@@ -154,7 +154,7 @@ Sinon, pourquoi m'aurait-elle envoyé une marionnette me ressemblant comme deux 
 　L'intérêt de Sōjūrō se portait principalement sur ce qui s'était passé la nuit précédente.
 *page38|
 「Idiot. Il n'est plus question de savoir où on en est, nous avons été battues à plate couture.」
-　Aoko annonça sa défaite avec détachement. Elle employa un ton si enjoué qu'on aurait presque cru qu'elle aurait fait la ola si elle avait pu bouger convenablement ses deux mains.
+　Aoko annonça sa défaite avec détachement. Elle employa un ton si enjoué qu'on aurait presque cru qu'elle aurait levé les bras en criant banzai si elle avait pu bouger convenablement ses deux mains.
 *page39|
 「À plate couture......?」
 「Oui. Il faut bien se rendre à l'évidence.
@@ -172,7 +172,7 @@ Sinon, pourquoi m'aurait-elle envoyé une marionnette me ressemblant comme deux 
 *page42|
 「Le père Eiri m'a aidée parce qu'il est neutre, mais Yuika est un agent de l'Église. Dès que mes blessures seront guéries, elle me dira de dégager. [l]
 Après tout, à l'origine, les Mages ne sont rien d'autre que des rivaux à écarter pour l'Église.
-　Quant à cette idiote de Ritsuka―――ma foi, si on la supplie, elle nous aiderait sûrement.」
+　Quant à cette idiote de Ritsuka―――ma foi, si on la supplie, elle nous aidera sûrement.」
 *page43|
 　Aoko marmonnait une histoire incompréhensible pour Sōjūrō.
 「Ce n'est pas ce que je veux savoir, Aozaki. [l]

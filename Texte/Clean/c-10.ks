@@ -119,7 +119,7 @@
 “...... C'est complètement stupide.”
 　J'interromps mon avancée.
 　Je change de chemin sur un caprice.
-　Ce n'est pas que mes priorités ont changé, juste que quelque chose m'a énormément énervée. Pour faire simple―――
+　Ce n'est pas que mes priorités aient changé, juste que quelque chose m'a énormément énervée. Pour faire simple―――
 *page23|
 “Tu appelles ça un passé......?!”
 　Si je ne me défoule pas sur quelqu'un, je n'arriverai jamais à me calmer......!!

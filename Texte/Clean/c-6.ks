@@ -6,7 +6,7 @@
 　Il savait aussi que pour un animal normal, cela impliquait la mort.
 *page1|
 　Mais pour lui, cela n'avait aucune importance.
-　Après tout, son cœur avait déjà régénéré et ses fonctions corporelles s'étaient rétablies.
+　Après tout, son cœur s'était déjà régénéré et ses fonctions corporelles s'étaient rétablies.
 　Ce n'était pas comme s'il avait été frappé par une Magie surpassant sa nature mystique, et s'il avait trébuché sur un galet, ses blessures auraient été tout aussi légères.
 　...... Mais voilà justement où résidait le problème.
 　Aucun être vivant ne subissait un arrêt cardiaque simplement en trébuchant sur un galet.

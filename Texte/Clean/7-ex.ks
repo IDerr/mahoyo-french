@@ -514,7 +514,7 @@ D'abord... Oui. Écoute les souvenirs d'ma première rencontre avec elle. À cau
 　Si Mam'zelle Alice m'avait pas donné d'ordres, en ce moment, tu aurais déjà passé l'arme à gauche dans le miroir. C'est ça, hein ? Je comprends pas les émotions humaines, mais c'est bien ça qu'on appelle l'amour ?』
 *page123|
 「Tu dis que tu m'as sauvé ? Moi ?」
-『Enfin, c'est aussi Mamz'elle Alice qui essaie de te tuer, mais bon.
+『Enfin, c'est aussi Mam'zelle Alice qui essaie de te tuer, mais bon.
 　Elle a dit : “s'il est sur le point de s'égarer dans le miroir, sauve-le, et guide-le aussi pour qu'il ne s'approche pas de quelque chose de dangereux”. Oui, mais ne joue pas au fanfaron, Shizuki, ce n'est pas comme si elle s'inquiétait pour t... [playstop storage=m49 time=100][se storage=se01047c volume=100 delay=350][se storage=se04002 volume=100 delay=250][fgact page=fore props=-storage,center,vcenter,absolute,rotate,zoomx,zoomy,-effect,-visible keys=(0,0,l,ev青子汎用04私服(腕のみ),-1254,-654,2300,-42.787,200,200,mono000000,1)(250,,n,,-698,-46,,,,,,) storage=ev青子汎用04私服(腕のみ) textoff=0][fgact page=fore props=-storage,center,vcenter,absolute,zoomx,zoomy,-effect,-xblur,-yblur,-visible keys=(0,0,n,im11lコマドリ02,233,559,2100,30,30,mono000000,5,5,1)(150,,l,,,,,,,,,,)(250,,n,,,,,,5,,,,) storage=im11lコマドリ02 textoff=0][fgact page=fore props=-storage,center,vcenter,absolute,-visible keys=(0,0,n,草十郎制服02a(大)|b,523,388,2000,1)(250,,,草十郎制服02b(大)|h,,,,) storage=草十郎制服02a(大)|b exchg=1 textoff=0][quake time=400 vmax=30 hmax=0 delay=250]Kya...?!』
 *page124|
 　Ce fut instantané.

@@ -153,7 +153,7 @@
 　Ses yeux scintillèrent d'une vive émotion.
 　Son regard exprimait de l'irritation envers l'oiseau en question.
 *page33|
-「...... Il s'agit bien d'un Ploy, mais ce n'est rien d'autre qu'un poids mort qui n'a rien à voir avec moi. Simplement, il existe depuis très longtemps, et moi non plus, je ne sais trop rien sur lui.」
+「...... Il s'agit bien d'un Ploy, mais ce n'est rien d'autre qu'un poids mort qui n'a rien à voir avec moi. C'est juste qu'il existe depuis très longtemps, et moi non plus, je ne sais pas grand-chose sur lui.」
 「? Alors, il habite dans cette maison sans permission ?」
 *page34|
 「Ce serait impossible pour lui de vivre ici sans mon autorisation, tu ne crois pas ?

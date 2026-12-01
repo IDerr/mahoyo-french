@@ -42,7 +42,7 @@ Donc elle n'a pas encore corrigé sa manie de vouloir ce qui appartient aux autr
 「..............................」
 *page12|
 　En entendant le monologue d'Aoko, Sōjūrō se remémora sa conversation avec Tōko.
-　...... Il aurait aimé que ce soit son imagination, mais il avait comme l'impression qu'elle avait instamment pris Shizuki Sōjūrō pour la possession d'une certaine personne......
+　...... Il aurait aimé que ce soit son imagination, mais il avait comme l'impression qu'elle avait considéré à plusieurs reprises Shizuki Sōjūrō comme la possession d'une certaine personne......
 *page13|
 「...... C'est...... un peu embarrassant.」
 　murmura Sōjūrō en fronçant les sourcils tel un inspecteur face à une enquête difficile.

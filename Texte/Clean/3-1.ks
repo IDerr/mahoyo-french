@@ -126,7 +126,7 @@
 　J'annonçai cela à la jeune fille à mes côtés et dirigeai mes pas vers la silhouette à présent immobile.
 　Je l'ai tué. [l]Je l'ai tué. [l]Je l'ai tué.
 　Peu importait qui était l'adversaire, j'avais attenté à la vie de quelqu'un.
-　Tout en déglutissant malgré ma gorge sèche, je digérai ce fait irréel et répulsant. [l]C'était dur et douloureux et je ne parvenais absolument pas à avaler, mais je m'efforçai de le faire.
+　Tout en déglutissant malgré ma gorge sèche, je digérai ce fait irréel et intangible. [l]C'était dur et douloureux et je ne parvenais absolument pas à avaler, mais je m'efforçai de le faire.
 *page30|
 「――――――」
 　J'étais plutôt calme. J'avais le cœur qui battait un peu vite et la respiration haletante, mais je pensais avoir les idées très claires.

@@ -17,7 +17,7 @@
 *page3|
 　...... Pourtant, récemment, un type m'a répété ces absurdités.
 　Je savais que mes critères de jugement ne correspondaient pas à ceux des autres, mais je fus quand même légèrement choquée de me le faire remarquer par une personne que je venais à peine de rencontrer.
-　En plus, la similitude allait jusqu'à la tournure de phrase employée, si bien qu'à ce moment-là, cela m'avait provoqué un accès de colère et fait perdre le contrôle de moi-même.
+　En plus, la similitude allait jusqu'à la tournure de phrase employée, si bien qu'à ce moment-là, cela avait provoqué chez moi un accès de colère qui m'avait fait perdre le contrôle de moi-même.
 *page4|
 　...... Jusqu'à présent, seules deux personnes m'ont fait cette remarque, lui inclus.
 　Cela dit, ma sœur n'en pensait probablement pas moins :
