@@ -22,7 +22,7 @@
 「Quoi ? Je suis pas au courant.
 　...... Décidément, vous avez tout fait de travers. Ça disait juste que j'étais invitée à un anniversaire au début des congés et que tout le monde devait apporter à manger.」
 *page7|
-「Vraiment ? Désolée. Alice n'est pas encore habituée à ce genre de chose. C'est donc pour ça que tu m'as appelée de bon matin afin que je vienne te chercher.
+「Vraiment ? Désolée. Alice n'est pas encore habituée à ce genre de chose. C'est donc pour ça qu'elle m'a appelée de bon matin pour me demander de venir te chercher.
 　Enfin, passons. Kumari, [wait canskip=0 time=400][clall][fg storage=青子私服a02b(大)|l center=683 vcenter=369 index=1100][fg storage=金鹿私服01(全) center=343 vcenter=1173 index=1300 zoom=85][fg storage=bg04l三咲町04商店街-(昼) center=506 vcenter=241 index=1000][bg rule=crossfade time=300 storage=black noclear=1]le type discret à l'allure louche derrière toi, il est avec toi ?」
 *page8|
 「Allons, que dis-tu ? J'ai étrenné ce costume hier. Il ne fait pas assez bien habillé ?」

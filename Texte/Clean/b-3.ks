@@ -183,7 +183,7 @@ Ce n'était pas véritablement un regard de reproche, elle semblait plutôt êtr
 　Mais c'était inévitable.
 *page39|
 　Le dispositif de sécurité de son esprit interrompit sa conscience sans permission.
-　Toute vérité ne gagnait pas à être apprise.
+　Cette issue était inévitable.
 　―――En effet, peu en importait le prix, il ne souhaitait plus jamais revoir ça.[p][r]
 *page40|
 ;画面、完全にホワイトアウト。ウエイトの後、シーン切り替えで黒に

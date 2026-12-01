@@ -82,7 +82,7 @@ Même s'il s'y rendait, il était évident qu'il ne ferait que leur mettre des b
 *page17|
 「Dans ce cas, on parle plutôt de rendre la pareille, Sōjūrō.
 　Aussi, sœur Yuika, dispensez-vous de tout usage de la Magie au sein de l'église.
-　Et si vous l'utilisez, limitez-vous aux sacrements, sinon je crains que cela n'influe sur votre évaluation. [l]
+　Et si vous l'utilisez, limitez-vous aux sacrements, sinon je crains que cela n'influe sur mon évaluation. [l]
 ...... Non mais vraiment... Vous avez l'air d'une personne calme, mais en réalité, vous êtes d'un tempérament plus impulsif que Ritsuka.」
 *page18|
 「Mais enfin, père Eiri !」

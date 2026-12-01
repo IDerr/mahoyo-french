@@ -46,7 +46,7 @@
 「Ouah, tout mon corps... me démange......」
 　Incapable de le supporter, elle chercha à changer de position.
 　Cependant, elle ne put bouger que son bras droit.
-　Elle essaya bien de le soulever à partir de l'épaule, mais elle ne ressentait rien.
+　Elle essaya bien de le soulever, mais elle ne ressentait rien au-delà du coude.
 　Lorsqu'elle relâcha sa concentration, [se storage=se11034 volume=80]son bras recouvert de bandages retomba sans force sur le lit.
 *page10|
 「――――――Bon.」

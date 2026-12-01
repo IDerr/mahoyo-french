@@ -33,7 +33,7 @@ Donc elle n'a pas encore corrigé sa manie de vouloir ce qui appartient aux autr
 「? Lorsqu'on est enfant, ce n'est pas le cas pour tout le monde ?」
 　laissa échapper Sōjūrō.
 *page10|
-「Tu crois ? En tout cas, je n'avais aucun moyen de l'empêcher de me prendre mes crayons ou mes poupées. Et en plus, elle les mettait en morceaux après.」
+「Tu crois ? En tout cas, je ne voyais pas pourquoi elle me volait systématiquement mes crayons ou mes poupées. Et en plus, elle les mettait en morceaux après.」
 　Là-dessus, Sōjūrō retint son souffle.
 　Il avait senti dans ces propos un sens funeste.
 *page11|

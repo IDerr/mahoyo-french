@@ -803,7 +803,7 @@ Je te vois bien transformer une usine ou des bureaux quelconques en base secrèt
 　La sœur laissa échapper quelques plaintes et souleva d'une seule main un escabeau.
 　Il s'agissait d'un outil bien solide utilisé pour le nettoyage des vitres de l'église ; il fallait normalement deux adultes pour le soulever, mais cela ne semblait pas être un problème pour la sœur.
 *page193|
-「Je suis inquiète quant à la recrudescence de la dépression des gens, mais on ne peut rien faire contre l'inflation. Et on parle aussi de l'instauration de nouvelles taxes sur la consommation. Je dois faire comprendre à père Eiri la splendeur des cérémonies de mariage qui permettent d'obtenir de merveilleux résultats en une journée.
+「La dépravation morale des gens me préoccupe, mais il faut aussi prendre en compte la baisse du pouvoir d'achat. On parle même de l'instauration d'une nouvelle taxe sur la consommation. Je dois absolument faire comprendre à père Eiri la merveille que sont les cérémonies de mariage qui donnent des résultats incroyables en une seule journée.
 　Il s'occupe de n'importe qui au gré de son humeur sans penser aux conséquences. Qui va s'occuper des chats errants qui se réunissent dans l'arrière-cour ? Aaah, c'est pour moi, n'est-ce pas ? Ça aussi, c'est moi qui dois m'en charger ? Vous me donnez tous les travaux manuels, hein ?」
 *page194|
 　Cette sœur qui s'était transformée en machine à doléances se nommait Suse Yuika.
