@@ -12,7 +12,7 @@
 *page3|
 「Maintenant que j'y pense, quand l'hélico t'a soi-disant déposée, t'étais pas du tout trempée par la pluie, si je me souviens bien ?
 　Comment t'expliques ça ?
-　Si tu t'es planquée tout ce temps dans le manoir et tu t'es montrée après l'avoir fait venir, ça donnait l'impression que tu venais d'arriver, non ?」
+　En te planquant dans le manoir et en te montrant uniquement au moment où il s'est pointé, ça aurait donné l'illusion que tu venais juste d'arriver, non ?」
 *page4|
 「Qu... Quoi ?!
 　Je te dis que je suis venue en hélico ! Et je n'étais pas trempée par la pluie simplement parce que je la repoussais avec un Goblin ! Et puis, pourquoi aurais-je l'intention de tous vous massacrer ?!」

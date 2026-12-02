@@ -77,12 +77,12 @@
 　Chacun a le droit de se morfondre sur le peu de temps qu'il reste,[wait canskip=0 time=400][r]
 　ou de tout miser sur celui-ci, il n'y a pas de choix universel.
 　Toutefois, le temps qui passe reste magnifique.
-　Même si la fin arriverait un jour, l'heure n'était pas encore venue.
+　Même si la fin devait arriver un jour, l'heure n'était pas encore venue.
 *page19|
 　Ce quotidien éclatant n'est qu'une histoire, un chapitre tenant sur une étagère.
 　―――La jeunesse est une période courte, mais longue.
 　L'histoire de ces garçons et filles regorge encore de péripéties invisibles et à venir.
 　Sur ce, chers lecteurs,
-　nous vous souhaitons à la prochaine fois―――[p][r]
+　nous vous disons à une prochaine fois―――[p][r]
 *page20|
 *staffroll

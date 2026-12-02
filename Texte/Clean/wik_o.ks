@@ -12,7 +12,7 @@
 　Tsukiji écarquilla les yeux.
 　Comme il connaissait Riddell, il n'y avait rien d'étrange pour lui à ce que cette dernière participe à la fête.
 　Mais pour moi qui ne la fréquentais pas autant, l'entrée en scène de la star s'était révélée peu naturelle et inattendue.
-　En effet, elle n'était qu'un intrus et pas une invitée officielle.
+　En effet, elle n'était qu'une intruse et pas une invitée officielle.
 *page3|
 「Je vois. Riddell n'a pas été invitée. On ne peut pas la compter parmi les convives, donc en réalité, ça ne fait que douze personnes.」
 「Peux-tu nous expliquer ce que cela veut dire, Kuonji ?」

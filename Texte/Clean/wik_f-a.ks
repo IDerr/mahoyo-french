@@ -105,7 +105,7 @@ La scène de crime dont j'ai tant rêvé est enfin arrivéeーーー!」
 *page27|
 「Si on s'en tient au mobile, nous sommes tous innocents.
 　Au contraire, il serait plus raisonnable de penser à un meurtrier venu de l'extérieur. Après tout, le vieux Tokitsu restait à la tête d'une grosse entreprise, malgré les apparences. On pourrait facilement supposer qu'il a été tué pour quelques privilèges par quelqu'un de sa famille.
-　Il serait peine perdue de commencer à imaginer les mobiles possibles.」
+　Ce serait peine perdue de commencer à imaginer les mobiles possibles.」
 「Uuu... Et moi... qui voulais dire... cette phrase... Le coup de Yui... fait trop mal...」
 *page28|
 「Je vois. Tu es donc d'avis qu'il faudrait réfléchir sur l'arme du crime... sur le moyen employé pour exécuter le meurtre.」

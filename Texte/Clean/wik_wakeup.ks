@@ -3,7 +3,7 @@
 　Je me réveillai après exactement quinze minutes et inspectai mon profil dans la glace.
 　Je sortis une brosse de mon sac, me coiffai sommairement et quittai la chambre.
 *page1|
-　Tandis que je fermai la porte à clef, j'entendis des voix peu familières depuis le rez-de-chaussée.
+　Tandis que je fermais la porte à clef, j'entendis des voix peu familières depuis le rez-de-chaussée.
 　Peut-être de nouveaux invités ?
 　Les sons m'étaient parvenus dans le couloir, mais pas dans la chambre... Cette dernière était donc bien insonorisée.
 *page2|
