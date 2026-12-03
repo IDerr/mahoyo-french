@@ -34,7 +34,7 @@
 「Hein......?! Elle n'est pas juste endommagée, elle a complètement disparu...... En fin de compte, il était encore un peu trop tôt pour quelques arrangements personnels... Vas-y. Tu peux rire, le rouge-gorge.」
 　L'oiseau qui se relaxait dans un calme plat s'envola.
 　Le talent de la jeune fille était moyen, mais elle ne ménageait pas ses efforts et ne redoutait pas l'échec.
-　Ce qui pouvait parfois être perçu comme de l'optimisme était le libre arbitre d'Aoko.
+　Ce qui pouvait parfois être perçu comme de l'optimisme était la nature libre et impétueuse d'Aoko.
 *page9|
 　Elle changea son uniforme contre ses vêtements ordinaires, puis elle retourna au rez-de-chaussée.
 　Après avoir descendu les escaliers et ouvert la porte de l'aile est, elle s'avança dans un couloir sombre comme dans un sous-sol.
@@ -47,7 +47,7 @@
 　un tapis persan de haute qualité.
 　L'endroit, qui ressemblait à une pièce de château, était doté d'une télévision de 30 pouces contrastant avec l'atmosphère des lieux.
 *page11|
-　La télé, tel un nez rouge au milieu de la figure, bluffait de son mieux pour accompagner le sofa et les autres meubles.
+　La télé, [ruby char="tel le roi nu du conte" text="Les Habits neufs de l'empereur"], affichait un aplomb sans borne et régissait le sofa et les autres meubles.
 　La propriétaire de la résidence n'avait pas aimé, mais ce sentiment de dépaysement était indispensable à la relaxation pour la fille du peuple qu'était Aoko.
 　Lorsqu'elle avait commencé à habiter ici, elle s'était querellée une fois à ce propos avec sa colocataire, mais elles étaient maintenant toutes les deux convaincues que c'était un outil de la civilisation moderne.
 *page12|
@@ -79,7 +79,7 @@
 　Des membres fins et une peau blanche comme si elle n'avait jamais vu la lumière du soleil.
 　De sa grâce qui dégageait une certaine mélancolie, on ne ressentait aucune volonté humaine.
 *page17|
-　Des cheveux noirs, ordonnés et plus denses que ceux d'Aoko.
+　Des cheveux d'un noir profond et mat, encore plus foncés que ceux d'Aoko.
 　Ses pupilles d'une couleur froide parcouraient paisiblement les pages du livre qu'elle lisait.
 　Le vêtement noir qu'elle portait, rappelant celui d'une nonne, était l'uniforme de son école pour filles.
 　Cette couleur sombre lui allait très bien. Tellement bien que d'après Aoko, ce n'était pas une bonne chose.
@@ -173,7 +173,7 @@ Pourtant, pour que ça n'arrive pas, j'avais enlevé et suturé deux ou trois co
 *page38|
 「Si c'était le texte original, ça n'aurait pas eu grand intérêt, mais celui-là est un apocryphe.
 　Il accentue avec emphase les points faibles et les points forts de son style d'écriture. Comme un roman d'aventures bien écrit. Par exemple, l'organisation secrète qu'on combat s'appelle [ruby char="“Kant”" text="Emmanuel Kant"], c'est plutôt bien trouvé.
-　...... Cela dit, il a été écrit par ton grand-père.」
+　...... Cela dit, l'écriture est celle de ton grand-père.」
 *page39|
 「...... Hmm, il s'intéressait même à ce genre de choses.[r]
 　Il avait donc le sens de l'humour. On a perdu une personne de valeur.」
@@ -183,7 +183,7 @@ Pourtant, pour que ça n'arrive pas, j'avais enlevé et suturé deux ou trois co
 「Arrête un peu, je voulais croire qu'il était mort.」
 *page41|
 　Aoko soupira et s'adossa au sofa de tout son poids.
-　Le coussin devait être vieux, car en s'appuyant dessus, Aoko se retrouva allongée sur le sofa.
+　Le coussin devait être usé, car en s'appuyant dessus, Aoko glissa le long du dossier jusqu'à l'horizontale.
 *page42|
 「...... Revenons-en au sujet initial.」
 　Alice jeta un regard sur Aoko complètement avachie.
@@ -274,7 +274,7 @@ Pourtant, pour que ça n'arrive pas, j'avais enlevé et suturé deux ou trois co
 　Mais Alice était sérieusement troublée.
 　C'était Aoko qui avait mis un zéro à son sens de l'humour, mais cette fois-ci, c'était bien trop romanesque pour mériter un zéro. Elle devait donc avoir raconté exactement ce qu'elle avait vu.
 *page62|
-「Hmm...... Dans cette histoire, il y a grosso modo deux parties que j'ai du mal à croire, mais je peux te les exposer une à une......?」
+「Hmm...... Dans cette histoire, il y a deux ou trois détails que j'ai du mal à croire, je peux t'expliquer pourquoi un par un si tu veux......?」
 「C'est bon. Même moi, je crois savoir quelle est l'astuce.
 　Je pose la question juste parce que je n'en comprends pas l'intérêt.[r]
 　Je me demande s'il est facile d'effectuer des livraisons de repas à domicile tout en portant pour cela un costume de chat fait sur mesure ?」
@@ -282,7 +282,7 @@ Pourtant, pour que ça n'arrive pas, j'avais enlevé et suturé deux ou trois co
 「Avant même de penser à toutes les difficultés que ça pourrait engendrer, je douterais du bon sens de la personne qui le ferait, personnellement.」
 　Alice acquiesça légèrement aux propos d'Aoko.
 *page64|
-「Enfin bon, il y a toutes sortes de personnes dans le monde. Il y a des gens comme nous, et des gens comme ça. Il y a même des types vivant au fin fond d'une montagne à l'écart du monde extérieur, comme des soldats de l'ancien Japon. Il y a vraiment toutes sortes de gens.
+「Enfin bon, le monde est rempli de gens différents. Il y a tout aussi bien des gens comme nous que des types qui vivaient au fin fond d'une montagne, coupés du monde extérieur.
 　Enfin, si c'était moi qui l'avais croisé, je serais allée à sa rencontre et lui aurais demandé de s'expliquer.」
 　À ces mots, Alice détourna légèrement le regard.
 *page65|
@@ -320,12 +320,12 @@ Alice répondit sans lever un œil et sans hésitation à une Aoko en joie.
 　Je t'ai bien acheté quelque chose la dernière fois que j'ai mangé à l'extérieur !」
 *page73|
 　Elle ne savait pas à quel point elle était sérieuse, mais Aoko était plutôt en colère.
-　Après tout, depuis qu'elle s'était réveillée le ventre vide et était sortie après l'appel de l'école, elle n'avait rien avalé d'autre que du thé. C'était presque un miracle si son estomac ne gargouillait pas avec ça.
-　Enfin, peut-être que c'était bien de sa faute, mais pour en rajouter, Aoko subissait le contrecoup de l'intimidation d'Alice.
+　Après tout, depuis qu'elle s'était réveillée le ventre vide et était sortie après l'appel de l'école, elle n'avait rien avalé d'autre que du thé. C'était presque un miracle si son estomac ne gargouillait pas encore.
+　À vrai dire, elle était la seule fautive sur ce point, mais en plus, étant encore vexée par le sermon d'Alice, Aoko s'était lancée dans une tirade cinglante,
 *page74|
 「...... Quand tu dis la dernière fois, tu veux parler de cette fois-là ?
-　Quand tu as fait un tour au centre-ville et mangé des sushis pour me ramener des soba qui, pour une mystérieuse raison, se trouvaient dans un sac plastique de la supérette ?」
-　Retour à l'envoyeur.
+　Quand tu es allée faire un tour au centre-ville pour manger des sushis et que le repas que tu m'as ramené se trouvait, pour une mystérieuse raison, dans un sac plastique de la supérette ?」
+　avant de se prendre un retour de bâton.
 *page75|
 「Qu-Quoi ?! C'était mieux que rien du tout quand même !」
 「Il faut parfois cacher la vérité.」

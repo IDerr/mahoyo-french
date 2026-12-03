@@ -11,7 +11,7 @@
 　Tout en sentant poindre une migraine sous le coup de cette prémonition, elle franchit la porte principale et se dirigea vers le bâtiment.
 *page3|
 　Elle ne croisa pas un seul élève en chemin.
-　Elle ne vit pas non plus d'étudiants en pleine activité scolaire.
+　Elle ne vit pas non plus d'étudiants en pleine activité de club.
 　À l'accueil du vestibule réservé aux enseignants, une pancarte “En pause” était affichée.
 　L'école avait donné à tous les élèves un jour férié général.
 　Bien sûr, à l'exception d'elle-même qui avait été convoquée à une heure pareille.
@@ -160,7 +160,7 @@
 　Pour lui, il semblait qu'attendre vainement aussi longtemps n'était pas un souci.
 *page38|
 　Son état d'esprit lui permettait au besoin, en respirant profondément, de digérer un froid engourdissant ou une heure d'abandon.
-　Attendre trois ans sur un rocher, ou continuer de se battre à la façon des 47 ronins.
+　Attendre trois ans sur un rocher, ou continuer d'attendre à la façon des 47 ronins.
 　Au-delà du fait que cela pourrait constituer une grande qualité, c'était à n'en pas douter une endurance impressionnante.
 　À l'heure actuelle, c'était la particularité de ce jeune homme.
 *page39|
@@ -180,7 +180,7 @@
 *page42|
 「Vous dites qu'il n'y avait pas l'électricité...... mais c'est juste que ce n'était pas répandu dans le village. Il devait au moins y avoir un téléphone public, non ?」
 「Apparemment, il n'y en avait pas. Puisqu'il semblerait que la première chose qui l'ait surpris en venant habiter ici, c'était justement le téléphone.
-　Il m'a dit, avec un visage sérieux, que le téléphone était pratique. J'en ai même profité pour lui glisser qu'à la réflexion, c'était effectivement le cas.」
+　Il m'a dit, avec un visage sérieux, que le téléphone était pratique. En y réfléchissant, je me suis dit que c'était effectivement le cas.」
 *page43|
 　“Ha ha ha”, rigola le professeur qu'elle fixait du coin de l'œil.
 　C'était à se demander ce qui était amusant. Visiblement, devant la naïveté de ce garçon de la campagne, M. Yamashiro s'était laissé aller.
@@ -189,7 +189,7 @@
 　―――Ce type n'est jamais allé à l'école non plus ?」
 *page45|
 「Non. Manifestement, il savait ce que c'était, mais c'est aujourd'hui la première fois qu'il y vient. Peut-être était-il nerveux, vu qu'il n'a pas vraiment réagi quand je me suis entretenu avec lui.
-　Hum, les personnes de ce genre, on dit bien que ce sont des enfants sauvages, c'est ça ? Comme un garçon élevé par les loups ? Ce serait un bon sujet à creuser !」
+　Hum, les personnes de ce genre, on dit bien que ce sont des enfants sauvages, c'est ça ? Comme un garçon élevé par les loups ? Ah non, ça, c'est plutôt un récit d'aventures !」
 *page46|
 「.....................」
 「Ouah, tu fais peur, Aozaki. C'est une blague, une blague. Ne me fixe pas comme ça, s'il te plaît.
@@ -368,12 +368,12 @@ Et puis, Tobimaru convient mieux pour ce genre de rencontre éphémère.』
 *page87|
 　Présentée par M. Yamashiro, elle avança d'un pas.
 　Son regard était implacable.
-　C'était un regard fixe, proche de la colère et qui semblait l'évaluer.
+　C'était un regard fixe, presque violent, qui semblait le jauger.
 *page88|
 　De son côté, Sōjūrō, tout en étant étonné d'être dévisagé sans la moindre vergogne, parvenait sans trop qu'on sache comment à garder son calme.
 　Il se méprit en pensant, même s'il n'avait encore jamais vécu ce genre de présentation, que ça ne devait pas être rare en ville.
 *page89|
-　D'un point de vue extérieur, il y avait dans leur échange quelque chose de sublime.
+　D'un point de vue extérieur, il y avait dans leur échange quelque chose de spectaculaire.
 　D'un côté, la fille violente qui cherchait la bagarre,
 　et de l'autre, le campagnard qui la contemplait avec sérieux, se demandant ce qui se passait.
 　En dehors d'eux qui se regardaient en chiens de faïence, un témoin de la scène ressentirait nécessairement une profonde nervosité.
@@ -399,7 +399,7 @@ Et puis, Tobimaru convient mieux pour ce genre de rencontre éphémère.』
 　et une jeune fille gardant les bras croisés.
 *page95|
 　Un court silence.
-　Chacun était soucieux de l'adversaire comme dans une partie de shogi, mais Aoko réalisa qu'elle était en fait la seule à y réfléchir.
+　On aurait dit deux joueurs de shogi hésitant sur leur premier coup, mais Aoko réalisa qu'en réalité, elle était la seule des deux à réfléchir.
 *page96|
 　Pour le moment, mettons de côté mon énervement.
 　D'abord, je n'ai aucune raison de ressentir de l'animosité envers lui, pensa-t-elle en expirant un grand coup, avant de faire face à Sōjūrō.
@@ -411,7 +411,7 @@ Mais celui-ci ne perçut pas le sarcasme présent dans sa voix.
 *page98|
 　Avec un air montrant qu'il ne serait jamais tenté par ce genre de mauvaise intention, il répondit :
 「Ah oui, Shizuki Sōjūrō, j'imagine. Et vous, vous êtes Mlle Aozaki, c'est bien ça ?」
-　souriant sans raison apparente, les dents serrées.
+　avec un sourire inexplicablement heureux, comme s'il savourait ces mots.
 *page99|
 「Pas besoin d'être aussi poli, ce n'est pas mon style.
 　C'est bon si je t'appelle Shizuki ?」
@@ -524,7 +524,7 @@ Est-ce que tu viens d'une famille dont le métier est de se mettre en colère ?�
 　C'est un simplet, juste un simplet, se répéta Aoko dans son cœur pour refouler son impétuosité.
 *page124|
 「Ce n'est pas vraiment de ta faute, alors tu n'as pas à t'en faire.
-　C'est juste qu'entre le plaisir de faire la grasse matinée jusqu'à midi et ma situation actuelle, la différence est telle que ça m'est monté à la tête.」
+　C'est juste qu'en repensant au contraste entre le plaisir de faire la grasse matinée jusqu'à midi et celui de la situation actuelle, j'ai eu envie de me prendre la tête de désespoir.」
 　Elle répondit indirectement, avant de se remettre enfin en marche,
 　en détachant complètement son regard de l'étranger impoli qu'était Shizuki Sōjūrō.
 *page125|

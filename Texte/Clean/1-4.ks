@@ -5,7 +5,7 @@
 　En marchant à pas feutrés, elle alla jusqu'à l'entrée et y ouvrit son parapluie rouge.
 　Exactement comme elle l'avait prévu ce matin : midi passé, la pluie s'était changée en crachin.
 　À ce rythme-là, elle cesserait sûrement d'ici une heure.
-　Comme pour l'accompagner au cours de son retour chez elle, les rayons du soleil arrivaient depuis le ciel lointain.
+　Le soleil qu'on apercevait dans le ciel lointain prendrait le relais à son retour chez elle.
 *page2|
 「――――Bah, ce n'est pas si mal.」
 　Elle haussa les épaules et se résigna.
@@ -22,8 +22,8 @@
 『Je n'ai rien contre le fait de laisser le quartier en l'état, mais si nous ne faisons rien, nous sommes condamnés à l'immobilisme.』
 　cette minorité fut étouffée. Et le plan de construction à long terme d'une nouvelle ville fut mis en œuvre.
 *page6|
-　Le développement de la ville nécessitait une somme d'argent considérable,
-　et comparée au vieux quartier de Misaki, la ville en elle-même devint en à peine 10 ans une cité modèle.
+　Les fonds nécessaires furent levés pour le développement de la ville,
+　et le vieux quartier de Misaki, lieu relativement ordinaire, était devenu en à peine dix ans le centre névralgique de la municipalité.
 　...... Même si, sur le plan du modernisme, la ville voisine de Yashirogi était plus évoluée,
 　et niveau élégance, une autre ville voisine, Misaki-oka, la dominait également.
 *page7|
@@ -38,7 +38,7 @@
 *page10|
 　Il était éloigné, la pente y était raide,[r]
 　et avant d'arriver à destination, le chemin de l'école devenait un sentier d'animaux.[r]
-　Le lycée Misaki était encore fermé vingt ans plus tôt pour toutes sortes de raisons, mais une chaîne de supermarchés renommée, qui avait son siège social dans Misaki, avait fait une donation pour la construction d'un nouvel établissement.
+　Pour ces multiples raisons, le lycée Misaki était resté fermé jusqu'à ce que vingt ans plus tôt, une chaîne de supermarchés, dont le siège social était installé à Misaki, fasse une donation pour la construction d'un nouvel établissement.
 　Ainsi, l'ancien bâtiment de la forêt fut oublié avec le temps, et le lycée Misaki rouvrit ses portes en tant qu'établissement scolaire.
 *page11|
 　Mais pour dire la vérité, la plupart des élèves du lycée Misaki ne résidaient pas dans le quartier.
