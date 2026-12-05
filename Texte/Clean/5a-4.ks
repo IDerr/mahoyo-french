@@ -24,7 +24,7 @@
 　Contrairement à Sōjūrō en pleine course, Aoko monta les escaliers en marchant rapidement.
 *page6|
 　Si Aoko ne le poursuivait pas en courant, c'était pour maintenir une distance fixe avec sa proie.
-　Comme elle n'avait pas totalement confiance en sa vue, le plus difficile à parer serait une attaque kamikaze.
+　Comme elle n'avait pas confiance en sa précision de tir, le scénario le plus difficile à contrer serait une attaque kamikaze.
 *page7|
 　À une distance de dix mètres, il n'y avait pas de problème.
 　Elle pouvait toucher sa proie quatre fois sur dix, le temps qu'elle se rapproche.
@@ -61,7 +61,7 @@
 　Ou plutôt de la malchance. [l]S'il était vraiment chanceux, il ne serait pas dans une telle situation à l'heure qu'il était.
 *page15|
 　Apparemment, le premier étage du palais des glaces ressemblait à une énorme spirale.
-　En partant du périmètre intérieur de l'édifice, le chemin tournait continuellement vers la gauche.
+　En partant du périmètre extérieur de l'édifice, le chemin tournait continuellement vers la gauche.
 　Il n'y avait aucune échappatoire au bout du parcours. Plus il s'enfuyait, plus il s'acculait lui-même. C'était une guillotine en forme de coquille d'escargot.
 *page16|
 「............, tss.」
@@ -72,7 +72,7 @@
 　Il courait tout en se cognant sans arrêt contre les murs de miroirs.
 　Même si à chaque choc, des étoiles dansaient devant ses yeux et son front saignait davantage, il courait.
 *page18|
-　La douleur durait quelques secondes.
+　Il ne fallait que quelques secondes pour que la douleur revienne.
 　Plus il courait avec imprudence, et plus ses mains frappaient fort les murs transparents.
 　Son corps s'habituait déjà à cette règle et se plaignait de ne plus vouloir courir.
 *page19|
@@ -80,7 +80,7 @@
 　Résultat, en seulement soixante mètres de sprint, son souffle s'était considérablement accéléré.
 　Et puis, quel que soit l'angle sous lequel il considérait le problème, cette situation n'avait rien de normal. Quoi qu'on en dise, c'était complètement fou. [wait canskip=0 time=500]Il ne pouvait s'agir que d'une mauvaise blague, et de toute évidence, s'il se retournait, elle s'excuserait et dirait qu'elle avait poussé le bouchon trop loin. [wait canskip=0 time=300]Et alors qu'il était sur le point de s'arrêter net en pensant que ça ne pouvait être que ça, avec la tête vide et son corps qui heurtait bruyamment les miroirs à chaque fois,
 *page20|
-　il entendit un sifflement.
+　un frisson le parcourut.
 　Il sentit passer le souffle de la mort sur sa nuque.
 *page21|
 「――――――」
@@ -234,10 +234,10 @@ De ce point de vue, je suis pareille que toi. Ma morale n'est pas normale. C'est
 　...... Mais Sōjūrō ne donnait pas cette impression, et elle se rappela que ce garçon ne connaissait de toute façon ni les ruses vieilles comme le monde ni celles de la dernière pluie.
 *page53|
 「Qu'est-ce que tu racont―――」
-　Ce fut une chance qu'elle connaisse son caractère parfaitement intègre.
+　Son caractère consciencieux avait sans doute joué en sa faveur.
 　Aoko, tout à coup inquiète, tourna les yeux dans la direction qu'on lui montrait du doigt.
 　―――À cet endroit,
 *page54|
 “Ghiii.”
-　“sa” silhouette, sinistre et menaçante, émit un craquement de bois, un matériau inexistant dans ce labyrinthe―――
+　“sa” silhouette, sinistre et menaçante, affichait un sourire sur son visage de bois, un matériau inexistant dans ce labyrinthe―――
 *page55|

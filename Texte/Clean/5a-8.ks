@@ -73,7 +73,7 @@
 *page17|
 「――――――」
 　Elle-même qui s'écroulait après avoir reçu la malédiction de la marionnette.
-　Ses globes oculaires ressortant comme ceux d'un poisson-globe, des litres de sang tombant goutte à goutte de ses oreilles, son nez et sa bouche. [wait canskip=0 time=400]Deux fois, deux fois, deux fois. [wait canskip=0 time=400]Une seule fois était déjà insupportable, mais mourir deux fois, on ne pouvait pas vraiment garder toute sa tête devant ça......!
+　Ses globes oculaires sur le point de jaillir comme ceux d'un poisson-globe, avec du sang et de l'urine coulant lentement de ses oreilles, de son nez et de sa bouche. [wait canskip=0 time=400]Deux fois, deux fois, deux fois. [wait canskip=0 time=400]Une seule fois était déjà insupportable, mais mourir deux fois, on ne pouvait pas vraiment garder toute sa tête devant ça......!
 *page18|
 「―――, ―――mais bon.」
 　Elle calma son cœur sur le point de s'emballer.

@@ -43,7 +43,7 @@
 *page9|
 「..................」
 　Derrière Aoko, Sōjūrō croisait les bras, se demandant quoi faire.
-　Dans cet antre du démon, il profitait de cette occasion pour tenter de comprendre à sa façon la situation actuelle.
+　Le démon ayant l'esprit occupé ailleurs, il profita de l'occasion pour tenter de comprendre à sa façon la situation actuelle.
 *page10|
 　Tout d'abord, il avait failli se faire tuer par Aozaki Aoko.
 　Il avait reçu de l'aide juste à temps, mais la personne qui l'avait sauvé était “l'humaine au bras étrange qui s'allonge” qu'Aoko avait réduite en cendres deux nuits auparavant.
@@ -89,7 +89,7 @@
 　Même ainsi, Sōjūrō continua sans hésiter face à une Aoko qui l'ignorait complètement.
 「Tu vas aussi la tuer ?」
 　Calmement,
-　comme si un acte pareil tirait son origine du plus profond des ténèbres.
+　comme pour faire surgir cet acte des ténèbres.
 *page20|
 「――――――」
 　Pas de réponse.
@@ -124,7 +124,7 @@ C'est juste que pour la marionnette, ce n'est pas grand-chose.」
 　peut-être que pour lui, l'évènement de cette nuit-là n'était pas quelque chose de “spécial”,
 　mais une scène qui se déroulait souvent en ville, et qu'il n'avait pas besoin de raconter à quiconque.
 *page26|
-「...... Incroyable. J'aimerais bien regarder au moins une fois dans ta tête... Ou plutôt, je suis impressionnée d'en être arrivée là.
+「...... Incroyable. J'aimerais bien regarder au moins une fois dans ta tête... Ou plutôt, je suis impressionnée que tu sois arrivé aussi loin.
 　...... Je comprends pourquoi tu me mets aussi mal à l'aise. Normalement, à partir du moment où je t'ai pris en chasse, tu aurais dû avoir une réaction bien différente. [l]
 Comme dire “tu es un monstre” ou “un fantôme”. Mais au contraire, tu t'es juste dit : “Ce genre de chose peut arriver.”
 　...... J'ai l'impression d'être une idiote, moi.」

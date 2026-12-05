@@ -127,7 +127,7 @@
 　Pourquoi est-ce que je ressens des frissons alors qu'elle a l'air gentille et attentionnée, se demanda Sōjūrō anxieux.
 *page28|
 「...... Je suis vraiment désolé.」
-「Ce n'est pas la peine de jouer au plus malin. Il y avait un important prérequis dans cette proposition, tu te rappelles ? Que c'était un marché. Que je t'épargnerais si tu te rendais utile.」
+「Ce n'est pas la peine de prendre ce ton abattu. Il y avait un important prérequis dans cette proposition, tu te rappelles ? Que c'était un marché. Que je t'épargnerais si tu te rendais utile.」
 「Je sais. C'est pour ça que je me suis excusé.」
 　Sōjūrō détourna le visage pour appuyer ses dires.
 　Et il se mit à bouder comme un enfant.

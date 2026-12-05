@@ -273,7 +273,7 @@
 　Comme je le pensais, je ne peux pas le comprendre, songea-t-elle.
 *page63|
 「J'ai dit ce que j'avais à dire. Ton répit est maintenant terminé.
-　J'imagine que tu n'avais pas encore terminé ton plaidoyer, mais bon, ça risque de ne jamais finir. Donc inutile de continuer.」
+　J'imagine que tu n'avais pas encore fini de me maudire, mais bon, ça risque de ne jamais finir. Donc restons-en là.」
 *page64|
 　Visiblement, cette déclaration théâtrale avait été préparée intentionnellement.
 　Ce n'était pas un délai pour que la victime prie inutilement pour sa vie, mais pour qu'elle maudisse son meurtrier.

@@ -1,7 +1,7 @@
 ﻿*page0|
 「―――Une... marionnette......?」
 　Une marionnette atypique émergeait lentement des ténèbres.
-　Son aspect indescriptible et la beauté de sa construction, visibles même à cette distance, firent oublier un instant l'étrangeté de l'apparition et―――
+　Son allure silencieuse et la beauté de sa construction, perceptibles même à cette distance, firent oublier un instant l'étrangeté de l'apparition et―――
 *page1|
 　*allongement* *allongement* *allongement*
 　L'esprit d'Aoko se figea devant la tournure invraisemblable des évènements.
@@ -22,7 +22,7 @@
 *page5|
 「――――――」
 　et hésita un peu devant sa légèreté.
-　Pour Sōjūrō, Aozaki Aoko donnait l'image de quelqu'un qui restait toujours digne et qui fulminait intérieurement.
+　Pour Sōjūrō, Aozaki Aoko donnait l'image de quelqu'un qui restait toujours digne et d'une robustesse intérieure incroyable.
 　C'était pour cela qu'avant de la toucher, il s'attendait à sentir qu'elle était bien plus forte que lui. [l]Mais en réalité, elle faisait à peu près quarante-cinq kilos, un poids tout à fait normal pour une jeune fille.
 *page6|
 　...... Pendant ce temps,
