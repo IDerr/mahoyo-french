@@ -8,7 +8,7 @@
 　Les Mages modernes n'ont pas pour habitude de faire rêver les gens.
 *page2|
 　Ce sont des êtres hors normes et pourtant réalistes.
-　Même s'ils ont l'air tout-puissants, ils sont en fait assez étroits d'esprit.
+　Même s'ils ont l'air tout-puissants, ils sont en fait assez restreints.
 　Et même si je suis encore un peu inexpérimentée pour m'en vanter, ma véritable nature ne correspond pas à celle d'une étudiante mais à cette fable des plus romanesques.
 *page3|
 　Mais bien sûr, c'est un secret.
@@ -233,7 +233,7 @@ J'ai vérifié non seulement là où ils travaillent au cours du mois, mais auss
 　Mais effectivement, ça ne court pas les rues.」
 　Dans ce cas, il faudrait faire en sorte que l'adversaire soit très affaibli et proche de l'inconscience.
 *page56|
-「Ah, une dernière chose. Si tu utilises des médicaments ou de la Magie, elle se brisera à cause de la surcharge, alors fais attention.」
+「Ah, une dernière chose. Si la cible est sous l'effet d'une drogue ou de la Magie, ce facteur supplémentaire risque de briser la fiole, alors fais attention.」
 「C'est inutilisable ![r]
 　Ça veut dire que ce truc ne sert pratiquement à rien !」
 「Ça, ça dépend de toi.」

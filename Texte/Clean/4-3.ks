@@ -89,7 +89,7 @@ Pour garder les curieux à l'écart, il me faudra donc choisir un endroit à des
 　C'était un sort qui ne servait qu'à détruire, niché dans un coin de sa mémoire.
 *page21|
 『...... Il n'y a qu'à construire la cage.
-　Ce n'est pas un procédé habituel pour la chasse. Pour empêcher le gibier de s'enfuir, il faut...』
+　C'est bien le procédé habituel pour la chasse, non ? Empêcher le gibier de s'enfuir, c'est la base.』
 　Elle plaça un marque-page et se leva pour rapporter le livre dans sa chambre.
 *page22|
 　Soudain, elle sentit un regard.

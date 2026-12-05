@@ -48,7 +48,7 @@
 　demanda Sōjūrō tout en regardant d'un air très intéressé la nourriture de Tobimaru.
 *page11|
 「Ce n'est pas mauvais, mais ce n'est pas bon non plus. Enfin, si tu veux goûter, je ne t'en empêcherai pas.
-　Si les gens ne faisaient plus d'efforts pour rien, nous irions à notre perte. D'autant plus si ça concerne les trois grands plaisirs.」
+　Si quelqu'un commence à lésiner sur les efforts et le temps à consacrer à quelque chose, c'est le début de la fin pour lui. D'autant plus si ça concerne les trois besoins fondamentaux.」
 *page12|
 　Tobimaru finit sa barre énergétique, posa la dernière sur la table et prit, comme si c'était normal, une boulette de riz.
 　Sōjūrō laissa faire Tobimaru sans protester et goûta le biscuit qu'on lui avait offert.
@@ -64,7 +64,7 @@
 「Oui. Grâce à vos bons soins, à Aozaki et toi.」
 　Devant son sourire insouciant, Tobimaru détourna inconsciemment le regard.
 　Il était vrai que Sōjūrō se montrait en général assez distrait, mais d'un autre côté, ses expressions étaient franches et honnêtes.
-　Pour une jeune personne égoïste comme Tobimaru, il pouvait aussi devenir un poison pernicieux.
+　Pour une jeune personne égoïste comme Tobimaru, il pouvait aussi devenir un poison léger.
 *page16|
 『...... C'est pour ça qu'Aozaki ne vient pas, hein......』
 　murmura intérieurement Tobimaru, en prenant une autre bouchée de la boulette de riz qu'il avait dans la main.
@@ -109,7 +109,7 @@
 「En fait, c'est du saumon. De la sauterelle, ce serait un peu exagéré.」
 「―――O-Oh. Évidemment. Ouf, ça me rassure.[r]
 　C'est sûr que de la sauterelle, c'était un peu trop gros pour être vrai.」
-「Oui, on ne risque pas de trouver en ville des sauterelles dépecées.」
+「Oui, on ne risque pas de trouver en ville des sauterelles bien charnues.」
 「..................」
 　Cette phrase l'inquiétait, mais Tobimaru préféra l'ignorer.
 *page27|
@@ -125,7 +125,7 @@
 　Il n'y a pas d'erreur, c'est une véritable tragédie, pensa le vice-président qui se mit à ressentir un mal de crâne, comme s'il avait été touché par la foudre.
 *page29|
 「C'est pas vrai ! Ne me dis pas que tu en pinces pour Aozaki ?
-　C'est ça ? C'est ça, pas vrai ?! Hé, ne fais pas le sourd, réveille-toi !」
+　C'est ça ? C'est ça, pas vrai ?! Hé, ne ferme pas les yeux, réveille-toi !」
 　Tobimaru se leva brusquement de sa chaise et secoua les épaules de Sōjūrō.
 　Sōjūrō ouvrit les yeux malgré lui, d'un air morose.
 *page30|
@@ -235,7 +235,7 @@
 　N'étant pas des dieux, ils ne pouvaient pas se douter que cette méprise deviendrait plus tard le point de départ d'une série d'incidents.
 *page54|
 「Mais je te préviens d'avance, Sōjūrō.
-　Ce n'est pas comme si Aozaki détestait le type qu'elle a battu. En retournant le problème, ça ne veut pas dire qu'elle aime quelqu'un avec qui elle est aimable. [chgfg textoff=0 storage=鳶丸01(近)|c zoom=70 time=300][wait canskip=0 time=300]J'en suis un bon exemple.」
+　Aozaki n'est pas du genre à détester quelqu'un juste parce qu'elle s'est battue avec lui. Et inversement, elle n'apprécie pas forcément ceux qui se montrent courtois avec elle. [chgfg textoff=0 storage=鳶丸01(近)|c zoom=70 time=300][wait canskip=0 time=300]J'en suis un bon exemple.」
 　raconta Tobimaru en relâchant un lourd soupir et en se souvenant de son cœur brisé par le passé.
 *page55|
 「Vraiment ? [wait canskip=0 time=300][chgfg textoff=0 storage=草十郎制服02a(近)|e zoom=70 time=300]Sois plus précis.」

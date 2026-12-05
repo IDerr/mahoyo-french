@@ -43,7 +43,7 @@
 *page9|
 「Hein ? C'est une assez vieille histoire, ça.
 　Ce serait du gâchis d'utiliser de la mémoire pour quelque chose d'aussi trivial. Déjà que le pourcentage d'utilisation des capacités du cerveau est minuscule.」
-　Peut-être était-ce grâce à leur conversation, mais la férocité d'Aoko s'estompait petit à petit. Son regard aiguisé rayonnait comme il le faisait rarement.
+　Peut-être était-ce grâce à leur conversation, mais la férocité d'Aoko s'estompait petit à petit. Son regard vif et perçant laissait place à cet air particulièrement serein qu'elle ne montrait que rarement.
 　Jusque-là, Tsukiji Tobimaru était sûrement le seul à l'école à avoir vu ce visage.
 *page10|
 「Merci pour l'avertissement. Moi aussi, je voudrais oublier ça.
@@ -148,7 +148,7 @@ D'accord, il te rend fou, mais il n'y a pas plus chic type.」
 「C'est dans ces moments-là que les rumeurs sont bien pratiques. Parce qu'elles éloignent les gêneurs. Mais ça pourrait devenir embêtant que ce genre d'histoire se répande trop, alors surveille ta langue à partir de maintenant.」
 　dit-elle en lui montrant un sourire doux et effrayant, comme si elle ajoutait un cœur à la fin de ses phrases.
 *page30|
-　Qu'elle soit en colère ou heureuse, lorsque ses émotions devenaient positives, elle prenait un ton charmant......
+　Qu'elle soit en colère ou heureuse, lorsque ses émotions s'intensifiaient, elle prenait un ton charmant......
 　Tobimaru découvrait ce nouveau fait, mais ce n'était pas comme si ça allait changer quelque chose à la situation.
 *page31|
 「Ouais, je tiens à ma vie, donc plus rien ne sortira de ma bouche.
@@ -230,7 +230,7 @@ D'accord, il te rend fou, mais il n'y a pas plus chic type.」
 *page49|
 「Tu échappes à la mort pour l'instant, Tobimaru.」
 　cracha Aoko.
-　Le fait que ce n'était pas nécessairement un mensonge faisait trembler Tobimaru.
+　Le fait que ce n'était pas nécessairement un mensonge terrifiait Tobimaru.
 *page50|
 「Aussi, après les cours, reviens ici.[r]
 　J'ai vraiment quelque chose à te demander.」

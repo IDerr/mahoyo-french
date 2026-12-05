@@ -37,7 +37,7 @@
 「Alors ? Tu as fini les recherches ?」
 「Ouais. Je viens tout juste de m'entretenir avec le dernier élève.
 　Les détails sont dans l'enveloppe. Le dossier que tu m'as transmis est aussi à l'intérieur.」
-　Il posa bruyamment l'enveloppe bleue sur le bureau.
+　L'enveloppe bleue fit un petit bruit feutré en étant déposée sur le bureau.
 *page11|
 「Je vois.」
 　Aoko saisit l'enveloppe et commença à parcourir les documents à l'intérieur.
@@ -179,7 +179,7 @@ Ou plutôt, on dirait bien qu'il n'y avait pas d'élève à proximité de cet en
 「Que dirais-tu d'aller emprunter des jumelles au club d'astronomie ? Comme ça, on pourra même voir son visage depuis le toit.」
 「Il n'y a pas de jumelles au club d'astronomie ! S'il y en a quelque part, ce sera au club d'observation des oiseaux sauvages.」
 *page43|
-「Ha ha ha. La présidente les a détruites le mois dernier. Elle a dit que s'ils avaient le temps d'admirer les oiseaux, ils devraient plutôt l'utiliser pour se trouver une petite amie.」
+「Ha ha ha. La présidente l'a dissous le mois dernier. Elle a dit que s'ils avaient le temps d'admirer les oiseaux, ils devraient plutôt l'utiliser pour se trouver une petite amie.」
 「Ha ha ha...... Se trouver une petite amie...... Désolé, aujourd'hui, on rentre par la porte de derrière, Zaki......」
 「Merde. Allez, salut présidente ! À demain !」
 *page44|
@@ -374,8 +374,8 @@ Ou plutôt, on dirait bien qu'il n'y avait pas d'élève à proximité de cet en
 *page87|
 　Et pour le chat alors ? C'était un être vivant inoffensif.
 　De toute évidence, il était moins dangereux à viser que le lion. Mais n'importe qui ressentirait un sentiment désagréable.
-　Depuis le départ, la situation n'était pas équitable, et bien trop paradoxale.
-　Pour Aoko, Sōjūrō était l'image même de ce paradoxe.
+　Même si, dès le départ, la situation était inéquitable, cette injustice allait bien trop loin.
+　Pour Aoko, Sōjūrō était l'image même de cette injustice.
 *page88|
 『...... Je pensais aussi que c'était ça......』
 　Lorsqu'elle avait eu cette appréhension dans la salle du conseil étudiant, elle avait pensé que malgré tout, elle ne pouvait rien y changer.

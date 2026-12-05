@@ -131,7 +131,7 @@ mais si même un type comme toi commence à raconter des bêtises, en qui pourra
 *page29|
 「Hé oh, je te l'ai expliqué en long et en large, et tu n'as toujours pas compris ?!
 　Bon, j'ai pas le choix. D'abord, assieds-toi. Écoute bien, Petit Sō.
-　Même moi, avec ma chance et mon talent supérieurs à la moyenne, j'ai beau m'être dévoué corps et âme sans faire de vagues, une fois diplômé, je serai sans moyens.」
+　Même moi, malgré ma chance et mon talent supérieurs à la moyenne, alors que j'ai toujours travaillé sans relâche, je me retrouverai les mains vides une fois diplômé, tu vois ?」
 *page30|
 「C'est pathétique.
 　Il ne me reste plus qu'un an à profiter du prestige de ma famille ! Qu'est-ce qu'il y a d'enviable là-dedans ?
