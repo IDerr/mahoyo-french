@@ -3,11 +3,11 @@
 　Pour situer la date, c'était une petite parenthèse au début du mois de décembre.
 *page1|
 　Juste avant midi, un samedi après la fin du cours de la troisième période, quand il ne restait plus que la réunion de classe.
-　Shizuki Sōjūrō et Kinomi Hōsuke se tenaient dans le couloir à l'extérieur de la classe 2-C et contemplaient la cour du lycée, ne pouvant pas rentrer chez eux car leur professeur principal, Yamashiro Kazuki, n'était pas encore arrivé.
+　Shizuki Sōjūrō et Kinomi Hōsuke, élèves de la classe 2-C, contemplaient la cour du lycée depuis un balcon, dans l'impossibilité de rentrer chez eux car leur professeur principal, Yamashiro Kazuki, n'était pas encore arrivé.
 *page2|
 　Leurs autres camarades étaient en pleine conversation dans la salle de classe.
 　Avec eux se trouvait Tsukiji Tobimaru, élève de la classe A, qui leur tenait compagnie pour passer le temps.
-　Le trio s'appuyait contre la rambarde de la véranda avec lassitude, et ils discutaient de banalités, comme leurs projets pour le week-end.
+　Le trio s'appuyait contre la rambarde du balcon avec lassitude, et ils discutaient de banalités, comme leurs projets pour le week-end.
 *page3|
 「Kinomi, tu vas travailler chez l'Ours ?」
 「Imbécile ! Qui travaillerait même le dimanche !
@@ -23,7 +23,7 @@
 *page6|
 「Oui, je le sais.
 　―――Au fait, je viens d'y penser, mais dans ta tête, comment est-ce que tu considères Kinomi, Tobimaru ?」
-「Eh bien... Si le ramassage des ordures ménagères ne rapporte pas d'argent tôt ou tard, l'activité ne sera pas rentable, pas vrai ? Ça veut dire que l'État va bientôt arrêter de s'en occuper gratuitement.」
+「Eh bien... Le ramassage des encombrants ne sera bientôt plus rentable si on n'est pas payé pour ça, non ? L'État va donc tôt ou tard arrêter de s'en occuper gratuitement.」
 *page7|
 「Hein ? Qu'est-ce que tu racontes ? Les vieilles commodes se vendent bien cher, elles ! [l][chgfg storage=木乃実制服02a(近) time=300]
 Donc quelqu'un “directement prêt à l'emploi” comme moi finira bien par être à la mode un jour, non ?　Comme les appareils jetables qui se vendent dans les supérettes et qui sont super populaires. Vous verrez, lorsque la mode sera enfin en phase avec ma manière de consommer...」
@@ -45,12 +45,12 @@ Donc quelqu'un “directement prêt à l'emploi” comme moi finira bien par êt
 　Mais tout de même, ce Yamashiro est à la bourre ! Regardez, même la classe B d'à côté est prête pour rentrer.」
 「Ouais. Tant pis, ça me gonfle mais je vais l'appeler. Il ne faut pas non plus mettre Petit Sō en retard.」
 *page12|
-　Tsukiji Tobimaru se leva de la rambarde de la véranda avec nonchalance,
-　et le haut-parleur de l'établissement rugit tel un camion de pompier comme s'il n'attendait que ce moment-là.
+　Tsukiji Tobimaru se leva de la rambarde du balcon avec nonchalance,
+　et comme s'il n'attendait que ça, le haut-parleur de l'établissement fit retentir son jingle d'annonce.
 *page13|
 『Shizuki Sōjūrō, de la classe 2-C. M. Yamashiro vous appelle. Venez d'urgence en salle des professeurs. Je répète, Shizu～』
 　Un silence embarrassant s'empara du trio.
-　“Bon j'y vais”, dit Sōjūrō après être resté sans voix pendant environ cinq secondes, avant de laisser ses deux compères et de quitter la véranda.
+　“Bon j'y vais”, dit Sōjūrō après être resté sans voix pendant environ cinq secondes, avant de laisser ses deux compères et de quitter le balcon.
 *page14|
 「Pourquoi il ne se passe jamais rien d'intéressant ? Quelqu'un ne pourrait pas dessiner un cercle de culture quelque part sur le campus ?」
 　Kinomi relâcha ses épaules tout en rouspétant, comme si on lui avait aspiré entièrement sa force vitale.
@@ -103,7 +103,7 @@ Et si jamais il travaillait dans un endroit qui ne rentre pas tout à fait dans 
 「Hum ?」
 *page28|
 　La présidente des élèves sortit un document de son sac.
-　C'était l'une des raisons qui rendaient tous les enseignants anxieux, adoptée lors de l'une des réunions du personnel du matin.
+　C'était l'un des sujets qui causaient le plus de soucis au corps enseignant, et qui avait été abordé lors de la réunion du personnel du matin même.
 *page29|
 「Aozaki, est-ce que c'est...?」
 「Oui. C'est la déclaration de participation au volontariat de l'église d'Aida.
@@ -181,7 +181,7 @@ Oh, mais dis-moi Aozaki, tu es devenue bien gentille. Ou alors, c'est qu'il sera
 *page48|
 　C'était aussi lié au fait que Sōjūrō était devenu étonnamment familier avec la ville, mais surtout,
 　à force d'avoir ce genre de conversation : “je t'assure, la nourriture de cette enseigne est délicieuse”,
-　ou “si jamais tu es pressé, il y a un raccourci par là”, ou bien “si tu dois acheter une bicyclette, alors ne va pas au supermarché devant la gare, cette boutique spécialisée est meilleure”,
+　ou “si jamais tu es pressé, il y a un raccourci par là”, ou bien “si tu dois acheter une bicyclette, va dans ce magasin spécialisé plutôt que dans le grand magasin devant la gare”,
 　elle s'était rendu compte de la façon dont cette situation serait perçue par les passants.
 *page49|
 「Ça n'a rien à voir, mais je peux demander en quoi consiste ce travail, maintenant ?」
@@ -250,7 +250,7 @@ Mais bon, il n'y en aura sûrement plus d'autres après celle-ci.」
 　La demeure de Dieu est un lieu ouvert à tous sans discrimination. À cette occasion, je vais faire comme si je n'avais pas vu tes pensées.」
 *page65|
 　La sœur sourit élégamment mais avec un air machiavélique.
-　Quelles que soient les personnes en question, c'était toujours une bonne chose que de mettre la main sur de la main-d'œuvre.
+　Quelles que puissent être les apparences, il semblait que mettre la main sur de la main-d'œuvre soit une bonne nouvelle.
 *page66|
 　La sœur se présenta en tant que Suse Yuika et remercia Sōjūrō pour s'être porté volontaire pour cette activité.
 　Sōjūrō avait remarqué ses yeux fermés, mais comme il était en présence d'Aoko, il évita de poser des questions, et c'était aussi peut-être impoli.
@@ -264,7 +264,7 @@ Mais bon, il n'y en aura sûrement plus d'autres après celle-ci.」
 　Est-ce que vous préférez que je vous appelle Sōjūrō ?」
 「Hein, non, l'un comme l'autre me conviennent.」
 *page69|
-「Dans ce cas, je ferai comme le veut l'usage...... Vraiment, quelle fastidiosité.」
+「Dans ce cas, je vous appelerai ainsi...... Vraiment, quel labeur.」
 　Son ton était doux, mais les mots de la sœur étaient plutôt glacials.
 　Ses yeux avaient beau être fermés, elle conduisait Aoko et Sōjūrō d'une démarche assurée.
 *page70|
@@ -485,7 +485,7 @@ Mlle Hanazawa, vous êtes vraiment impressionnante ! Depuis tout à l'heure, vos
 「Hmm. Lorsque tu me parles de l'école, ça me donne le cafard.」
 *page125|
 　Sōjūrō prit un air penaud.
-　Il avait beau se débrouiller dans ses petits boulots, les cours lui donnaient du fil à retordre. Passer les examens était déjà difficile, mais parvenir à suivre les cours au quotidien était une autre paire de manches.
+　Il avait beau se débrouiller dans ses petits boulots, les cours lui donnaient du fil à retordre. Les examens, passe encore, mais suivre les cours quotidiens n'était pas quelque chose qu'on pouvait faire du jour au lendemain.
 *page126|
 「Tu détestes les personnes qui ont de mauvais résultats ?」
 「...... Eh bien, ce qui m'exaspère vraiment, ce n'est pas de parler avec un idiot mais plutôt avec quelqu'un de pas très vif. Mais pour toi, le problème se situe en amont, et puis d'abord, ce n'est pas à moi de m'occuper de ça.

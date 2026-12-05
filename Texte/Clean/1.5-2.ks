@@ -32,7 +32,7 @@
 *page7|
 　Oui. Pour être honnête, il y avait eu de grandes turbulences malgré un vent propice durant sa journée à l'école.
 　À bien y réfléchir, au cours de ses activités scolaires, que l'on pouvait estimer habituellement paisibles d'un certain point de vue,
-　il s'était produit un incident qui lui était légèrement monté à la tête.
+　il s'était produit un incident qui lui avait donné un peu mal au crâne.
 　Et en y pensant sérieusement, elle était effectivement un peu surmenée, mais comme ça la fatiguerait encore plus si elle le ressassait, Aoko voulait l'éviter.
 *page8|
 「...... Ça suffit. Pourquoi je devrais me fatiguer pour un truc comme ça, alors que je viens à peine de rentrer.

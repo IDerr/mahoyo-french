@@ -11,7 +11,7 @@
 　La plupart des arbres du campus étaient nus et un manteau de feuilles mortes éparpillées recouvrait le sol.
 *page3|
 　C'était l'heure de la littérature classique.
-　Depuis son estrade, le vieux professeur partageait ses opinions de manière désintéressée.
+　Depuis son estrade, le vieux professeur exposait ses points de vue sur un ton neutre.
 　La classe à laquelle il s'était enfin accoutumé, et le cours de la 4e période qu'il n'avait pas encore rattrapé.
 　Pour Sōjūrō qui ne possédait pas les notions de base, les cours quotidiens étaient de sérieux défis.
 　Pour le moment, même s'il ne digérait pas parfaitement le contenu du cours, il s'efforçait de le mémoriser précisément afin de pouvoir en tirer parti à l'avenir.
@@ -82,11 +82,11 @@
 *page20|
 「C'est vrai, viens Shizuki ! Aujourd'hui, c'est le festival des conserves que vous attendiez tant !」
 「...... Tu t'es enfin décidé à mettre ton plan à exécution......? Dis, tu pourrais pas te calmer un peu......」
-「Espèce d'idiot, ce sera sûrement super amusant ! C'est vrai que ça pue la pâtée pour chat, mais au moins, tu peux manger du crabe en conserve à volonté ! Et c'est pas du maquereau !」
+「Espèce d'idiot, ça va être génial, tu vas voir ! D'accord, ça a l'air d'être de la bouffe industrielle, mais au moins, tu peux manger du crabe en conserve à volonté ! Pas du maquereau !」
 *page21|
 「Vraiment ?! Super ! Moi aussi, je participe ![r]
 　Tout le monde prend un bœuf salé ? Ou alors, le plus rapide l'emporte ?」
-「Imbécile, c'est pas quelque chose qu'on peut reprendre plusieurs fois. La seule partie qui est bonne, c'est la première bouchée.」
+「Imbécile, c'est pas le genre de truc qu'on peut manger plusieurs fois. Il n'y a que la première boîte qui a l'air bonne.」
 「Si Shizuki et les autres participent, ça en fera pile-poil sept par personne...... Ce qui m'arrangerait......」
 「Au fait, ce que t'as dans ton panier-repas, Kinomi, ce serait pas encore plus dur qu'une boîte de conserve ?」
 *page22|
@@ -149,7 +149,7 @@
 *page34|
 「Ça alors, si c'est pas le vice-président !」
 「T'avais dit que tu pouvais plus encadrer nos têtes d'idiots ! C'était pas pour ça que tu t'étais installé à la cafétéria ?」
-「Hé hé hé, comme tu peux le voir, ici, c'est le taudis où se réunissent les simples d'esprit, alors Prince, tu n'as qu'à retourner dans ta belle classe A pour prendre le café ou le thé !」
+「Hé hé hé, comme tu peux le voir, ici, c'est le taudis où se réunissent les simples d'esprit, alors Prince, tu n'as qu'à aller prendre le café ou le thé avec les jolies filles de la classe A !」
 *page35|
 「Tu es encore venu chercher Shizuki ?! Mlle Aoko puis Son Altesse Tobimaru... Shizuki, tu as fait quelque chose de grave......?」
 「Hein ? Shizuki ne viole pas le règlement intérieur.[r]
@@ -184,7 +184,7 @@
 「Bien, les repas sont meilleurs dans le calme.
 　On vient tout le temps se plaindre que les classes de deuxième année sont plus bruyantes que celles des gamins de première année ! Ça commence à bien faire, bande d'idiots !」
 *page43|
-　La masse se dispersa lentement en conspuant.
+　La masse se dispersa lentement en gémissant.
 　Sōjūrō tentait de se fondre dans celle-ci, cependant,
 「Oh non, toi, tu viens avec moi, Sōjūrō. Je dois te dire un mot.」
 　on lui tira de force l'épaule, et il fut séparé de ses camarades.

@@ -60,7 +60,7 @@
 *page13|
 「Hmm.」
 「Y a pas de hmm qui tienne ! Te fous pas de moi ! Tu me fais de la peine.
-　Je ne veux pas qu'un honnête gars qui, hier encore, baissait piteusement la tête pour des indemnités journalières d'à peine 4 000 yens me dise, tout en faisant quelque chose d'aussi insignifiant que la plonge, que “dans le monde, le plus important, c'est l'argent”.」
+　J'veux pas qu'un honnête gars comme toi, qui penchait la tête comme un cerf pour un salaire de seulement 4 000 yens par jour il y a pas longtemps, me dit tout en faisant piteusement la plonge que “tout ce qui compte dans la vie, c'est l'argent” !」
 *page14|
 「Non, je trouve juste le système monétaire formidable. Honnêtement, j'ai senti la limite du troc.
 　En passant Kinomi, si tu continues de faire l'idiot, tu vas faire tomber l'assiette.」

@@ -29,7 +29,7 @@
 　Les forêts étaient nombreuses dans la ville de Misaki.
 　La ville ne cessait de s'étendre, mais dans la banlieue, même maintenant, la nature profonde vivait toujours.
 *page7|
-　Même si les paisibles arbres étaient abattus,
+　Même si les arbres regorgeant de savoirs étaient abattus,
 　le chaud humus était retiré,
 　et les petits oiseaux penchant étrangement la tête disparaissaient, la verdure vraiment forte, elle, continuait de vivre.
 　Jusqu'au moment où la lumière de la civilisation aurait acquis assez de force pour envahir toutes ces années de pousse, elle continuerait d'exister en tant que territoire mystérieux.
@@ -143,7 +143,7 @@
 *page30|
 “............?”
 　Une légère appréhension et une peur incohérente se répandirent en eux.
-　À ce moment-là, les deux hommes à la bouche fendue manifestèrent enfin leurs intentions.
+　À ce moment-là, les deux hommes à la bouche fendue manifestèrent enfin leurs émotions.
 *page31|
 「Au revoir, chers visiteurs.
 　Ce sera sûrement fini en un instant, alors je vous fais au moins mes adieux.」
@@ -310,7 +310,7 @@
 *page68|
 “―――, ―――”
 　Pendant ce temps,
-　l'homme à la bouche fendue qui avait fui pendant le combat courait progressivement dans la forêt nocturne.
+　l'homme à la bouche fendue qui avait fui dès le début du combat courait à toute allure dans la forêt nocturne.
 　Enregistrer l'adversaire et le décrire.
 　C'était la mission qui avait été imposée à son égo.
 *page69|
