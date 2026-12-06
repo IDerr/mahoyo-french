@@ -157,7 +157,7 @@ Cette fille me déteste et elle voudrait me faire partir de là, mais je ne peux
 「?」
 *page39|
 　Il l'attira encore plus à l'écart dans le coin de la classe.
-　Kinomi emmena Sōjūrō jusque devant le couloir désert.
+　Kinomi emmena Sōjūrō jusque devant les casieurs, où il n'y avait personne.
 　Sōjūrō ne réaliserait que quelques jours plus tard qu'il s'agissait d'une invitation crapuleuse, et qu'il ne pouvait en parler à personne.
 *page40|
 　Ce soir-là,

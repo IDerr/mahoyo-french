@@ -68,7 +68,7 @@
 　Sans aucune honte, Sōjūrō sourit ouvertement à Aoko.
 　Ce visage souriant exprimait une pure joie, à tel point qu'il donnait envie d'y répondre aussi par un sourire.
 *page16|
-「É-Évidemment. J'aurais trop honte si je me contentais de m'en tenir strictement aux termes.」
+「É-Évidemment. J'aurais trop honte si je me contentais de respecter le résultat final.」
 　répondit d'une petite voix Aoko en détournant le regard, embarrassée.
 　Même si c'était inconscient, cela la gênait un peu qu'il ait deviné ses véritables sentiments.
 *page17|

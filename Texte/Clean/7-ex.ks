@@ -11,14 +11,14 @@
 　Ce n'était pas juste un ou deux volatiles.
 　Si un groupe de dix oiseaux prenait d'assaut la véranda, même les fenêtres de verre n'en sortiraient pas indemnes.
 　Ne pouvant rester sans agir, Sōjūrō prit la pelle à poussière et le balai, puis se mit à courir.
-　Peut-être parce qu'il était de nature téméraire, ou pour montrer toute sa volonté de légitime défense.
+　Peut-être était-ce son tempérament digne d'une belle-mère tatillonne ou son instinct d'autodéfense poussé à l'extrême.
 　Cela faisait suite à ce qui s'était passé ce jour-là :
 *page3|
 「S'il vous plaît tout le monde, mettez du cœur au rangement de votre chambre. Après tout, d'aucuns prétendent que notre self-control est le reflet de notre environnement. [l]
-Vous connaissez l'histoire : même dans une ville tranquille, il suffit que le mal corrompe une seule maison pour qu'il puisse se répandre parmi les habitants du voisinage.
+Vous connaissez l'histoire : même dans une ville où il y a peu de criminalité, il suffit qu'une seule maison tombe en ruine pour que les habitants du voisinage tombent dans le laisser-aller.
 　Il est faux de dire que l'environnement est seul responsable de la dépravation de l'esprit, mais honnêtement, ce n'est pas bien pour autant de faire un tour en moto volée ou de briser les fenêtres du couloir de l'école sous prétexte que ça fait tendance. Et puis, ça me rajoute du travail.」
 *page4|
-　Au passage, c'était une histoire typique pour les jeunes graines violentes à l'école.
+　Au passage, c'était une histoire typique de l'époque où la violence était devenue une forme de statut social pour certains jeunes.
 *page5|
 「Lorsque les fenêtres sont brisées, les cœurs se déchaînent.」
 　Je vois, se dit Sōjūrō en ruminant l'histoire qu'il avait écoutée le jour même.
@@ -110,7 +110,7 @@ Vous connaissez l'histoire : même dans une ville tranquille, il suffit que le m
 *page27|
 「Non, ce n'est pas vraiment un ennui ou quoi que ce soit de ce genre. J'ai juste rencontré quelque chose d'étrange, ou plutôt, quelque chose de rare......」
 *page28|
-　Tout en réfléchissant au meilleur moyen de l'expliquer, Sōjūrō ne lui rapporta que l'incident de la veille.
+　Tout en réfléchissant au meilleur moyen de l'expliquer, Sōjūrō ne lui rapporta que l'essentiel.
 　Il n'y avait aucun problème à l'Ours Enragé.
 　C'était un lieu de travail aussi agréable que chez Uotatsu vers lequel il se dirigeait actuellement.
 　Cela n'avait rien à voir avec un problème lié au travail,
@@ -237,9 +237,9 @@ Vous connaissez l'histoire : même dans une ville tranquille, il suffit que le m
 　Enfin―――Pour dire la chose crûment, les pigeons migrateurs n'étaient rien d'autre que des animaux dont on pouvait facilement tirer un juteux profit.」
 *page58|
 「Ainsi, la chasse a continué sans relâche.
-　Les oiseaux abattus voyaient leurs ailes arrachées, on les fourrait dans des barils de sel pour les conserver, et on les expédiait à la chaîne en tant que simple marchandise.」
+　Les oiseaux abattus étaient plumés, on les fourrait dans des barils de sel pour les conserver, et on les expédiait à la chaîne en tant que simple marchandise.」
 *page59|
-「Ce n'était même plus de la chasse. Juste de la consommation de masse. Les humains ne ressentaient plus le sentiment de travailler ni même le temps qui passe.
+「Ce n'était même plus de la chasse. Juste de la consommation de masse. Les humains ne ressentaient plus l'impression de travailler ni même les efforts requis pour cette tâche.
 　À cette époque, il paraît qu'on pouvait obtenir un pigeon migrateur pour un cent. Ici, ça ferait un yen.
 　―――Franchement, tu arrives à y croire ?
 　Qu'on ait pu un jour vendre une vie contre la plus petite pièce de monnaie de ce pays ?」
@@ -251,7 +251,7 @@ Vous connaissez l'histoire : même dans une ville tranquille, il suffit que le m
 *page61|
 「Mais ce n'était encore que le début, et la période décisive eut lieu au début du XIXe siècle.
 　La chasse aux pigeons migrateurs se mit alors à dégénérer.
-　Tu l'as appris à l'école, n'est-ce pas ? Lors de la ruée vers l'or, après la guerre de Sécession, les États-Unis d'Amérique se développèrent de façon fulgurante.
+　Tu l'as appris à l'école, n'est-ce pas ? Après la ruée vers l'or et la guerre de Sécession, les États-Unis d'Amérique ont connu une croissance fulgurante.
 　L'immigration depuis l'Europe de l'Ouest ne cessait de s'intensifier, et en 1870, la population des États-Unis avait dépassé les quarante millions d'habitants. Le pigeon migrateur était la proie parfaite pour remplir l'estomac et le portefeuille de ces immigrés.」
 *page62|
 「Et le plus horrible dans tout ça, c'est toute l'ingéniosité dont les humains firent preuve.
@@ -502,7 +502,7 @@ D'abord... Oui. Écoute les souvenirs d'ma première rencontre avec elle. À cau
 　Sōjūrō leva la main et tenta de s'enfuir vers sa chambre, le grenier du deuxième étage.
 *page120|
 『Att... Attendsーーー! On arrive au meilleur moment, alors pourquoi tu t'barres ? Tu te prends pour Scarlett O'Hara ? Tu joues l'héroïne tourmentée ?
-　J'peux pas accepter ça ! Pourquoi un nouveau venu devrait, à peine arrivé, monopoliser l'attention de Mam'zelle Alice ? Je peux pas laisser passer ça ! Explique-moi ce mystère ! Et ne mens pas. Quand je suis sérieux, rien ne va plus !』
+　J'peux pas accepter ça ! Pourquoi un nouveau venu devrait, à peine arrivé, monopoliser l'attention de Mam'zelle Alice ? Je peux pas laisser passer ça ! Explique-moi ce mystère ! Et ne mens pas. Quand je suis sérieux, je me montre terrible !』
 *page121|
 「Quoi ?」
 　Sōjūrō revint sur ses pas après avoir monté la moitié des escaliers.
@@ -532,5 +532,5 @@ D'abord... Oui. Écoute les souvenirs d'ma première rencontre avec elle. À cau
 *page127|
 「............」
 　Sōjūrō croisa les bras d'un air troublé.
-「Décidément, mes questions restent toujours sans réponse.」
+「Décidément, j'ai de nouvelles questions chaque jour.」
 　murmura-t-il tout seul en regardant le ciel à travers la lucarne.

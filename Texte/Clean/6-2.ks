@@ -54,7 +54,7 @@
 *page11|
 　...... De par ses traits fins, elle semblait être un peu plus jeune que lui.
 　D'un autre côté, son expression paisible la faisait paraître plus âgée.
-　Sa chevelure tombant jusqu'au cou était d'un noir profond.
+　Sa chevelure tombant jusqu'aux épaules était d'un noir profond.
 　Ses grands yeux étaient aussi d'un noir uniforme, comme pour s'assortir à ses cheveux.
 *page12|
 「........................」

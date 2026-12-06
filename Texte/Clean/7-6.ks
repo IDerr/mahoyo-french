@@ -1,7 +1,7 @@
 ﻿*page0|
 　Cet uniforme avait été confectionné avec un goût prononcé pour les couleurs éclatantes.
 　Le tablier orange était décoré d'une caricature d'ours blanc pulvérisant un wok d'un puissant coup de griffes.
-　Dans les alentours du vieux quartier de Misaki, ce design n'avait rien à envier aux autres, et il pouvait être confondu avec les signalisations dans les zones montagneuses.
+　Dans les alentours du vieux quartier de Misaki, ce design qui évoquait les panneaux de signalisation en montagne était d'une originalité sans égale.
 *page1|
 　C'était le restaurant chinois, l'Ours Enragé,
 　un petit établissement comme on pouvait en trouver n'importe où, à l'exception du nom et du logo.

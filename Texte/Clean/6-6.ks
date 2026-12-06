@@ -91,7 +91,7 @@
 「Non. Pas vraiment.
 　...... C'est à partir de là que ça se complique un peu.
 　Quand je dis que ça s'affaiblit, je parle de l'ensemble, et dans un futur lointain. Ça ne concerne pas qu'un individu en particulier.
-　Mais le principe de base énoncé par l'adage stipulant “Toi, tu dois te dissimuler―――” s'est ancré dans notre subconscient, et avant même qu'on puisse réagir, il a fini par devenir une règle absolue.」
+　La règle tacite qui dit “Toi, tu dois te dissimuler―――” est tout ce qui subsiste de ce principe, vidé de son sens originel, et elle est devenue sans qu'on s'en rende compte une règle absolue.」
 *page24|
 「C'est comme les lois qui régissent toute société civilisée. L'immoralité et les crimes sont réprimés par la vertu et la conscience propres aux humains, ainsi que par la volonté de préserver le système établi.
 　Les crimes sont punis car si on laissait faire, la société si durement construite ne fonctionnerait plus correctement.

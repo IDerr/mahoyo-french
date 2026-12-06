@@ -30,7 +30,7 @@
 *page6|
 　Le soleil couchant accentuait la couleur garance de la montagne.
 　Au crépuscule, le vent qui soufflait était froid mais apaisant.
-　Il était un peu triste que sa mémoire s'estompe déjà après deux mois loin de la montagne.
+　Il était un peu triste que sa mémoire s'estompe déjà alors que ça ne faisait même pas deux mois qu'il avait quitté la montagne.
 　Quelqu'un lui avait dit qu'il n'y avait rien d'autre à faire que de se forger de nouveaux souvenirs pour compenser la perte progressive de la mémoire quotidienne.
 *page7|
 　Les souvenirs s'effacent tellement vite.
@@ -59,7 +59,7 @@
 　Même le lendemain, on ne voit nulle part le même paysage que la veille.
 　............
 　Elle ne lui laissa pas le temps de s'attrister davantage.
-　Les souvenirs lointains et nostalgiques étaient magnifiques, mais s'en retrouvaient par conséquent éphémères.
+　Les souvenirs lointains et nostalgiques sont éphémères précisément parce qu'ils sont beaux.
 *page12|
 「...... Tu n'es pas un Yōkai géant, Aozaki.」
 　Il ferma les yeux à cause d'un léger vertige.

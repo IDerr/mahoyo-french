@@ -74,7 +74,7 @@
 　Dans l'arrière-cour du manoir Kuonji,
 　alors que le soleil s'apprêtait à se coucher, une légère ombre s'affairait en bordure des bois.
 *page18|
-　Celle-ci, tout en parcourant la forêt du regard, ramassait des sacs en plastique enfouis sous les touffes d'herbe ou une bicyclette abandonnée illégalement, taillait de temps en temps les branches d'arbre abîmées, et se hasardait entre autres à débroussailler.
+　Celle-ci, tout en parcourant la forêt du regard, ramassait des sacs en plastique enfouis sous les touffes d'herbe ou une bicyclette abandonnée illégalement, consolidait de temps en temps des branches d'arbre sur le point de se rompre et abattait même carrément quelques arbres.
 *page19|
 「Hm, c'est désolant.」
 　Il s'agissait probablement du fait de l'un des individus vivant dans le manoir.

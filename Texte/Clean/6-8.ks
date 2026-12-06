@@ -56,7 +56,7 @@
 *page12|
 「Je le lui ai donné juste une demi-journée plus tôt que prévu. [l]
 Je pensais lui faire avaler ce médicament demain matin.」
-　Fatiguée, elle retourna dans sa chambre, ses cheveux ondoyant.
+　Poussant un soupir sur un ton las, elle se gratta la tête et retourna dans sa chambre.
 　Inutile qu'elle réfléchisse aux principes régissant sa conduite.
 　Il était probablement plus préoccupé par son absence au travail que par l'état de son propre corps alité pendant deux jours.
 *page13|

@@ -159,7 +159,7 @@
 “Pour moi, il n'y a aucune différence entre la ville et cette maison.”
 　Apparemment, comme il venait juste d'arriver de la campagne, tout ce qu'il voyait lui était “inconnu”.
 *page38|
-『Il n'y a pas vraiment de quoi en être fier, mais je n'arrive pas encore à faire correctement les démarches administratives, et les règles de la ville sont si compliquées que je suis dans l'incapacité de déterminer ce qui est juste ou non.』
+『J'ai un peu honte de ça, mais je n'arrive pas encore à écrire correctement, et les règles de la ville sont si compliquées que je suis incapable de déterminer ce qui est juste ou non.』
 　...... C'était une voix davantage remplie d'indignation que de honte.
 　Alice n'arrivait pas à comprendre contre quoi il était en colère.
 　Seulement...
