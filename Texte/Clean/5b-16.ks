@@ -14,7 +14,7 @@
 *page2|
 　Sōjūrō était vautré au sol et tâchait de reprendre son souffle.
 　À cause de la malédiction de l'œuf bombe, son sens de la douleur était paralysé, et la fatigue accumulée était sans doute considérable. Il donnait l'impression qu'il pouvait mourir à la moindre brise de vent.
-　Aoko, pour sa part, était aussi fatiguée, mais pas aussi essoufflée que Sōjūrō. [l]Pour l'instant, elle respirait frénétiquement et s'efforçait de récupérer.
+　Aoko, pour sa part, était aussi fatiguée, mais pas aussi essoufflée que Sōjūrō. [l]Pour l'instant, elle prenait de grandes inspirations répétées et s'efforçait de récupérer.
 *page3|
 「...... Dis.」
 　Aoko s'adressa à Sōjūrō d'un air indifférent, tout en épousant du regard le parc d'attractions.
@@ -31,7 +31,7 @@
 *page7|
 　Elle lui avait adressé la parole pour connaître ses motivations, mais elle n'osait pas le demander.
 　Elle avait l'impression qu'elle perdrait la face si elle le faisait et avait donc parlé de cette façon qui lui était peu familière.
-　Par chance, la personne à qui elle s'était adressée n'avait à l'évidence ni le calme ni le tact nécessaires pour réaliser cet aspect peu glorieux de la jeune fille.
+　Par chance, la personne à qui elle s'était adressée n'avait à l'évidence ni le calme ni la sensibilité nécessaires pour remarquer ce côté attendrissant de la jeune fille.
 *page8|
 「Celle qui est... [wait canskip=0 time=400]incroyable... [wait canskip=0 time=400]c'est plutôt... [wait canskip=0 time=400]toi.」
 　répondit Sōjūrō tout en inspirant profondément.
@@ -63,7 +63,7 @@
 　Aoko soupira devant sa propre bêtise.
 *page14|
 　Mais elle n'y pouvait rien. La silhouette de celui qui venait de la sauver d'une situation inextricable avait un petit côté cool.
-「...... Enfin. C'est un jugement un peu naïf, mais bon.」
+「...... Enfin. Je suis peut-être un peu trop indulgente, mais bon.」
 　Honnêtement. Pourquoi se fatiguer à essayer de tuer quelqu'un comme lui.
 *page15|
 　Après avoir repris son souffle, elle se releva lentement.
@@ -129,7 +129,7 @@ Pour le moment, je te laisse la vie sauve.」
 　Il le demandait sérieusement.
 “Donc―――”
 　Pour résumer, il l'aimait, mais sans plus.
-　À aucun moment, il n'avait eu en tête une histoire d'amour ou une romance entre un homme et une femme.
+　Tout ceci n'était qu'une méprise du vice-président. À aucun moment il n'avait eu en tête une histoire d'amour ou une romance entre un homme et une femme.
 *page30|
 “Donc, donc, donc―――”
 　Le comportement de Sōjūrō, encore troublé, en était d'autant plus embarrassant.

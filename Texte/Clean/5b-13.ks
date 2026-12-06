@@ -3,7 +3,7 @@
 　une ombre escaladait les rails en direction du centre du parc d'attractions en vérifiant avec une très grande prudence les prises où elle posait les pieds.
 *page1|
 「―――, ―――」
-　Elle réfrénait ses frissons et retenait son souffle.
+　Elle tâchait de réprimer les battements de son cœur et contrôler sa respiration.
 　Dans la situation actuelle, le moindre faux mouvement pouvait interrompre son escalade.
 *page2|
 　Chose incroyable, c'était Shizuki Sōjūrō, le teint blême, en pleine ascension vers le sommet.
@@ -55,7 +55,7 @@
 *page13|
 「Pas vraiment. D'après mes calculs, il me manquera environ cinquante mètres pour le toucher.」
 　Sōjūrō protesta en roulant des yeux pour signifier son appréhension.
-　Aoko passa la main dans ses cheveux et en arracha une poignée avec ses doigts enrobés de prana.
+　Aoko passa la main dans ses longs cheveux et en coupa net une mèche avec ses doigts enrobés de prana.
 *page14|
 「Ce qui manque, on le compense avec des efforts et de la détermination.
 　Monte jusqu'à un lieu en hauteur, le plus élevé possible. Je t'enverrai un signal lorsque j'aurai fini les préparatifs. À ce moment-là, tu pourras les jeter dans le ciel ? Tu n'auras que ça à faire.」

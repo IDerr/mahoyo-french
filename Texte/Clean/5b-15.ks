@@ -81,7 +81,7 @@
 　Rien qu'en restant debout, il risquait de glisser et de faire une chute mortelle.
 *page18|
 　En tout cas, cette situation était trop compliquée pour Sōjūrō.
-　Devait-il retourner à l'entrée des montagnes russes et aller prévenir Aoko ? [l]Non, il ne pourrait pas y arriver à temps, et même s'il courait en bas jusqu'à l'entrée, il y avait là un grand nombre de pains grillés.
+　Devait-il retourner à l'entrée des montagnes russes et aller prévenir Aoko ? [l]Non, il ne pourrait pas y arriver à temps, et même s'il courait en bas jusqu'à l'entrée, il y avait là un grand nombre de pains fraîchements cuits.
 　D'ailleurs, il était parfaitement possible qu'Aoko ait déjà remarqué la marionnette, et qu'elle l'abatte sur-le-champ à son approche. Dans ce cas, il n'en était pas fier, mais Sōjūrō avait la certitude qu'il ne ferait que la gêner.
 *page19|
 「..................」
@@ -106,7 +106,7 @@
 　Même s'il n'avait pas eu l'intention d'aller plus vite, sa vitesse aurait forcément augmenté puisque c'était une descente.
 *page24|
 「Là, ah, hop là―――!」
-　Mais il était trop tard pour regretter quoi que ce soit. Maintenant qu'il avait commencé à courir, autant qu'il aille plus vite. [l]Après tout, son temps était compté, et même s'il courait aussi vite que possible, il n'arriverait pas à temps. Ah, mais de toute manière, les hommes-pains se bousculaient à la sortie des montagnes russes. [l]Dans ce cas, qu'il soit lent ou rapide, le résultat serait le même, la sortie étant bloquée. Mais voulant à tout prix se dépêcher, il ne regardait absolument pas où il mettait les pieds......!
+　Mais il était trop tard pour regretter quoi que ce soit. Maintenant qu'il avait commencé à courir, autant qu'il aille plus vite. [l]Après tout, son temps était compté, et même s'il courait aussi vite que possible, il n'arriverait pas à temps. Ah, mais de toute manière, les hommes-pains se bousculaient à la sortie des montagnes russes. [l]Dans ce cas, qu'il aille vite ou pas, le résultat serait le même, la sortie étant bloquée. Il n'avait donc aucune raison de se presser désespérément, d'autant plus qu'il risquait de tomber à chaque pas......!
 *page25|
 「Et alors ?!」
 　Qu'est-ce que ça change ?
@@ -194,7 +194,7 @@
 　l'inflexible sorcière avait dit que s'il ne ressentait pas la peur, être sur un gratte-ciel ou une poutre de gymnastique ne faisait pas une grande différence.
 　Mais même cette sorcière serait restée sans voix devant un tel spectacle.
 　Même sans peur, le courage et l'inconscience sont deux notions radicalement différentes.
-　Pour ne rien arranger, la suite des évènements constituerait une potentielle source d'énervement dans le futur.
+　Pour ne rien arranger, ce qu'il fit ensuite allait la rendre sérieusement furieuse par la suite.
 *page42|
 「Je compte sur toi, l'œuf !」
 　Tout en s'accrochant à l'œuf, il cessa de le regarder.

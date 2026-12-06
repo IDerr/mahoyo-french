@@ -102,7 +102,7 @@ Les préparations vont me prendre un peu de temps, mais j'en finirai avant que c
 「Attends un peu.[r]
 　Tu dis que tu vas me laisser m'échapper, mais est-ce que c'est vraiment sensé, Aozaki ?」
 「...... Non. Je ne pense pas que tu pourras échapper à Alice une fois dehors. [l]
-Mais c'est ma dernière volonté. J'ai dit que je te protégerai, alors je dois le faire, quoi qu'il m'en coûte.」
+Mais c'est mon ultime acte de bravoure. J'ai dit que je te protégerai, alors je ferai tout ce qui est en mon pouvoir pour ça.」
 *page22|
 　Impressionné par sa trempe, il la vit sous un nouveau jour.
 　...... En d'autres termes :
@@ -155,7 +155,7 @@ Mais toi, non seulement tu es fatiguée, mais en plus tes blessures te font souf
 　Il a beau faire la même tête que d'habitude, je me demande s'il n'est pas en colère, pensa Aoko en fronçant les sourcils.
 *page34|
 「C'est vrai que vivre ce genre d'évènements, c'est une première pour moi.
-　Mais en montagne, c'est très fréquent d'être confronté au danger. Il m'est même arrivé de me faire poursuivre par un cerf.」
+　Mais en montagne, il n'est pas rare d'être confronté au danger. Il m'est même arrivé de me faire attaquer par un cerf.」
 「――――――」
 *page35|
 　Elle avait passé toute sa vie en ville, et même s'il parlait de “cerf”, elle ne se rendait pas bien compte, mais elle sentait une puissante détermination chez ce garçon.

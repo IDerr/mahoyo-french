@@ -30,14 +30,14 @@
 「Hein ?」
 　une forme gigantesque s'étira soudainement au-dessus de leur tête.
 *page6|
-　La langouste de dix-huit mètres de long, juchée sur le toit du restaurant de homards, était la fameuse paire de ciseaux.
+　Les pinces de l'écrevisse de dix-huit mètres de long, juchée sur le toit du restaurant de homards, étaient la fameuse paire de ciseaux.
 *page7|
 「............!」
 　Ces ciseaux étaient une véritable guillotine.
 　Le roi écarlate les attaqua à une vitesse effrayante dans le but de les couper en deux alors qu'ils passaient devant le restaurant.
 *page8|
 「Shizuki, demi-tour ! Par là, c'est pas possible !」
-　En passant devant le restaurant de homards, ils seraient arrivés directement à l'entrée du parc, mais ils durent faire un grand détour pour échapper à la langouste géante.
+　En passant devant le restaurant de homards, ils seraient arrivés directement à l'entrée du parc, mais ils durent faire un grand détour pour échapper à l'écrevisse géante.
 　Et sur le chemin qu'ils empruntaient à présent, les attendait un énorme groupe de monstres.
 *page9|
 「Oui, je les ai évités de justesse !」
@@ -58,7 +58,7 @@
 *page13|
 　La promenade ornée de lumières se retrouva envahie d'étincelles bleues.
 　Vue du ciel, la silhouette d'Aoko projetant un barrage de balles en tournoyant sur elle-même évoquait un magnifique feu d'artifice.
-　Les pantins de pain grillé, les hommes-pains, se retrouvaient impitoyablement réduits en cendres.
+　Les pantins de pain qu'on venait de sortir du four, les hommes-pains, se retrouvaient impitoyablement réduits en cendres.
 *page14|
 “On peut le faire―――On est ralentis par le nombre, mais si on continue comme ça, on devrait s'en sortir―――!”
 「Shizuki, ce côté ?!」

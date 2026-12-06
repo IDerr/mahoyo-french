@@ -42,7 +42,7 @@
 　Quoi que l'on fasse ou que l'on dise, il ne tombait jamais, mais à l'instant où on ne le regardait plus, il chutait et se brisait en mille morceaux.
 *page10|
 「On dit qu'il y avait un nombre si important de fragments que même l'armée du roi n'avait pu le reconstituer―――」
-　C'était une des théories de Humpty Dumpty chantée dans Mother Goose.
+　C'était un couplet de Humpty Dumpty chanté dans Mother Goose.
 　Si la cible de cet œuf était Sōjūrō, alors au moment même où il le lâcherait des yeux, il tomberait et exploserait......!
 *page11|
 「...... Enfin, je ne sais pas s'il explosera.」

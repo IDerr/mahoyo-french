@@ -24,7 +24,7 @@
 　Il fallait combiner des dizaines de circuits qui formaient un véritable puzzle, comme les changements d'une ligne ferroviaire.
 　Elle l'assembla le plus rapidement et le plus minutieusement possible.
 *page5|
-　Elle ne pourrait pas toucher Kuonji Alice avec un sort préparé à la hâte.
+　Elle ne pourrait pas toucher Kuonji Alice avec un sort sans incantation.
 　Elle avait pu mesurer avec ses balles de prana la force du rempart qui la protégeait.
 　Cette fois, elle allait l'attaquer avec une puissance cinq fois supérieure, avec un impact de vingt tonnes.
 　Alice était toujours protégée par l'épais brouillard et le rempart qui l'entouraient.

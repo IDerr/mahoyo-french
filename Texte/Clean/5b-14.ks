@@ -344,8 +344,8 @@ Toutes les couches à plein régime―――!」
 *page69|
 　La tête de mort remarqua que quelque chose avait changé.
 　Elle s'aperçut enfin que leurs taux de contrôle de l'espace étaient à présent similaires.
-　Mais elle rit avec orgueil.
-　Il était impossible qu'un “utilisateur de prana” supérieur à Flat Snark, le roi des réceptacles ayant vécu mille ans, apparaisse à cette époque―――!
+　Pouvait-on lui reprocher son excès de confiance ?
+　Comment imaginer qu'un “utilisateur de prana” supérieur à Flat Snark, le roi des réceptacles ayant vécu mille ans, puisse apparaître à cette époque―――!
 *page70|
 「Fu―――, uu......!」[r]
 　Elle tâcha de calmer sa respiration.

@@ -205,7 +205,7 @@
 　Tout en l'appelant, Aoko lui prit rapidement la main et sauta en arrière sans attendre sa réaction.
 *page43|
 　Comme s'ils étaient dotés d'une volonté propre, les couverts qui venaient de surgir soudainement du sol poursuivirent Aoko et Sōjūrō qui bondissaient en arrière.
-　Les lances défensives se déployèrent de façon concentrique et éloignèrent Aoko et Sōjūrō de la tour d'horloge.
+　Les lances défensives se déployèrent de façon radiale et éloignèrent Aoko et Sōjūrō de la tour d'horloge.
 *page44|
 「―――Hein, c'est tout ?」
 　Ils avaient reculé d'un peu moins de dix mètres.

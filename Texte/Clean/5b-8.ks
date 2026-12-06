@@ -28,7 +28,7 @@
 *page5|
 「Au revoir. J'ai réglé le compte à rebours sur vingt minutes.
 　...... Comme d'habitude, brise-toi proprement.」
-　De concert avec le souffle de la Mage, l'œuf investi par ces paroles cérémonieuses disparut.
+　De concert avec le souffle de la sorcière, l'œuf investi par ces paroles cérémonieuses disparut.
 *page6|
 　Subitement, une bourrasque souffla sur le parc d'attractions.
 　　　『Je suffisais pourtant amplement pour les tuer.』
