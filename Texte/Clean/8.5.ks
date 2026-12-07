@@ -144,7 +144,7 @@ La joie que l'on procure aux gens semble compenser la mauvaise conscience.」
 　“Si nous désirons trouver le bonheur, arrêtons de nous soucier de la gratitude ou de l'ingratitude et donnons, simplement pour le plaisir de donner.”
 *page36|
 「Ou encore :
-　les gens ayant des économies devraient les utiliser pour enrichir la société, au lieu de conserver cette fortune.」
+　les gens ayant des économies devraient les utiliser pour enrichir leur entreprise, au lieu de conserver cette fortune.」
 『J'la connais aussi. Mais t'es complètement à côté de la plaque, maintenant.』
 *page37|
 　Cela ne l'enchantait absolument pas, mais encore une fois, Aoko était du même avis.
@@ -317,12 +317,12 @@ Tant pis, je vais devoir agir dans l'ombre.」
 　Il était prêt à en essuyer les retombées, mais afin d'éviter au mieux les querelles, il avait choisi de ne pas rentrer chez lui.
 *page77|
 　S'il restait à la maison, on l'accuserait de tout et n'importe quoi.
-　Il avait pour habitude de gagner les défis qu'on lui lançait.
+　Il avait pour habitude de relever les défis qu'on lui lançait.
 　À chaque fois qu'il battait ses adversaires, leur haine envers lui ne faisait que s'accroître, et cela engendrait également des ennuis pour son père.
 　De plus, il n'y avait pas plus épuisant et dérisoire que de s'acharner dans une guerre de succession comme ses frères et sœurs.
 *page78|
 　Tsukiji Tobimaru était le cinquième fils de la famille Tsukiji, dont les membres étaient d'éminents propriétaires dans la ville de Misaki.
-　À cette époque, ils étaient connus comme grands propriétaires terriens, mais leur clan s'était enrichi principalement après la guerre. Avant cela, ce n'était qu'une petite famille noble au bord de la ruine.
+　Aujourd'hui, ils étaient connus en tant que grands propriétaires terriens, mais leur clan s'était enrichi essentiellement après la guerre. Avant cela, ce n'était qu'une petite famille noble au bord de la ruine.
 　Celui qui avait remis sur pied la famille Tsukiji était Tsukiji Kimikuni, qu'elle avait accueilli en son sein en tant que gendre―――patriarche de la famille Tsukiji actuelle, et grand-père de Tobimaru.
 *page79|
 　C'était cet homme, Kimikuni le bras d'acier, qui avait sauvé la famille Tsukiji alors qu'elle dépérissait, suite au déclin de son influence à cause de la guerre.
@@ -374,7 +374,7 @@ Tant pis, je vais devoir agir dans l'ombre.」
 *page92|
 　C'est ainsi que Tobimaru en vint à être ignoré par son propre père, Hitoyoshi.
 　Actuellement, ils ne vivaient pas ensemble.
-　Devant Kimikuni, Hitoyoshi conservait de bonnes relations avec son fils, mais cela ne durerait que jusqu'au décès du chef de famille, ou jusqu'à ce que celui-ci recommande Tobimaru à la succession.
+　Devant Kimikuni, Hitoyoshi affichait de bonnes relations avec son fils, mais cela ne durerait que jusqu'à ce que le chef de famille soit alité, ou jusqu'à ce que celui-ci recommande Tobimaru à la succession.
 　Après cela, ce serait la guerre.
 　En tout cas, ce serait tout sauf une histoire plaisante.
 *page93|
@@ -529,9 +529,9 @@ Heureusement, ce dernier se calma enfin.
 [chgfg storage=土桔01(全)|b3 zoom=50 time=300]Tobi. Toi aussi, tu aimes ça, non ?」
 *page128|
 「Ne me fourrez pas dans le même panier que vous ! Désolé, mais je préfère les femmes plus âgées.
-　Je dirais même que je ne suis pas du genre à baver sur des filles deux à trois fois plus jeunes que moi.」
+　Je dirais même que je ne suis pas du genre à baver sur des filles nées plus de deux cycles du zodiaque après moi.」
 「Évidemment. Dans ton cas, ce serait illégal.
-　Tu as 17 ans. Inutile de te préciser combien cela fait, divisé par deux.」
+　Tu as 17 ans. Mieux vaut ne même pas évoquer ce que signifierait un âge vingt-quatre ans plus jeune que toi.」
 *page129|
 　“Hm”, acquiesça le vieux Tokitsu.
 　Le discours impoli de Tobimaru ne lui avait fait ni chaud ni froid.
@@ -755,7 +755,7 @@ pendant que moi, je te prête assistance tout en me préoccupant de lui en tant 
 　ajouta distraitement le démon du High Kick.
 *page189|
 「J'ai pigé, je vais tout dire ! Je te dis que je vais parler !
-　C'est vrai, j'ai reçu de l'argent de façon imprévue ! J'ai postulé pour un nouveau travail, et quand je leur ai présenté Shizuki, on m'a donné un bonus !」
+　C'est vrai, j'ai effectivement reçu un petit extra ! J'ai déniché un nouveau petit boulot, et quand je leur ai présenté Shizuki, on m'a donné un bonus !」
 「―――Quoi ?」
 *page190|
 　Aoko avait pensé tirer les vers du nez de Kinomi s'il faisait le même travail que Shizuki.
@@ -792,7 +792,7 @@ pendant que moi, je te prête assistance tout en me préoccupant de lui en tant 
 Et puis, il n'y a pas beaucoup de jeunes de notre âge qui pensent qu'aider son prochain, c'est aussi s'aider soi-même.」
 「...... Je suis d'accord. C'est vrai que son caractère doit bien aller avec le tien.」
 *page198|
-「Hé ? Vous m'avez bien eu !
+「Hé ? Oh là là, vous me gênez !
 　Qu'est-ce qui vous prend ? Même moi, ça me ferait rougir. Vous venez de me complimenter, pas vrai ?」
 「Absolument pas.」
 「En aucune façon.」
@@ -869,7 +869,7 @@ Et puis, il n'y a pas beaucoup de jeunes de notre âge qui pensent qu'aider son 
 「Ce n'est qu'un employé, alors je ne pense pas qu'il sera condamné à une peine de prison. Cela dit, ce business est le gagne-pain de nos adversaires. Ça dépendra de la teneur du contrat que Sōjūrō a signé.」
 *page216|
 「Oui. C'est vrai. Dans le pire des cas, Sōjūrō a déjà adhéré à leur groupe.」
-　Soudain, Aoko prit un air réfléchi.
+　Sans qu'ils s'en rendent compte, Aoko avait pris une expression froide et implacable.
 　Tobimaru la côtoyait depuis plus d'un an en tant que membre du conseil étudiant.
 　Il n'avait besoin de personne pour savoir ce qu'elle pensait dans ces moments-là.
 *page217|
@@ -918,7 +918,7 @@ Comme ça risque de partir en bagarre, dis-leur de venir bien équipés !」
 *page228|
 「C'est évident, non ? Un assaut frontal !
 　Chercher un moyen légal est bien trop naïf ![r]
-　Ces escrocs se remplissent les poches en bernant des étudiants. Leur mettre une raclée suffira amplement ! Et puis, ils ne voient pas les choses en grand ! [chgfg storage=青子私服aジャケット02b(近)|n time=100][shock storage=青子私服aジャケット02b(近)|n vmax=10 count=2 time=200]D'où ça sort, ce nom “Authentique Lumière”, et pourquoi vous êtes venus dans cette ville humide pour vendre des couettes en duvet ?」
+　Ces escrocs se remplissent les poches en bernant des étudiants. Leur mettre une raclée suffira amplement ! Et puis, ils ne voient pas les choses en grand ! [chgfg storage=青子私服aジャケット02b(近)|n time=100][shock storage=青子私服aジャケット02b(近)|n vmax=10 count=2 time=200]D'où ça sort, ce nom “Authentique Lumière”, et pourquoi vous êtes venus vendre des couettes en duvet dans un bled ausi miteux ?」
 *page229|
 「Attends, calme-toi ! Où est passée ton approche pacifique ?! Seuls les flics ont le droit de réprimer les malfrats par la violence ! Allez, reviens là !」
 「Hé...![outfg storage=青子私服aジャケット06b(近)|d time=300 mx=-100]」
@@ -937,7 +937,7 @@ C'est vrai. Même si chaque victime négocie avec eux séparément, ça ne leur 
 　Et après ? On rompt les contrats puis on récupère l'argent escroqué ?」
 *page233|
 「...... Ça, c'est sûrement impossible.
-　Un contrat est absolu. Ça m'énerve, mais on ne peut pas s'opposer à ce qui a été couché sur papier. À présent, on ne peut que limiter le nombre de victimes. Annuler les prêts, mettre fin aux admissions, et―――」
+　Un contrat est absolu. Ça m'énerve, mais on ne peut pas s'opposer à ce qui a été couché sur papier. À présent, on ne peut que limiter le nombre de victimes. Annuler les prêts, annuler les admissions, et―――」
 「Et ?」
 *page234|
 「Récupérer autant d'argent que possible.
@@ -1012,7 +1012,7 @@ OK, je vais la contacter. Toi, appelle Mino, s'il te plaît.」
 　L'appareil ne pouvait émettre que de simples messages comme “demande communication”, mais cet équipement était décisif à une époque où l'on dépendait encore des cabines téléphoniques pour communiquer.
 　Aoko transmit le nom des nouvelles victimes à Tobimaru qui avait rappelé le salon de thé, et lui demanda de lui rapporter la situation actuelle.
 *page253|
-「Donc ils ont pu former l'association des victimes, hein ? Laisse la division à Aoyama. Au cas où, ça nous aiderait qu'il fabrique des cartes de visite pour contrecarrer l'adversaire.
+「Donc ils ont pu former l'association des victimes, hein ? Laisse la direction à Aoyama. Au cas où, ça nous aiderait qu'il fabrique des cartes de visite pour contrecarrer l'adversaire.
 　Pour le bureau, eh bien, il y a bien la fausse société qu'on a créée pour le festival culturel. Utilise ce numéro de téléphone. Je vais demander à M. Yamashiro d'attendre les appels.」
 *page254|
 　L'association des victimes comptait actuellement un peu plus de dix membres.
@@ -1353,7 +1353,7 @@ Je ne vis pas seulement par mes propres moyens, mais aussi grâce aux efforts in
 *page334|
 「Tu peux fuir si tu as une destination.
 　...... Ma foi, s'obstiner à chercher la victoire ou la réussite, ce n'est pas une mauvaise chose. Faut dire que la fortune et la renommée, ça a du bon.
-　Mais je crois bien que l'obligation de gagner sans cesse m'apparaît comme un obstacle. Je trouve ça suffocant. Et je n'ai pas la force d'aller de l'avant malgré les règles qui me retiennent comme Aozaki. Mieux vaut avoir une situation sociale normale.」
+　Mais je crois bien que l'obligation de gagner sans cesse m'apparaît comme un obstacle. Je trouve ça suffocant. Et je n'ai pas la force d'aller de l'avant malgré les règles qui me retiennent comme Aozaki. Mieux vaut voyager léger.」
 *page335|
 「? C'est mieux de vivre sans prétention ?」
 「Non, ce n'est pas une question de prétention ou de prudence. Moi, je voudrais une vie remplie d'aventures, ou... enfin...」
@@ -1408,7 +1408,7 @@ Je ne vis pas seulement par mes propres moyens, mais aussi grâce aux efforts in
 「...... Mais ça ne fera pas disparaître sa souffrance.」
 「Oublie les choses pour lesquelles tu es impuissant.
 　Maintenant, il y a un problème qu'elle peut résoudre, c'est déjà bien, non ?
-　Après, si elle te demande de lui rendre l'argent afin de l'utiliser pour la nature, les gens ou elle-même, alors c'est qu'elle aura gagné quelque chose dans cette histoire.
+　Après, si elle te demande de lui rendre l'argent afin de l'utiliser pour le monde, les gens ou elle-même, alors c'est qu'elle aura gagné quelque chose dans cette histoire.
 　Elle aura trouvé une raison d'être bien plus honorable que de rémunérer un faux petit-fils.」
 *page347|
 「Par contre,[r]

@@ -13,7 +13,7 @@ même si tel était son point de vue, chasser Sōjūrō sans raison serait aussi
 *page3|
 “...... Au lieu de lui dire de ne faire aucun bruit, j'aurais dû lui demander de me laisser seule―――”
 　Confrontée à ce dilemme, Alice s'était obstinée à rester dans le salon,
-　en pressentant que de toute façon, Sōjūrō finirait par faire du bruit et déguerpirait dans la chambre au grenier.
+　en pressentant que de toute façon, Sōjūrō finirait par céder le premier et se retirer dans la chambre au grenier.
 *page4|
 　Résultat, ses attentes se révélèrent largement erronées.
 　En effet, il n'avait pas quitté le salon,
@@ -44,7 +44,7 @@ même si tel était son point de vue, chasser Sōjūrō sans raison serait aussi
 *page11|
 「Qu'est-ce... que c'est... que ça ?」
 　fit timidement Alice.
-「Hm ? Ce que c'est ? J'ai essayé de cuisiner un yaki udon.」
+「Hm ? C'est du yaki udon, avec un truc que j'ai rajouté dessus pour essayer.」
 　Si Aoko avait été là, cette remarque lui aurait valu un coup de poing.
 *page12|
 　Sōjūrō posa l'une après l'autre les grandes assiettes sur la table sans la moindre gêne.
@@ -67,7 +67,7 @@ même si tel était son point de vue, chasser Sōjūrō sans raison serait aussi
 　Il avait apporté une fourchette pour Alice.
 *page16|
 「........................」
-　Elle s'en saisit et enroula autour les nouilles à moitié ensevelies sous la garniture.
+　Elle s'en saisit et piqua du bout de sa fourchette les nouilles à moitié ensevelies sous la garniture.
 　Sōjūrō, qui n'avait pas l'air d'avoir remarqué l'attitude hésitante d'Alice donnant l'impression de goûter un poison, commença de manger selon les bonnes manières.
 *page17|
 「........................」
@@ -122,7 +122,7 @@ Bien qu'elle ait déjà accompli l'acte en question de nombreuses fois.」
 　Sur ce point-là, elle n'est pas normale. Elle compense facilement l'acte par la raison, et l'expérience par la connaissance.
 　...... Oui. Si l'envie lui en prend, Aoko peut porter atteinte à la vie de n'importe qui sans hésitation. Pour le dire à ta façon.」
 *page29|
-　Après s'être étendue sur le sujet, Alice remua les nouilles avec sa fourchette.
+　Là-dessus, Alice se remit à remuer les nouilles avec sa fourchette.
 　...... Sōjūrō rumina les paroles d'Alice tout en se demandant si ce qu'elle faisait l'amusait bien.
 *page30|
 　Une raison qui lui permettait d'outrepasser sa propre morale,

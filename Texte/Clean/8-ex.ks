@@ -6,7 +6,7 @@
 「Merci.[r]
 　J'ai bientôt fini mon travail. Assieds-toi donc là pendant ce temps.」
 　Aoko était installée sur la longue table, entourée d'un tas de manuels, et faisait courir son stylo-bille à un rythme soutenu.
-　Il ne s'agissait pas de cahiers scolaires, mais de livrets soigneusement rédigés.
+　Il ne s'agissait pas de cahiers scolaires, mais de feuilles de rapport au papier de qualité.
 *page2|
 「Qu'est-ce que tu fais, Aozaki ? Des devoirs ? Ou alors, des leçons supplémentaires ?
 　En tout cas, je te trouve bien studieuse. Les vacances de Noël viennent pourtant à peine de commencer. C'est vrai que tu dois être ici pour le nettoyage spécial, mais tout de même.」
@@ -30,7 +30,7 @@ Il espère passer sa thèse en se contentant de copier un manuscrit soumis il y 
 *page7|
 「Mais tu penses vraiment que ça suffira ? Tu le copies, très bien, mais le sujet n'est pas un peu trop vieux pour qu'il soit accepté ?」
 「Eh bien, les bons produits gardent toujours leurs qualités, et puis, il m'a dit :
-　“J'ai enlevé les parties qui étaient trop vieilles d'un point de vue technique, alors recopie le texte et change seulement les chiffres.”」
+　“J'ai repéré les parties qui sont trop vieilles d'un point de vue technique, alors prends un manuel comme référence et change juste les chiffres.”」
 *page8|
 「C'est quoi cette histoire ? Il est idiot ou quoi ? S'il l'a si bien compris, il aurait pu le faire lui-même. Et donc ? Depuis quand tu es dessus ?」
 「Depuis ce matin. Le salaire à la mi-journée n'est pas si mauvais.[r]
@@ -131,11 +131,11 @@ Mais bon, je tiens le pari. Je vais le noter dans l'historique du conseil étudi
 　murmura la victime A en éternuant faiblement.
 *page32|
 「Quoi ? Tu as attrapé froid, Shizuki ?
-　On dirait qu'on ne peut pas faire de base-ball dans un endroit pareil ! Allons plutôt en ville !」
+　Allez, ça rime à rien de jouer au base-ball dans un endroit pareil ! Allons plutôt en ville !」
 *page33|
 　Base-ball à 5, 4e match.
 　Une heure s'était écoulée depuis l'élaboration de quelques règles un peu spéciales. Il avait été décidé que les batteurs étaient éliminés si la balle qu'ils renvoyaient était attrapée dans le terrain, et on offrirait les conserves de haricots rouges restantes au premier qui réaliserait un home run. Les badauds s'étaient rassemblés et un mini-championnat avait débuté.
-　Kinomi Hōsuke, qui s'engourdissait à cause du retard que prenait leur match, commençait à s'ennuyer sérieusement.
+　Kinomi Hōsuke, qui perdait patience parce que leur match n'allait pas commencer avant un bon moment, commençait déjà à s'ennuyer.
 *page34|
 「Eh ben, tu es un sacré guignol. C'est pourtant toi qui as proposé de jouer au base-ball puisqu'on n'a pas d'argent.」
 「Ouais. Mais là, c'est à cause d'autre chose.
@@ -144,7 +144,7 @@ Mais bon, je tiens le pari. Je vais le noter dans l'historique du conseil étudi
 「Rassure-toi. Eux non plus ne s'entendent pas trop avec toi.
 　Tiens, c'est une bonne occasion : si tu ne peux pas les blairer, tu n'as qu'à régler ça avec eux pendant le match. Moi aussi, je vais être sérieux.」
 *page36|
-　Tobimaru fustigea Kinomi tout en se dirigeant vers un mur et en saisissant la balle.
+　Tobimaru sermonna Kinomi tout en lançant la balle contre un mur pour s'entraîner.
 　Peut-être était-il énervé d'avoir eu un home run un instant auparavant, car il se montrait plus autoritaire que d'habitude.
 　Au passage, lui aussi faisait partie de la classe A, et il occupait le poste de capitaine de leur équipe.
 *page37|
@@ -161,7 +161,7 @@ Par exemple, son côté stupide, ou quand il fait des classements de la meilleur
 「Désolé, mais grâce à toi, je me suis même trouvé une petite amie ! Elle a pour phrase fétiche : “C'est toujours mieux que Kinomi” !」
 *page40|
 「Gaah ! Vous me les brisez ![r]
-　Ne me parlez pas de votre vie d'étudiant merdique !」
+　Passez pas toute votre vie d'étudiant à faire les gamins !」
 　Kinomi fit tournoyer sa batte et poursuivit les garçons de la classe A, tandis que ces derniers le remerciaient gaiement tout en restant à bonne distance.
 　Heureusement, l'une des principales qualités de Kinomi Hōsuke lui permettait de rester en bons termes avec ses camarades, même s'il se faisait insulter.
 *page41|
@@ -277,7 +277,7 @@ Ou plutôt qui se grattait la tête.[r]
 「??」
 *page69|
 【[ruby char="Draguer" text="Nanpa"]】
-　① Parti à l'opinion minoritaire. 「Membre du parlement」[r]
+　① Parti à l'opinion modérée. 「Membre du parlement」[r]
 　② Spécialisé dans l'érotisme littéraire. 「Érotisme d'Edo」[r]
 　③ En charge des histoires d'amour dans la rubrique sociale ou la littérature. 「Journaliste」[r]
 　④ Les gens qui ont des tendances douteuses.[r]
@@ -304,7 +304,7 @@ Ou plutôt qui se grattait la tête.[r]
 *page74|
 　Sōjūrō écarta ses bras au maximum et fit un geste étrange.
 *page75|
-　Une heure plus tard, au supermarché devant la gare.
+　Une heure plus tard, au grand magasin devant la gare.
 　Même après avoir su ce que Sōjūrō voulait, Tobimaru était resté perplexe.
 「―――Mais enfin, pourquoi acheter ça ?」
 *page76|

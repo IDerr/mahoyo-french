@@ -4,7 +4,7 @@
 　Quand ils se séparèrent, Kinomi et les autres proposèrent à Sōjūrō d'aller s'amuser, mais il déclina poliment en expliquant qu'il travaillait ce soir-là.
 *page1|
 　Il lui restait environ deux heures avant son service du soir.
-　Il ne pouvait s'offrir le luxe de s'amuser, mais c'était amplement suffisant pour trouver un moyen de passer le temps.
+　Ce n'était ni assez long pour aller s'amuser, ni assez court pour se permettre de passer le temps sans rien faire.
 　L'idée de se détendre au parc lui avait traversé l'esprit, mais comme ça l'obligerait à braver le froid de l'hiver urbain, il la rejeta.
 *page2|
 　Au passage, Aoko lui avait remis les fameuses pastilles dès le matin.
@@ -17,7 +17,7 @@
 　Le vieux quartier de Misaki était un quartier résidentiel tranquille, typique de la ville de Misaki.
 　En revanche, celui de Shiroinuzuka se distinguait singulièrement de ses semblables.
 　Il se tenait sur la seule et unique pente menant à la forêt.
-　L'immense colline s'élevant au-dessus du quartier exerçait, sans exagération, une pression sur le quotidien des gens.
+　L'immense colline s'élevant au-dessus du quartier exerçait silencieusement une pression sur le quotidien des gens.
 *page5|
 　Même à l'époque actuelle où la technologie progressait à grands pas, le culte de la nature restait enraciné dans le cœur des habitants.
 　Cette demeure aurait également pu devenir un lieu de tourisme réputé pour ses forces miraculeuses si elle avait été un temple shintô, et non pas un manoir hanté.
@@ -177,7 +177,7 @@ Il a profité de notre négligence pour s'emparer d'un de ses véritables object
 　La surface du miroir ondula alors comme de l'eau.
 *page45|
 　C'était un dieu protecteur de Misaki autre que la Barrière des Aozaki.
-　Pour être plus exact, il s'agissait d'un “monstre de contes de fées” protégeant uniquement Kuonji Alice, et non pas la ville. Il était telle une lettre de défi créant un brouillard épais, et attirant les visiteurs dans un jeu de plateau.
+　Pour être plus exact, il s'agissait d'un “monstre de contes de fées” protégeant uniquement Kuonji Alice, et non pas la ville. Il était telle une lettre d'invitation, créant un brouillard épais et attirant les visiteurs dans un jeu de plateau.
 　Sa maîtresse l'appelait seulement “le miroir”,
 　tandis que son amie le nommait “le Miroir de la sieste”.
 　C'était une Magie que seule maîtrisait Kuonji Alice.
