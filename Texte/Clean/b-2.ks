@@ -28,7 +28,7 @@
 「...... C'est le familier d'Aoko. Mais ils n'ont pas encore passé de contrat.」
 「Un familier ? Alice !」
 　Alice lança un regard de braise à Sōjūrō qui était sur le point de protester.
-　“Ne dis rien”, insinuait-il.
+　“Ne dis rien”, insinuait-elle.
 *page6|
 「Vraiment ? Nous n'avons reçu aucune information là-dessus. Cela dit, je fermerai les yeux sur le retard à ce sujet.
 　Après tout, vous livriez bataille contre un Mage venu de l'extérieur. J'imagine que le repousser passait avant toute autre chose.」

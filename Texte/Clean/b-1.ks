@@ -5,7 +5,7 @@
 *page1|
 「...... Il est arrivé quelque chose à Aoko, n'est-ce pas ?」
 　Alice ne réfléchit qu'un instant―――
-　avant d'agripper avec vigueur la main du garçon cavalier.
+　avant de saisir, comme pour dissiper sa tension, la main du garçon.
 「Shizuki, viens avec moi.」
 *page2|
 「Attends. Avec toi ? Où ça ?」
@@ -68,7 +68,7 @@ Si Aoko est encore en vie, ne laissez pas son cœur s'arrêter.」
 　Alice se retourna en entendant son nom.
 　Le regard qu'elle lui lança était clairement accusateur.
 *page17|
-「Allons-y, monte sur le porte-bagages arrière. Par contre, comme il n'y a pas de selle, ça risque de faire mal. Si c'est pénible, dis-le-moi, je m'arrêterai.」
+「Allons-y, monte sur le porte-bagages arrière. Par contre, comme il n'y a pas de coussin, ça risque d'être douloureux. Si tu as trop mal, dis-le-moi, je m'arrêterai.」
 「...... Ça me convient. Du moins, si ça ne te gêne pas, toi.」
 　...... Je le savais ! Elle est du genre à être rancunière pour des petites choses qui l'ont mise en colère, constata Sōjūrō en bon apprenti.
 *page18|
