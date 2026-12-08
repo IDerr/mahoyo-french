@@ -94,7 +94,7 @@ Même les dauphins n'ont aucune excuse.」
 　C'était un monde fait d'ombres et d'azur. Seuls les bassins y étaient éclairés.
 　Les deux sorcières poursuivaient leur marche tout en contemplant la mer artificielle de l'autre côté de la vitre.
 *page21|
-　Le voyage faisait escale sur 100 colonies.
+　Un voyage à travers une centaine de mondes différents.
 　Chaque bassin avait une température et un environnement différents.
 　Ils semblaient tous similaires, mais ne partageaient pas le même temps.
 　Au fond de l'eau, on perdait tout repère à cause de la réfraction de la lumière, et même la conversation des deux filles s'en retrouvait décousue.

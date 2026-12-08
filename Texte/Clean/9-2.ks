@@ -39,7 +39,7 @@
 「Ça ne te regarde pas.
 　Il me semblait t'avoir déjà dit que tu n'avais pas le droit d'interférer dans nos affaires, non ?」
 　Ses paroles étaient stoïques, mais également acerbes.
-　Son côté taciturne n'avait rien de nouveau, mais aujourd'hui, elle était 60 % plus énervée que d'habitude.
+　Sa mauvaise humeur n'avait rien d'inhabituel, mais aujourd'hui, elle était 60 % plus énervée que d'habitude.
 *page10|
 「Bien sûr, je suis au courant. Au fait, vous n'avez pas encore mangé, pas vrai ?」
 　Sōjūrō ne prêta pas attention à sa mauvaise humeur et poursuivit. [l]
@@ -93,7 +93,7 @@ Si la contrariété d'Aoko avait augmenté de 60 %, alors la nonchalance du jeun
 　Sōjūrō n'agissait pas pour lui-même, mais pour décrisper la relation entre Aoko et Alice, tendue ces derniers temps.
 　Ce n'était qu'un malentendu injustifié de sa part, et franchement, elle trouvait qu'il se mêlait de ce qui ne le regardait pas.
 　...... Cependant,
-　elle regrettait qu'il ait eu à se montrer attentionné, et plus que tout, que son manque d'expérience ait provoqué son inquiétude.
+　elle lui était reconnaissante de son attention et, surtout, regrettait que son propre manque de maturité ait déclenché de telles inquiétudes chez lui.
 *page23|
 「――――――」
 　Aoko jeta un coup d'œil à Alice assise en face d'elle.

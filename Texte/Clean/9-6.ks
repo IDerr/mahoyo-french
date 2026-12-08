@@ -36,7 +36,7 @@ Je te jure, cette petite n'a jamais été sujette à l'hésitation.」
 「Quoi ?」[r]
 　Le regard de Tōko était posé sur le cou de Sōjūrō...... sur le collier qu'Aoko lui avait offert.
 *page9|
-「C'est une nouvelle sorte de chaîne ? Mais d'après ce que je peux voir, c'est...」
+「C'est un nouveau genre de collier ras du cou ? Mais d'après ce que je peux voir, c'est...」
 　hésita la belle femme à lunettes sur un ton évasif.
 　Il faudrait attendre encore dix ans et la montée en puissance du Visual Kei pour que les garçons de son âge commencent à porter ce genre d'accessoire, mais laissons cela de côté.
 *page10|

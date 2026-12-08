@@ -130,7 +130,7 @@ Sa colonne vertébrale étant brisée juste au-dessus des reins, Alice ne pouvai
 *page30|
 「Ça te ressemble bien.」
 　Elle pouffa en silence de façon à ce qu'il ne le remarque pas.
-　Quand Alice releva le visage, quelque chose de doux toucha sa joue.
+　Quand Alice appuya son visage contre lui, quelque chose de doux toucha sa joue.
 　C'était le collier d'Aoko qu'il portait au cou.
 *page31|
 「Quand on sera arrivés au manoir, change-toi. Essuie aussi le sang sur ton ventre, et quand tu te sentiras mieux, parlons dans le salon.

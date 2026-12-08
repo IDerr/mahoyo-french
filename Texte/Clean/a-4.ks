@@ -60,7 +60,7 @@
 「Des Runes―――」
 「Oui. J'ai mis la journée à les graver dans le parc.
 　Le chemin de ce parc est fait de pavés. Ça m'a pris un temps fou, mais ce n'était pas très difficile.
-　Ça va jusqu'à la forêt à côté, ce qui nous donne un ring d'environ 400 m².
+　Ça va jusqu'à la forêt à côté, ce qui nous donne une toile d'environ 400 m².
 　Intéressant, non ?
 　En ce moment, nous nous tenons sur plus de trois cent mille Runes.」
 *page13|
@@ -296,7 +296,7 @@ En effet, vaincre l'ennemi avant d'attirer son attention constituait le B.A.BA d
 *page63|
 　Comme mentionné auparavant, il existe deux contre-mesures face aux Yeux Mystiques.
 　La première consiste à se cacher et à éviter d'entrer dans le champ de vision du Mage.
-　La seconde coule de source, mais elle est simple et absolue.
+　Il s'agit de la méthode classique, mais il en existe une seconde, simple et absolue.
 　On ne peut même plus parler de contre-mesure, puisque c'est un fait contre lequel on ne peut rien faire.
 　La Magie connue sous le nom d'Œil Mystique consiste à lancer une malédiction sur l'objet que l'œil a pris pour cible.
 　Cependant, si l'objet en question était trop grand pour entrer entièrement dans le champ de vision, que se passerait-il ?

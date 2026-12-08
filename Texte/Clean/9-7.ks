@@ -188,7 +188,7 @@ Mais ça n'a que des limites, c'est bien ça ?」
 　Maintenant que tu connais la relation entre la Vraie Magie et la Magie, je peux enfin aborder mon histoire.」
 *page48|
 「Je t'ai déjà dit que les membres de la famille Aozaki sont Mages de génération en génération, pas vrai ?
-　Historiquement parlant, on est peu connus, mais on a de la chance et du talent.
+　Historiquement parlant, notre lignée est récente, mais on a de la chance et du talent.
 　Bien sûr, puisque les Aozaki ont malgré tout atteint la Vraie Magie.」
 *page49|
 「―――Attends un peu. Alors tu es, euh...」

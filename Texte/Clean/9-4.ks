@@ -117,7 +117,7 @@ Moi qui pensais qu'elles ne cohabitaient que pour la forme, on dirait que ça se
 「Qu'y a-t-il ? Le salon est par là, non ?」
 　La femme fit comme si elle était chez elle et disparut sans hésitation aucune dans le couloir menant au salon.
 *page30|
-「C'est peut-être une amie d'Aozaki ou Alice......?」
+「C'est peut-être une amie d'Aozaki ou Alice d'une classe supérieure......?」
 　murmura Sōjūrō avant de la suivre.
 *page31|
 　Lorsqu'il pénétra dans le salon, la femme faisait le tour de la pièce d'un air admiratif,
@@ -192,7 +192,7 @@ Je viens rendre visite à Aoko, et voilà que le garçon que j'ai déjà croisé
 「――――――Ah.」
 *page49|
 　Sa mémoire lui revint complètement quand il vit la femme glousser.
-　La dernière fois, elle portait des lunettes de soleil, mais il n'y avait aucun doute.
+　La dernière fois, il ne l'avait vue qu'un instant, mais il n'y avait aucun doute.
 　Il s'agissait bien de la femme à la longue cigarette qui raflait le jackpot au pachinko......!
 *page50|
 「Ce jour-là, j'ai été profondément déconcertée.

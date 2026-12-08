@@ -121,6 +121,6 @@
 　Dans le hall, il ne restait plus que la carte abandonnée.
 　La carte était ouverte sur le plan de la ville de Misaki.
 　L'itinéraire entre le manoir et le parc forestier était long d'une quinzaine de kilomètres.
-　Or, à vol d'oiseau, la distance était trois fois plus courte. Le réseau routier de la ville n'était vraiment pas pertinent.
+　Or, à vol d'oiseau, la distance était trois fois plus courte. Le réseau routier de la ville n'était vraiment pas pratique.
 　Pour la première fois, Sōjūrō voulut maudire le fait qu'en ville, une distance d'à peine dix centimètres sur un bout de papier pouvait prendre des proportions énormes.
 *page26|

@@ -4,7 +4,7 @@
 　Comme consciente de sa propre valeur, la première neige de cette année se montra en ce jour d'anniversaire que tout le monde fêtait.
 　L'avenue était probablement recouverte d'un manteau blanc et frisquet, mais il devait également y régner une effervescence joyeuse.
 *page2|
-　Des illuminations en forme de cerf décoraient les rues,
+　Des illuminations en forme de renne décoraient les rues,
 　et les enfants dansaient sur le refrain de “Vive le vent d'hiver”.
 　Un sourire satisfait flottait sur les lèvres des gens marchant sur le chemin pavé.
 *page3|

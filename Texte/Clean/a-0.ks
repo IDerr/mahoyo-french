@@ -136,7 +136,7 @@
 　répondit Aoko d'un air ennuyé au murmure de Sōjūrō.
 　Elle avait peut-être raison, mais Sōjūrō avait une ou deux objections à émettre.
 *page31|
-「Cela dit, normalement, même s'il se faisait mener en bateau, un chien de garde n'aurait jamais à payer son repas, et encore moins son loyer.」
+「Cela dit, normalement, un chien de garde n'aurait jamais besoin de payer son repas, et encore moins son loyer.」
 「Tu as dit quelque chose ?」
 「Non. Je me lamentais juste sur ma défaite comme un chien.」
 　Sōjūrō leva les mains en signe de capitulation.
