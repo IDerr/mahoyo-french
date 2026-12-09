@@ -17,7 +17,7 @@
 「C'est avec ces sorts simplistes que tu te prends pour un maître, espèce de brute―――[wait canskip=0 time=400][r]
 　Tu as beau mûrir, tu ne restes bonne qu'à détruire. C'est aberrant !」
 *page5|
-　Tandis que les injures pleuvaient, le toit s'ouvrit sous la pression des Runes.
+　Tandis que les injures pleuvaient, le plafond s'ouvrit sous la pression des Runes.
 　Une sorte d'atmosphère gélatineuse se dressa dans le couloir, formant un mur invisible.
 　Aoko cessa de courir et mut sa jambe droite.
 　Telle une véritable force de la nature, [l]

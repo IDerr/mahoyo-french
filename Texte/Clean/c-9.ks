@@ -70,7 +70,7 @@
 「La plaie de ta jambe semble s'être refermée.
 　Si ça se trouve, tu peux déjà te lever.」
 　“Évidemment”, déclara Aoko d'un regard débordant de volonté.
-　Impressionné par sa vaillance, Sōjūrō tendit la main droite.
+　Sidéré par son obstination, Sōjūrō tendit la main droite.
 *page17|
 　Bien que son coude soit brisé, pour Aoko, cette main paraissait plus robuste que toute autre chose.
 　De toute évidence, il n'y avait aucun espoir de rémission. Il ne s'en remettrait probablement jamais complètement.
@@ -120,7 +120,7 @@ quelle sorte de sentiments devait-elle cracher à la figure du responsable ?
 Pas de respiration.
 　Constatant ainsi qu'il était vraiment mort, Aoko concentra ses forces dans ses bras et se releva.
 *page26|
-「C'était un coup bas, ça.」
+「C'était ignoble, venant de toi.」
 　Aoko s'adressa d'une voix sèche à sa grande sœur au loin.
 「Mais c'était la bonne décision. Maintenant, notre duel est à refaire.」
 *page27|

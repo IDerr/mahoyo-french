@@ -100,7 +100,7 @@ Avancer à couvert n'aurait aucun sens, et surtout, à quoi bon s'infiltrer dans
 *page24|
 　Les deux jeunes filles cachaient encore quelques autres atouts dans leur manche, mais elles n'étaient que des Mages, et par conséquent, rien de ce qu'elles entreprendraient ne serait efficace face au loup-garou.
 　Elles avaient donc décidé de l'ignorer pour se concentrer uniquement sur Tōko.
-　C'était une stratégie relativement simple à mettre en œuvre, mais elles n'avaient pas vraiment le choix.
+　Cette stratégie reposait un peu trop sur la chance, mais elles n'avaient pas vraiment le choix.
 *page25|
 　...... Pourtant, la situation ne correspondait pas à leur prévision.
 　Avec l'avantage qu'elle possédait, Tōko rechignait à faire usage du loup-garou.
@@ -162,7 +162,7 @@ Tout ceci ne m'importe plus vraiment. Je les désire, mais si j'atteins la Sourc
 　Ceux de Tōko étaient spécialisés dans une malédiction incapacitante et ne possédaient pas la propriété de “logos”, aussi appelée Vérité, qui décelait toute anomalie.
 　Ainsi, on pouvait facilement triompher d'une Magie dont le mécanisme était connu.
 *page37|
-“Sa façon de courir reste toujours aussi maladroite, cela dit.”
+“Sa manie de vouloir combattre à coups de pied n'a pas changé, cela dit”
 　Quatre secondes s'étaient déjà écoulées. L'assaillante invisible avait réduit la distance à dix mètres seulement et accélérait encore.
 　Elle semblait vouloir engager un combat au corps à corps, jugeant probablement qu'elle ne pouvait pas rivaliser en termes de joute magique.
 　L'autre jeune fille, Kuonji Alice, n'avait pas bougé d'un pouce.

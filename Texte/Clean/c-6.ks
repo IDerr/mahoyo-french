@@ -13,7 +13,7 @@
 *page2|
 “...... Je dois... me souvenir......”
 　Il fouilla désespérément dans sa mémoire.
-　Il se rappelait plus ou moins la scène jusqu'au moment où il avait abattu ses griffes.
+　Il se rappelait plus ou moins la scène jusqu'au moment où il avait levé ses griffes.
 　Le point crucial se situait après cet instant.
 　Comment un piètre humain avait-il pu avoir raison de lui, alors qu'il pouvait résister à un tir de canon en fonction de sa forme ?
 *page3|
@@ -27,12 +27,12 @@ avant de se demander comment, il lui fallait comprendre ce que l'adversaire avai
 　En admettant que ce soit vraiment ce qui s'était passé, le cœur d'un loup-garou n'était pas faible au point de s'arrêter pour si peu.
 *page5|
 　Il avait beau retourner la question, il ne trouvait aucune réponse satisfaisante.
-　Sans compter qu'il n'avait jamais eu l'occasion de se retrouver face à un vrai dilemme et qu'il ne connaissait rien aux techniques que maîtrisaient les humains. La réponse n'était pas à sa portée.
+　Sans compter qu'il n'avait jamais vécu de situation vraiment désespérée et qu'il ne connaissait rien aux techniques que les humains avaient perfectionnées. La réponse n'était pas à sa portée.
 *page6|
 　Ainsi, une seule chose lui était parfaitement claire : le fait qu'il soit étendu au sol.
 　Il se remémora les détails progressivement.
 　―――Sa poitrine avait d'abord reçu un choc critique, suite à quoi il avait perdu conscience pendant un bref instant.
-　Ensuite, son dos avait été parcouru par une nouvelle onde de choc quand son adversaire était passé derrière lui durant sa chute.
+　Ensuite, alors qu'il s'effondrait sur son adversaire comme pour l'écraser, une nouvelle onde de choc lui avait parcouru le dos.
 　De toute évidence, ce dernier coup avait détruit son cœur.
 *page7|
 “...... C'est une blague. Moi ? Perdre comme ça ?”
@@ -87,7 +87,7 @@ Cette douleur, cette situation, tout n'est que mensonge. [l]
 *page16|
 　Cette contradiction s'éternisait dans son cœur.
 　Ce sentiment inconnu, la peur, lui infligeait une douleur fantôme.
-　C'était comme si une punaise minuscule le harcelait en grattant les murailles de son esprit.
+　C'était comme si une minuscule punaise s'approchait lentement de son cœur en faisant de petits bruits de crépitement.
 　Ce furent le premier doute et la première réalité auxquels il dut faire face.
 　Le monde regorge de contradictions inconcevables―――
 　et “d'absurdités” que l'on préférerait ignorer.

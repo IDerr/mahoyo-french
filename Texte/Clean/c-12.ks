@@ -133,7 +133,7 @@ Tu sais Alice, je croyais être incapable de trouver ce genre de chose.
 　Elle se souvint des dires d'Aoko : il suffisait d'un petit résumé pour que Sōjūrō ne pose plus de questions, même s'il ne comprenait pas tout.
 *page27|
 「Comme il n'y avait aucun moyen de te ressusciter, Aoko a tenté de te soustraire à la mort elle-même, plutôt que d'essayer en vain de te rendre la vie.
-　Elle n'en est peut-être pas encore capable, à moins qu'elle n'ait encore tiré parti des circonstances,
+　Elle n'en est peut-être pas encore capable, à moins qu'elle ait encore flanché au dernier moment,
 　mais en tout cas, elle a évité le recours à une manœuvre de grande envergure pour se cantonner au minimum―――elle s'est limitée à un échange entre elle et toi.」
 *page28|
 「Cela revient à dire que tu as fait un bond de cinq minutes dans le temps.
