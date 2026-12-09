@@ -132,7 +132,7 @@ le fait que cette société était à l'arrêt.
 　dit-elle doucement.
 　Non pas parce qu'elle ne connaissait pas la réponse, mais parce qu'elle n'avait pas le droit de la dire.
 　C'était la meilleure réplique que pouvait formuler Aoko, elle qui avait le mensonge en horreur.
-　Le jeune homme serra la mâchoire jusqu'à en saigner.
+　Le jeune homme serra fort les dents.
 　Il savait pertinemment que ces paroles regorgeaient de gentillesse.
 *page30|
 「Oui, j'imagine. [wait canskip=0 time=1000]Je suis heureux que de tous les moments possibles, tu aies choisi cet instant pour te montrer gentille pour la première fois avec moi.」
@@ -152,7 +152,7 @@ le fait que cette société était à l'arrêt.
 　Si elle avait abordé un autre sujet, de moindre importance, elle n'aurait pas sombré dans cette humeur mélancolique.
 *page34|
 　Encore quelques pas et ils seraient arrivés au bout du chemin.
-　Le bâtiment encerclé par la lisière des arbres donnait l'impression d'une auberge en plein hiver.
+　Le bâtiment, entouré d'une clôture en bois, donnait l'image d'une auberge en plein hiver.
 　La lumière qui filtrait à travers les fenêtres contrastait avec l'état d'esprit de la jeune fille et faisait penser à une tablée animée.
 *page35|
 「Désolée de t'avoir rappelé des choses désagréables.」

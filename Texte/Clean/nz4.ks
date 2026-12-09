@@ -121,7 +121,7 @@ Je t'envie. Avec les droits d'auteur, tu dois être riche, Robin.
 　Ils ne méritent pas vraiment qu'on en parle.
 *page36|
 　Dites, dites.[r]
-　C'est quoi ce Ploy-œil ?[r]
+　C'est quoi ce troisième Ploy ?[r]
 　Un bonbon en forme... d'œil ?
 *page37|
 　C'est un globe oculaire.

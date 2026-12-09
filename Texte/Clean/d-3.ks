@@ -62,7 +62,7 @@ Selon lui, la voie menant à Dieu pouvait être supprimée maintenant que la Vra
 *page14|
 「Honnêtement, à ce niveau, elle a un grain. [l]
 Les génies comme elle ont quelque chose d'inhumain. Ils se démènent pour créer des choses et ils s'en désintéressent aussitôt terminé.」
-　Son timbre de voix aurait pu passer pour de la stupéfaction ou de la gratitude.
+　Son timbre de voix aurait aussi bien pu passer pour de l'exaspération que pour de l'estime.
 *page15|
 「Et pourtant, elle sait prendre soin des autres.
 　Elle ne pense pas au futur, mais tout son intérêt se porte sur les choses présentes.」
