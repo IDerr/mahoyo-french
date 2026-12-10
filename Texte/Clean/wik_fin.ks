@@ -25,7 +25,7 @@
 *page6|
 「Ah.」
 　Pas étonnant de la part d'un cerveau bourré au sucre. J'aurais encore préféré mourir.
-　D'ailleurs, c'est parce que je ne peux pas passer à l'offensive si facilement que je suis tombée sous ton emprise.
+　D'ailleurs, c'est parce que je n'arrive pas à me débarrasser de mon complexe que je suis tombée sous ton emprise.
 *page7|
 “C'est vrai~”
 　Un son énergique retentit comme pour m'encourager.

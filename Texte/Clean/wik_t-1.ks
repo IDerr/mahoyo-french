@@ -100,7 +100,7 @@
 　Je me décidai et ouvris la porte.
 *page22|
 　Dans la cave exiguë gisait un cadavre couché sur le ventre.
-　Ses longs cheveux foncés, qui laissaient une impression différente de ceux des Japonais, appartenaient sans aucun doute à Aozaki.
+　Ses longs cheveux de couleur vive, plutôt atypiques au Japon, appartenaient sans aucun doute à Aozaki.
 　Elle ne respirait plus du tout.
 　Allongée, elle avait écrit des caractères sur le sol avec sa main gauche.
 　Un dernier message en lettres de sang.

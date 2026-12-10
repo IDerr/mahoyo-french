@@ -30,7 +30,7 @@
 *page7|
 「Attends un peu ! Tsukiji, tu es vraiment d'accord avec ça ?!」
 「Non, mais c'est la règle de la majorité, j'ai pas le choix. Le plus gros défaut de la démocratie, c'est qu'elle met de côté les problèmes, sans les résoudre.
-　Enfin bref, cette décision est irrévocable. S'il t'arrive quelque chose, appelle à l'aide. Comme je suis aussi au premier étage, je pourrai te rejoindre rapidement.」
+　Enfin bon, ça reste l'option la plus sûre. S'il t'arrive quelque chose, appelle à l'aide. Comme je suis aussi au premier étage, je pourrai te rejoindre rapidement.」
 *page8|
 「Aaah, si j'avais su, je n'aurais pas annulé mon concert. [l]
 [chgfg storage=リデル01(大)|a2 time=300]Alice, dépêche-toi de me mener à ma chambre. Naturellement, je ne parle pas d'une chambre d'invité, mais de la tienne.

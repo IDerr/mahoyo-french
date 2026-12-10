@@ -160,7 +160,7 @@ Très bien, je suis d'accord pour l'université Mizora ! C'est l'université loc
 　Même si c'est une fête, ça ne reste qu'un anniversaire.」
 *page40|
 　La naïveté dont je faisais preuve me déprimait.
-　Je n'étais ni aussi cool ni aussi bien faite qu'Aozaki.
+　Je n'étais ni aussi virile ni aussi stylée qu'Aozaki.
 　Après tous ces préparatifs, j'hésitais à appliquer mon plan. On pouvait presque parler de frousse.
 　J'étais la première à trouver cela pitoyable :
 　apparemment, il y avait dans ma vie un élève masculin qui revêtait la même importance que mon problème scolaire.

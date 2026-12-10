@@ -126,7 +126,7 @@
 *page31|
 　Chacune de ces “étrangetés” avait amplement suffi à le divertir,
 　aussi avait-il pris une bonne décision en suivant Aozaki Tōko ; du moins, c'était ce qu'il avait cru.
-　La raison étant qu'il ne s'ennuyait jamais, au contraire de son temps passé à dormir au village.
+　La raison étant qu'il s'ennuyait moins qu'à l'époque où il dormait au village.
 *page32|
 　À doux miel, poison plus doux encore.
 　Quand on est accoutumé à un médicament, il faut augmenter la dose pour qu'il agisse de nouveau.
@@ -410,7 +410,7 @@
 　La foule se composait majoritairement de femmes au foyer donnant aux rues une ambiance détendue.
 *page99|
 　Cependant, un élément étranger et menaçant avait infiltré ce monde paisible.
-　Tandis que divers regards se rivaient sur elle — une femme mariée affairée à ses courses par-ci, un magasinier et un “salary-man” de sortie par-là —, Aozaki Tōko marchait fièrement et avec indifférence dans l'avenue.
+　Tandis que divers regards se rivaient sur elle — une femme mariée affairée à ses courses par-ci, un vendeur de kiosque et un “salary-man” de sortie par-là —, Aozaki Tōko marchait fièrement et avec indifférence dans l'avenue.
 　Sa tenue sortait déjà du lot, mais la force dégagée par sa posture attirait également le regard.
 　C'était ce qu'on appelait communément une démarche de mannequin.
 *page100|
@@ -582,12 +582,12 @@
 *page139|
 「Hum. Pas étonnant qu'elle cherche à me faire garder le silence.
 　Les premières personnes qui redoubleraient de vigilance à la vue de Tōko, c'est moi et―――」
-　Une autre personne.
+　Un autre individu.
 　Le personnage que l'on pouvait véritablement qualifier d'aîné disciple des sœurs Aozaki.
-　La femme de toute beauté ayant été chargée de l'éducation d'Aozaki Tōko.
+　Il restait également l'homme de toute beauté ayant été chargé de l'éducation d'Aozaki Tōko.
 *page140|
-「Bah, elle a dû faire ses préparatifs dans son coin.
-　Connaissant Tōko, elle doit être parfaitement préparée, mais―――」
+「Bah, il a dû faire ses préparatifs dans son coin.
+　Connaissant Tōko, elle doit être parfaitement préparée aussi, mais―――」
 *page141|
 「Elle ferait mieux de se montrer plus impitoyable avec l'ennemi. Elle respecte trop les droits de son adversaire, je dirais même qu'elle est naïve. [l]
 Je ne crois pas qu'il soit très indiqué de se montrer devant la personne qu'on a décidé de tuer.」
@@ -680,7 +680,7 @@ Je te vois bien transformer une usine ou des bureaux quelconques en base secrèt
 「Pour moi, c'est le contraire. Je suis soulagée en pensant que c'est la dernière fois que je vois ta face de mante religieuse.」
 「Ah, attends, s'il te plaît. Avant de nous séparer, j'ai une question à te poser.」
 *page163|
-　Le prêtre retint Tōko d'un geste naturel alors qu'elle allait se retourner pour partir.
+　Le prêtre retint Tōko d'un geste naturel alors qu'elle s'apprêtait à partir sans le quitter des yeux.
 　Tōko était sur le point d'entamer un demi-pas en arrière.
 *page164|
 「Corrige-moi si je me trompe...
@@ -699,7 +699,7 @@ Je te vois bien transformer une usine ou des bureaux quelconques en base secrèt
 「...... Eh bien, merci pour le conseil. Tu es une pourriture, mais tu restes mon aîné en tant que disciple.
 　Vas-y ! Déblatère donc ton savoir !」
 　Si ça n'a aucun intérêt, tu es mort.
-　Même si le plan qu'il m'a fallu des mois et même deux années à élaborer doit tomber à l'eau, je te tuerai sur-le-champ, pensait-elle tout fort.
+　Même si ça doit faire tomber à l'eau le plan que je prépare depuis un mois, non, depuis deux ans même, je te tuerai sur-le-champ, pensait-elle.
 　L'hostilité de Tōko prenait maintenant la forme d'une soif de sang.
 *page168|
 「C'est quelque chose d'évident.

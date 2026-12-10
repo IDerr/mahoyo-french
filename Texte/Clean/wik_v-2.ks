@@ -21,7 +21,7 @@
 *page5|
 　J'endurai l'engourdissement de mes membres et donnai un coup à ses stupides lunettes.
 　Que cette farce ait fonctionné était vraiment incroyable.
-　Si bien que je préférai l'empêcher de parler ainsi que de réfléchir au “Qui ?”, “Quand ?” et “Comment ?”.
+　Si bien que je préférai l'empêcher de parler de cette façon plutôt que de réfléchir au “Qui ?”, “Comment ?” et “Pourquoi ?”.
 *page6|
 「――――[wait canskip=0 time=300]Nous sommes [wait canskip=0 time=400]un [wait canskip=0 time=400]martien.」
 「Ce n'est pas le problème. [l]

@@ -45,7 +45,7 @@ Tiens ? C'est lourd. Vous êtes vraiment lourde, Yuika. [l]
 「Hein ?! Ri... Ritsuka, comment as-tu fait pour entrer dans ma chambre ?! La porte était fermée à clef, pourtant ?!」
 「C'est l'un de mes rares dons particuliers, un crochetage d'enquête !」
 *page10|
-「Ça n'existe pas ! Le crochetage de serrure est fermement proscrit par la loi !
+「Tu n'as pas le droit ! Dans un vrai roman policier, le crochetage est strictement interdit !
 　Alors trouver de cette façon un cadavre qu'une personne cachait désespérément est contraire aux règles !」
 *page11|
 　Aozaki perdait son sang-froid.

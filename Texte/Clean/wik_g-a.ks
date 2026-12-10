@@ -12,7 +12,7 @@
 「Quoi ? Par explosion de poussière, tu veux parler du phénomène dû à l'ignition, généralement provoquée par une étincelle, de poussières de charbon flottant dans l'air ? C'est ça ?」
 *page3|
 「En résumé, c'est bien ça. Mais le phénomène ne se limite pas au charbon. Si l'endroit est un lieu confiné et s'il y a une certaine quantité de particules combustibles dans l'air, alors une explosion peut s'y produire. Pour vous donner un exemple parmi les articles ménagers, vous avez la farine de blé.
-　C'est également faisable avec de la rouille de casserole, du papier d'aluminium ou de la thermite, mais au vu de la situation, il doit s'agir de la poussière.」
+　On peut même fabriquer de la thermite avec de la rouille de casserole et du papier d'aluminium, mais au vu de la situation, il doit s'agir de la poussière.」
 *page4|
 「Mais alors, pourquoi il ne restait que le torse ?
 　D'ailleurs, une explosion de poussière, c'est si puissant que ça ?」

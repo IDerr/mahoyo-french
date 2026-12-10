@@ -75,7 +75,7 @@
 *page19|
 「Je ne crois pas que nous ayons besoin de chercher le coupable.
 　Si le crime est dû à un Ploy Kickshaw, alors le premier suspect est Kuonji Alice, le deuxième Aozaki Aoko et le troisième May Riddell Archelot. Nos suspects se réduisent à ces trois noms.
-　Tout sera réglé si nous les faisons rire. Un humain rit lorsque l'on chatouille ses flancs ou la plante de ses pieds. Du moins, physiquement parlant.」
+　Tout sera réglé si nous les faisons rire. Un humain rit si on lui lacère les flancs ou si on lui tranche la plante de ses pieds. Physiquement parlant.」
 *page20|
 「Yui, calme-toi un peu.
 　Du calme, restons calmes, les amis. Il ne faut pas se battre. C'est ce que veut le coupable, à tous les coups !

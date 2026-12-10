@@ -19,7 +19,7 @@
 「Pas forcément. L'expression “Il n'y a pas de fumée sans feu” est appropriée dans le cas de ce manoir. Ne vous affolez pas si vous voyez un fantôme, monsieur Yamashiro, d'accord ?」
 「Ha ha ha. Personnellement, t'entendre faire ce genre de blague me fait bien plus peur.」
 *page5|
-　Yamashiro n'avait visiblement pas pris l'avertissement d'Aozaki très au sérieux.
+　Je me demandais si Yamashiro avait vraiment pris l'avertissement d'Aozaki au sérieux.
 　Cependant, même si je ne la connaissais que depuis trois ans, je ne me rappelais pas l'avoir déjà vue plaisanter avec cet air.
 *page6|
 「Aozaki. Cette histoire, c'est vrai ?」
