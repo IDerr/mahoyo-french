@@ -299,7 +299,7 @@
 *page23|
 @clfg storage=im18なぜなにコマドリ羽
 @chgfg storage=im18なぜなにコマドリ普(口開) id=k time=200 preback=0
-@ploysay mode=lu19 oy=-30
+@ploysay mode=lu26 oy=-30
 @sestop
 @se storage=BA0_NZ2_0017.opus
 　　　このコーナーの根底を崩す一言ッスね。

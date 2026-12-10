@@ -765,7 +765,7 @@
 @se storage=seETC25 volume=100
 @bg rule=crossfade time=500 storage=bgなぜなに回転寿司(外) left=-48 top=-48 noclear=1
 @chgfg storage=im18なぜなに有珠ケーキ疑 id=a time=200
-@ploysay mode=rb26 ox=20 oy=30 
+@ploysay mode=rb262 ox=20 oy=30 
 @sestop
 @se storage=A40_NZ4_0031.opus
 この通り、魔術戦には使えないわ。[r]
