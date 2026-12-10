@@ -12,7 +12,7 @@
 *page3|
 　Tu es bien curieux pour une cervelle d'oiseau.[r]
 　Aujourd'hui, c'est moi qui garde la boutique.[r]
-　Aurais-tu quelque chose à y redire ?
+　Ça te pose problème ?
 *page4|
 　Non, pas du tout. Ah. J'ai capté ![r]
 　Mam'zelle Alice, vous vouliez travailler[r]
@@ -120,9 +120,9 @@ Je t'envie. Avec les droits d'auteur, tu dois être riche, Robin.
 　Ensuite...... il n'y a que des restes.[r]
 　Ils ne méritent pas vraiment qu'on en parle.
 *page36|
-　Dites, dites.[r]
-　C'est quoi ce troisième Ploy ?[r]
-　Un bonbon en forme... d'œil ?
+Dites, dites.[r]
+C'est quoi ce troisième Ploy ?[r]
+Un bonbon en forme... d'œil ?
 *page37|
 　C'est un globe oculaire.
 *page38|
