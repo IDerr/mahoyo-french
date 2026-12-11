@@ -65,7 +65,7 @@
 　Elle portait un vêtement occidental vert soulignant clairement sa ligne. Sa veste et sa jupe formaient un ensemble assorti.
 　Ses jambes n'étaient pas nues : elle portait des collants.
 　Ses jambes fines étaient élégamment croisées, et sa grâce était telle qu'elle donnait l'impression de poser pour une peinture plutôt que de jouer au pachinko.
-　Elle avait de courts cheveux roux foncés et les lunettes qu'elle portait avec prestance, ainsi que ses lèvres rouges, lui allaient à merveille.
+　Elle avait de courts cheveux roux foncé et les lunettes qu'elle portait avec prestance, ainsi que ses lèvres rouges, lui allaient à merveille.
 *page15|
 　À vrai dire, une telle beauté ne devrait pas se trouver là, à jouer avec autant de zèle.
 　À ses pieds, quatre grandes boîtes s'entassaient les unes sur les autres, et sa chance semblait ne jamais vouloir tarir.

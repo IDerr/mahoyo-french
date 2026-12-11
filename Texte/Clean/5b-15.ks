@@ -81,7 +81,7 @@
 　Rien qu'en restant debout, il risquait de glisser et de faire une chute mortelle.
 *page18|
 　En tout cas, cette situation était trop compliquée pour Sōjūrō.
-　Devait-il retourner à l'entrée des montagnes russes et aller prévenir Aoko ? [l]Non, il ne pourrait pas y arriver à temps, et même s'il courait en bas jusqu'à l'entrée, il y avait là un grand nombre de pains fraîchements cuits.
+　Devait-il retourner à l'entrée des montagnes russes et aller prévenir Aoko ? [l]Non, il ne pourrait pas y arriver à temps, et même s'il courait en bas jusqu'à l'entrée, il y avait là un grand nombre de pains fraîchement cuits.
 　D'ailleurs, il était parfaitement possible qu'Aoko ait déjà remarqué la marionnette, et qu'elle l'abatte sur-le-champ à son approche. Dans ce cas, il n'en était pas fier, mais Sōjūrō avait la certitude qu'il ne ferait que la gêner.
 *page19|
 「..................」
@@ -194,7 +194,7 @@
 　l'inflexible sorcière avait dit que s'il ne ressentait pas la peur, être sur un gratte-ciel ou une poutre de gymnastique ne faisait pas une grande différence.
 　Mais même cette sorcière serait restée sans voix devant un tel spectacle.
 　Même sans peur, le courage et l'inconscience sont deux notions radicalement différentes.
-　Pour ne rien arranger, ce qu'il fit ensuite allait la rendre sérieusement furieuse par la suite.
+　Pour ne rien arranger, ce qu'il s'apprêtait à faire allait la rendre sérieusement furieuse dans un avenir proche.
 *page42|
 「Je compte sur toi, l'œuf !」
 　Tout en s'accrochant à l'œuf, il cessa de le regarder.

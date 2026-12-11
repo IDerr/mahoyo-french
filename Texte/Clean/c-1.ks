@@ -162,7 +162,7 @@ Tout ceci ne m'importe plus vraiment. Je les désire, mais si j'atteins la Sourc
 　Ceux de Tōko étaient spécialisés dans une malédiction incapacitante et ne possédaient pas la propriété de “logos”, aussi appelée Vérité, qui décelait toute anomalie.
 　Ainsi, on pouvait facilement triompher d'une Magie dont le mécanisme était connu.
 *page37|
-“Sa manie de vouloir combattre à coups de pied n'a pas changé, cela dit”
+“Sa manie de vouloir combattre à coups de pied n'a pas changé, cela dit.”
 　Quatre secondes s'étaient déjà écoulées. L'assaillante invisible avait réduit la distance à dix mètres seulement et accélérait encore.
 　Elle semblait vouloir engager un combat au corps à corps, jugeant probablement qu'elle ne pouvait pas rivaliser en termes de joute magique.
 　L'autre jeune fille, Kuonji Alice, n'avait pas bougé d'un pouce.

@@ -289,7 +289,7 @@ Et puis, si tu avais participé au nettoyage de l'arrière de la colline, tu l'a
 *page68|
 「..............................」
 　...... En réaction à cette remarque tout à fait justifiée, Aoko fit claquer ses doigts.
-　À la place d'un autre pantoufle-projectile, elle fit du collier blanc le fidèle messager de ses sentiments.
+　À la place d'une autre pantoufle-projectile, elle fit du collier blanc le fidèle messager de ses sentiments.
 *page69|
 　Puis,
 　après que la pression du collier l'eut fait souffrir pendant un moment,

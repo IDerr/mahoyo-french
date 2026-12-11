@@ -264,7 +264,7 @@ Mais bon, il n'y en aura sûrement plus d'autres après celle-ci.」
 　Est-ce que vous préférez que je vous appelle Sōjūrō ?」
 「Hein, non, l'un comme l'autre me conviennent.」
 *page69|
-「Dans ce cas, je vous appelerai ainsi...... Vraiment, quel labeur.」
+「Dans ce cas, je vous appellerai ainsi...... Vraiment, quel labeur.」
 　Son ton était doux, mais les mots de la sœur étaient plutôt glacials.
 　Ses yeux avaient beau être fermés, elle conduisait Aoko et Sōjūrō d'une démarche assurée.
 *page70|

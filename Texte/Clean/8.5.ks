@@ -918,7 +918,7 @@ Comme ça risque de partir en bagarre, dis-leur de venir bien équipés !」
 *page228|
 「C'est évident, non ? Un assaut frontal !
 　Chercher un moyen légal est bien trop naïf ![r]
-　Ces escrocs se remplissent les poches en bernant des étudiants. Leur mettre une raclée suffira amplement ! Et puis, ils ne voient pas les choses en grand ! [chgfg storage=青子私服aジャケット02b(近)|n time=100][shock storage=青子私服aジャケット02b(近)|n vmax=10 count=2 time=200]D'où ça sort, ce nom “Authentique Lumière”, et pourquoi vous êtes venus vendre des couettes en duvet dans un bled ausi miteux ?」
+　Ces escrocs se remplissent les poches en bernant des étudiants. Leur mettre une raclée suffira amplement ! Et puis, ils ne voient pas les choses en grand ! [chgfg storage=青子私服aジャケット02b(近)|n time=100][shock storage=青子私服aジャケット02b(近)|n vmax=10 count=2 time=200]D'où ça sort, ce nom “Authentique Lumière”, et pourquoi vous êtes venus vendre des couettes en duvet dans un bled aussi miteux ?」
 *page229|
 「Attends, calme-toi ! Où est passée ton approche pacifique ?! Seuls les flics ont le droit de réprimer les malfrats par la violence ! Allez, reviens là !」
 「Hé...![outfg storage=青子私服aジャケット06b(近)|d time=300 mx=-100]」

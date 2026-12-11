@@ -3,7 +3,7 @@
 　une ombre escaladait les rails en direction du centre du parc d'attractions en vérifiant avec une très grande prudence les prises où elle posait les pieds.
 *page1|
 「―――, ―――」
-　Elle tâchait de réprimer les battements de son cœur et contrôler sa respiration.
+　Elle tâchait de réprimer les battements de son cœur et de contrôler sa respiration.
 　Dans la situation actuelle, le moindre faux mouvement pouvait interrompre son escalade.
 *page2|
 　Chose incroyable, c'était Shizuki Sōjūrō, le teint blême, en pleine ascension vers le sommet.

@@ -158,7 +158,7 @@
 *page36|
 「..................」
 　C'étaient des injures remplies d'affection et d'amitié.
-　Sōjūrō compatit inconsciemment pour le garçon à qui les élèves disaient tout ce qui leur passait par la tête.
+　Sōjūrō compatit inconsciemment avec le garçon à qui les élèves disaient tout ce qui leur passait par la tête.
 　Cela dit, le principal concerné ne montrait aucune réaction.
 　Il lança un regard ennuyé à ceux qui faisaient des histoires, et éleva la voix comme pour les disperser.
 *page37|
