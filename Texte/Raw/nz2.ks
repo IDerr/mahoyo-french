@@ -176,8 +176,7 @@
 @pg
 *page13|
 @chgfg storage=im18なぜなに有珠園児普 id=a time=200
-@ploysay mode=ru26
-@r
+@ploysay mode=ru192
 @sestop
 @se storage=A40_NZ2_0005.opus
 　　　いけない。菓子作りの途中だったわ。
