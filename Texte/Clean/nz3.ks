@@ -253,10 +253,10 @@ de contes de fées, prend un sens tangible.
 　Il est basé sur Humpty Dumpty apparaissant[r]
 　dans une des comptines de Mother Goose.
 *page83|
-　“Humpty Dumpty assis sur un mur mal assuré,[r]
+　“Humpty Dumpty, assis sur un mur mal assuré,[r]
 　préféra ignorer le roi lui intimant l'ordre d'en descendre.
 *page84|
-　Ce dernier courroucé ordonna à ses soldats de le déloger,[r]
+　Ce dernier irrité ordonna à ses soldats de le déloger,[r]
 　mais ils ne purent atteindre l'œuf haut perché.
 *page85|
 　Le roi fatigué laissa Humpty Dumpty en paix.[r]

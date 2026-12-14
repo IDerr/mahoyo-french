@@ -75,7 +75,7 @@
 *page23|
 　Dans la chanson du Pont de Londres.
 *page24|
-　『～Le bois et la terre sont emportés.[r]
+　『～Le bois et la terre s'envolent.[r]
 　　～Les briques et le mortier s'effritent.』
 *page25|
 　『～Le fer et l'acier se tordent.[r]

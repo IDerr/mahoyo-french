@@ -47,7 +47,7 @@ contraire à mon éthique. On n'est pas dans un certain dojo.
 Perso, j'préfère les jupes aux blouses. Elles vous donnent[r]un air de déesse. Enfin, j'ai rien contre les blouses, c'est[r]juste une question d'image. Un peu comme dans un tableau ?
 Vous voyez “La forêt, l'oiseau et la fillette” ?[r]Ou “L'oiseau et l'écolier”, où l'enfant[r]a une telle présence qu'on en oublie l'oiseau.
 *page13|
-　Zut. J'étais en pleine préparation de pâtisseries.
+　Zut. J'étais en pleine préparation[r]　de pâtisseries.
 *page14|
 　Elle m'ignore royalement. Au fait, d'habitude,[r]
 　que faites-vous après les cours ?
